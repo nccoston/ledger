@@ -119,7 +119,7 @@ def write(path, users, messages):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--story", default=str(ROOT / "story"))
+    ap.add_argument("--story", default=os.environ.get("STORY_DIR", str(ROOT / "story")))
     ap.add_argument("--out", default=str(Path(os.environ.get("DATA_DIR", ROOT / "app" / "data")) / "board.db"))
     args = ap.parse_args(argv)
     try:

@@ -7,6 +7,7 @@ Errors stop the build (exit 1). Warnings print. --clues prints every post
 that carries a clue tag, in date order, and nothing else."""
 
 import argparse
+import os
 import re
 import sys
 from pathlib import Path
@@ -123,7 +124,7 @@ def clues(threads):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--story", default=str(ROOT / "story"))
+    ap.add_argument("--story", default=os.environ.get("STORY_DIR", str(ROOT / "story")))
     ap.add_argument("--clues", action="store_true")
     ap.add_argument("--images", action="store_true",
                     help="list every image URL in the manuscript, with its post")
