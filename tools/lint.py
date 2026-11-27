@@ -7,12 +7,16 @@ Errors stop the build (exit 1). Warnings print. --clues prints every post
 that carries a clue tag, in date order, and nothing else."""
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from manuscript import (ROOT, Post, as_date, has_marker, load_manuscript,  # noqa: E402
                         KNOWN_KEYS, YEAR_RE)
+
+# a picture link in a body renders as the picture, so it counts as an image
+IMG_IN_TEXT = re.compile(r"https?://\S+\.(?:gif|jpe?g|png)(?:\?\S*)?", re.IGNORECASE)
 
 
 def lint(board, cast, threads):
@@ -121,6 +125,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--story", default=str(ROOT / "story"))
     ap.add_argument("--clues", action="store_true")
+    ap.add_argument("--images", action="store_true",
+                    help="list every image URL in the manuscript, with its post")
     args = ap.parse_args(argv)
     try:
         board, cast, threads = load_manuscript(args.story)
@@ -130,6 +136,17 @@ def main(argv=None):
     if args.clues:
         for p in clues(threads):
             print("%s  %s  %s\n    %s" % (p.headers.get("time"), p.handle, p.where(), p.headers["clue"]))
+        return 0
+    if args.images:
+        n = 0
+        for t in threads:
+            for p in t.posts:
+                urls = ([p.headers["image"]] if p.headers.get("image") else []) + \
+                    [u for u in IMG_IN_TEXT.findall(p.body)]
+                for u in urls:
+                    n += 1
+                    print("%s  %s  %s\n    %s" % (p.headers.get("time"), p.handle, p.where(), u))
+        print("%d image URL(s)" % n)
         return 0
     errors, warnings = lint(board, cast, threads)
     for rule, where, text in warnings:

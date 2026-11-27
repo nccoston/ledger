@@ -23,9 +23,10 @@ from functools import wraps
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from flask import (Flask, abort, flash, g, redirect, render_template, request,
-                   session, url_for)
+from flask import (Flask, Response, abort, flash, g, redirect, render_template,
+                   request, session, url_for)
 from markupsafe import Markup
+from werkzeug.exceptions import HTTPException
 from werkzeug.middleware.proxy_fix import ProxyFix
 
 
@@ -67,6 +68,52 @@ else:
 DEFAULT_SETTINGS = {
     "registration_open": "1",
 }
+
+# With STAGING_PASSWORD set, the whole site sits behind a password and asks
+# search engines to stay out. Unset, neither applies.
+STAGING_PASSWORD = os.environ.get("STAGING_PASSWORD") or None
+
+
+@app.before_request
+def _staging_gate():
+    if not STAGING_PASSWORD:
+        return None
+    auth = request.authorization
+    if auth and auth.type == "basic" and auth.password == STAGING_PASSWORD:
+        return None
+    return Response("", 401, {"WWW-Authenticate": 'Basic realm="Private"'})
+
+
+@app.after_request
+def _staging_noindex(resp):
+    if STAGING_PASSWORD:
+        resp.headers["X-Robots-Tag"] = "noindex, nofollow"
+    return resp
+
+
+class _Board(Flask):
+    def redirect(self, location, code=302):
+        """A redirect with no body. The framework's default body names the
+        target in a page of its own, which reads like no board ever did."""
+        return Response("", code, {"Location": location})
+
+
+app.__class__ = _Board
+
+
+ERROR_TEXT = {
+    403: ("Not Allowed", "You can't do that here."),
+    404: ("Not Found", "There's no page at that address on this board."),
+    405: ("Not Allowed", "That isn't something this page does."),
+    413: ("Too Large", "That was too much to send at once."),
+    500: ("Error", "Something went wrong on the board's end. Try again in a minute."),
+}
+
+
+@app.errorhandler(HTTPException)
+def _error_page(e):
+    title, text = ERROR_TEXT.get(e.code, ("Error", "Something went wrong."))
+    return render_template("error.html", title=title, text=text), e.code
 
 
 # ----------------------------------------------------------------- database
@@ -379,11 +426,13 @@ Disallow: /logout
 Disallow: /post
 Disallow: /edit/
 """
+ROBOTS_STAGING = "User-agent: *\nDisallow: /\n"
 
 
 @app.route("/robots.txt")
 def robots_txt():
-    return app.response_class(ROBOTS_TXT, mimetype="text/plain")
+    return app.response_class(ROBOTS_STAGING if STAGING_PASSWORD else ROBOTS_TXT,
+                              mimetype="text/plain")
 
 
 check_db()

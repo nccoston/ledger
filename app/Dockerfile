@@ -9,4 +9,4 @@ COPY . .
 ENV DATA_DIR=/data
 EXPOSE 8080
 
-CMD ["gunicorn", "-b", "0.0.0.0:8080", "--workers", "1", "--threads", "8", "app:app"]
+CMD ["gunicorn", "-c", "gunicorn.conf.py", "app:app"]

@@ -103,3 +103,11 @@ form.board-form button {
   display: block;
   margin: 8px 0;
 }
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 11px;
+  color: #777;
+}
+.footer a { color: #777; }

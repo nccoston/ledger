@@ -28,6 +28,7 @@ DEFAULTS = {
     "moved_on": "",
     "moved_note": "",
     "registration_contact": "",
+    "footer": "",
 }
 
 

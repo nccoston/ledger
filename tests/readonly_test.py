@@ -71,6 +71,7 @@ for path in ("/post", "/post/1", "/edit/1"):
         fails.append("POST %s did not redirect: %s" % (path, r.status_code))
 
 # admin and the rest are the same 404 as any unknown URL
+c.get("/")   # drain the "log in first" flash the redirects above left behind
 unknown = c.get("/no-such-page")
 for path in ("/admin", "/admin/settings", "/admin/users", "/admin/delete/1", "/delete/1",
              "/chat", "/stats", "/story", "/receipts", "/rss.xml", "/hof", "/settings",

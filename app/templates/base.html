@@ -47,5 +47,8 @@
 
 {% block content %}{% endblock %}
 
+{% if board.footer %}
+<p class="footer">{{ board.footer | safe }}</p>
+{% endif %}
 </body>
 </html>

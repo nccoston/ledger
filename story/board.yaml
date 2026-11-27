@@ -30,3 +30,7 @@ moved_note: "PLACEHOLDER"
 
 # Shown on the registration page. Whether this address exists is an open decision.
 registration_contact: "PLACEHOLDER"
+
+# Fixed text at the foot of every page. Nothing is computed from today's date.
+# Blank shows no footer.
+footer: ""
