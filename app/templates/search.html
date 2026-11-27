@@ -5,7 +5,7 @@
 <div class="message-box">
   <h2>Search</h2>
   <form class="board-form" method="get">
-    <input type="text" name="q" value="{{ q }}" placeholder="subject, text, or poster">
+    <input type="text" name="q" value="{{ q }}" maxlength="100" placeholder="subject, text, or poster">
     <button type="submit">Search</button>
   </form>
 
@@ -16,7 +16,7 @@
       {% for r in results %}
       <li>
         <a href="{{ url_for('message', message_id=r['id']) }}">{{ r['subject'] }}</a>
-        <span class="byline">- By {{ r | poster }}
+        <span class="byline">- By <b>{{ r['author_name'] }}</b>
           <i><time datetime="{{ r['created_at'] | isoz }}">{{ r['created_at'] | boardtime }}</time></i></span>
       </li>
       {% endfor %}

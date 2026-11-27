@@ -5,7 +5,8 @@
 <div class="message-box">
   <h2>Register</h2>
   {% if closed %}
-    <p>Registration is currently closed. Contact an admin to get an account.</p>
+    <p>Registration is currently closed.
+      {% if board.registration_contact %}Contact {{ board.registration_contact }} to get an account.{% endif %}</p>
   {% else %}
     <form class="board-form" method="post">
       <label>Desired handle
@@ -16,8 +17,9 @@
       </label>
       <button type="submit">Create account</button>
     </form>
-    <p class="hint">If you had a handle on the old board, register the same one to
-      keep posting under it.</p>
+    {% if board.registration_contact %}
+    <p class="hint">Questions about an account go to {{ board.registration_contact }}.</p>
+    {% endif %}
   {% endif %}
 </div>
 {% endblock %}

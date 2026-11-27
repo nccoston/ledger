@@ -11,28 +11,18 @@
     <div class="message-body">{{ parent['body'] | rendertext }}</div>
     {% endif %}
   {% else %}
-    <h2>Post a New Message{% if board == 'scores' %} to Scores{% elif board == 'cards' %} to Cards{% endif %}</h2>
+    <h2>Post a New Message{% if board == 'scores' %} to Scores{% endif %}</h2>
     {% if board != 'main' %}
     <p class="hint"><a href="{{ url_for('post', board='main') }}">Post to the main board instead</a></p>
     {% endif %}
   {% endif %}
 
-  {# Cards gets a confirmation before a new thread lands there: most of its
-     strays are people who read a card thread, tapped Post, and never
-     noticed where they were. #}
-  <form class="board-form" method="post" enctype="multipart/form-data"
-        {% if board == 'cards' and not parent %}data-confirm-board="Cards"{% endif %}>
+  <form class="board-form" method="post">
     <input type="hidden" name="board" value="{{ board }}">
     <label>Subject
       <span class="hint">(use "*" or "nm" for subject-only)</span>
-      <a href="#" class="hint alias-toggle">(alias)</a>
       <input type="text" name="subject" maxlength="300" required
-             value="{{ request.form.get('subject', subject_prefill) }}"
-             {% if parent %}data-default="{{ subject_prefill }}"{% endif %}>
-    </label>
-    <label class="alias-field">
-      <input type="text" name="alias" maxlength="30" placeholder="alias"
-             value="{{ request.form.get('alias', '') }}">
+             value="{{ request.form.get('subject', subject_prefill) }}">
     </label>
     <label>Message
       <textarea name="body">{{ request.form.get('body', '') }}</textarea>
@@ -40,49 +30,7 @@
     <label>Image URL
       <input type="text" name="image_url" value="{{ request.form.get('image_url', '') }}">
     </label>
-    <label>Or upload pictures or a short video <span class="hint">(or just
-      paste a screenshot anywhere on this page)</span>
-      <input type="file" name="image_file" multiple accept="image/*,video/mp4,video/quicktime,video/webm,audio/mpeg">
-    </label>
-    {% if user and user['is_admin'] %}
-    <label>Voice memo <span class="hint">(admin only, two minutes max)</span></label>
-    <div id="voice-memo" data-max="{{ voice_seconds }}"
-         data-lame="{{ url_for('static', filename='lame.min.js') }}"></div>
-    {% endif %}
-    <label>Picture display size</label>
-    <p class="size-row">
-      {% for s in ('small', 'medium', 'large', 'full') %}
-      <label class="size-opt"><input type="radio" name="image_size" value="{{ s }}"
-        {% if request.form.get('image_size', 'full') == s %}checked{% endif %}> {{ s }}</label>
-      {% endfor %}
-    </p>
-    {% if not parent %}
-    <label>Poll <span class="hint">(one option per line)</span>
-      <textarea name="poll_options" style="height:70px"
-        placeholder="Yes&#10;No">{{ request.form.get('poll_options', '') }}</textarea>
-    </label>
-    <p class="size-row"><label class="size-opt"><input type="checkbox" name="poll_multi" value="1"
-      {% if request.form.get('poll_multi') %}checked{% endif %}> pick all that apply</label>
-      <label class="size-opt"><input type="checkbox" name="poll_secret" value="1"
-      {% if request.form.get('poll_secret') %}checked{% endif %}> secret ballot</label></p>
-    {% endif %}
-    {% if not parent and board == 'scores' %}
-    <label>Pick 'em game <span class="hint">(optional — name both teams and posters
-      predict the score; you enter the final later and the board crowns the winner)</span>
-    </label>
-    <div class="game-form">
-      <input type="text" name="team_a" maxlength="60" placeholder="Michigan"
-             value="{{ request.form.get('team_a', '') }}">
-      vs
-      <input type="text" name="team_b" maxlength="60" placeholder="osu"
-             value="{{ request.form.get('team_b', '') }}">
-    </div>
-    {% endif %}
     <button type="submit">Post Message</button>
   </form>
 </div>
-<script src="{{ url_for('static', filename='postcheck.js') }}"></script>
-{% if user and user['is_admin'] %}
-<script src="{{ url_for('static', filename='voice.js') }}"></script>
-{% endif %}
 {% endblock %}

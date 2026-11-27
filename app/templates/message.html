@@ -5,11 +5,12 @@
 <li>
   {% if node['id'] == msg['id'] %}
     <b class="current-msg">{{ node['subject'] }}</b>
+  {% elif node['deleted'] %}
+    <span class="removed">{{ node['subject'] }}</span>
   {% else %}
-    <a{% if node['id'] in read_ids %} class="read"{% endif %} href="{{ url_for('message', message_id=node['id']) }}">{{ node['subject'] }}</a>
+    <a href="{{ url_for('message', message_id=node['id']) }}">{{ node['subject'] }}</a>
   {% endif %}
-  {%- if node.get('hof_at') %} &#127942;{% endif %}
-  <span class="byline">- By {{ node | poster }}
+  <span class="byline">- By <b>{{ node['author_name'] }}</b>
     <i><time datetime="{{ node['created_at'] | isoz }}">{{ node['created_at'] | boardtime }}</time></i></span>
   {% if node['children'] %}
   <ul>
@@ -22,210 +23,20 @@
 {% block content %}
 <div class="message-box">
   <h2>{{ msg['subject'] }}</h2>
-  <p class="byline">Posted on <time datetime="{{ msg['created_at'] | isoz }}">{{ msg['created_at'] | boardtime }}</time> by {{ msg | poster }}
-    {% if msg['hof_at'] %}<a href="{{ url_for('hof') }}" title="Hall of Fame">&#127942;</a>{% endif %}
-    {% if msg['edited_at'] %}<span class="legacy-tag">(edited {{ msg['edited_at'] | boardtime }})</span>{% endif %}
-    {% if user and user['is_admin'] and msg['ip_address'] %}<span class="legacy-tag">[IP: {{ msg['ip_address'] }}]</span>{% endif %}</p>
+  <p class="byline">Posted on <time datetime="{{ msg['created_at'] | isoz }}">{{ msg['created_at'] | boardtime }}</time> by <b>{{ msg['author_name'] }}</b>
+    {% if msg['edited_at'] %}<span class="legacy-tag">(edited {{ msg['edited_at'] | boardtime }})</span>{% endif %}</p>
   <div class="message-body">
     {{ msg['body'] | rendertext if msg['body'] }}
     {% if msg['image_url'] %}
-      {% if msg['image_url'].startswith('https://streamable.com/') %}
-      <div class="yt-embed"><iframe
-        src="https://streamable.com/e/{{ msg['image_url'].rsplit('/', 1)[1] }}"
-        loading="lazy" allowfullscreen></iframe></div>
-      {% elif msg['image_url'].lower().endswith('.mp3') %}
-      <p class="voice"><span class="voice-tag">&#127908; Voice memo</span>
-        <audio controls preload="none" src="{{ msg['image_url'] }}"></audio></p>
-      {% elif msg['image_url'].lower().endswith(('.mp4', '.mov', '.webm')) %}
-      <p><video controls playsinline preload="metadata" class="clip"
-           referrerpolicy="no-referrer"
-           src="{{ msg['image_url'] }}"></video></p>
-      {% elif msg['image_size'] in ('small', 'medium', 'large') %}
-      <p><a href="{{ msg['image_url'] }}" target="_blank" title="Click for full size"><img referrerpolicy="no-referrer"
-        class="img-{{ msg['image_size'] }}" src="{{ msg['image_url'] }}" alt=""></a></p>
-      {% else %}
-      <p><img referrerpolicy="no-referrer" src="{{ msg['image_url'] }}" alt=""></p>
-      {% endif %}
+      <p><img src="{{ msg['image_url'] }}" alt=""></p>
     {% endif %}
   </div>
-
-  {% if game %}
-  <div class="poll-box">
-    <p><b>Pick 'em:</b> {{ game['team_a'] }} vs {{ game['team_b'] }}</p>
-    {% if game_consensus %}
-    <p class="hint">Board consensus ({{ game_consensus.n }} picks):
-      mean {{ game_consensus.mean }} &middot; median {{ game_consensus.median }}
-      {%- if game_consensus.mode %} &middot; most popular {{ game_consensus.mode }}{% endif %}</p>
-    {% endif %}
-    {% if game['final_a'] is not none %}
-      <p><b>FINAL:</b> {{ game['team_a'] }} {{ game['final_a'] }} &mdash;
-         {{ game['team_b'] }} {{ game['final_b'] }}</p>
-      {% if game_winners %}
-      <p>&#127942; Winner{{ 's' if game_winners | length > 1 }}:
-        <b>{{ game_winners | join(', ') }}</b></p>
-      {% endif %}
-    {% elif user %}
-    <form class="game-form" method="post"
-          action="{{ url_for('game_pick', game_id=game['id']) }}">
-      {{ game['team_a'] }}
-      <input type="number" name="pick_a" min="0" max="999" required
-             value="{{ my_pick['pick_a'] if my_pick }}">
-      {{ game['team_b'] }}
-      <input type="number" name="pick_b" min="0" max="999" required
-             value="{{ my_pick['pick_b'] if my_pick }}">
-      <button type="submit">{{ 'Update pick' if my_pick else 'Lock it in' }}</button>
-    </form>
-    {% else %}
-    <p class="hint"><a href="{{ url_for('login') }}">Log in</a> to make a pick.</p>
-    {% endif %}
-    {% if game_picks %}
-    <table class="admin-table">
-      <tr><th>Poster</th><th>{{ game['team_a'] }}</th><th>{{ game['team_b'] }}</th></tr>
-      {% for p in game_picks %}
-      <tr><td>{{ p['h'] }}</td><td>{{ p['pick_a'] }}</td><td>{{ p['pick_b'] }}</td></tr>
-      {% endfor %}
-    </table>
-    {% endif %}
-    {% if user and (user['id'] == msg['user_id'] or user['is_admin'])
-          and game['final_a'] is none %}
-    <details class="poll-change">
-      <summary class="hint">Enter the final score (locks picks, crowns the winner)</summary>
-      <form class="game-form" method="post"
-            action="{{ url_for('game_final', game_id=game['id']) }}">
-        {{ game['team_a'] }} <input type="number" name="final_a" min="0" max="999" required>
-        {{ game['team_b'] }} <input type="number" name="final_b" min="0" max="999" required>
-        <button type="submit">Post final</button>
-      </form>
-    </details>
-    {% endif %}
-    <p class="hint"><a href="{{ url_for('leaderboard') }}">Pick 'em leaderboard</a></p>
-  </div>
-  {% endif %}
-
-  {% if poll and poll['tally'] == 'thread' %}
-  {# results wait until you've voted, so the tally can't lean on you;
-     a reader with no account can't vote and sees the counts — the names
-     stay among members. An admin sees the results without voting. #}
-  {% set show_results = (not user) or my_picks or user['is_admin'] %}
-  <div class="bigpoll">
-    <div class="bigpoll-head">&#128202; BOARD POLL{% if poll['multi'] %} &middot; pick all that apply{% endif %}
-      {% if show_results %}<span>{{ total_votes }} voted</span>{% endif %}</div>
-    <div class="bigpoll-body">
-      {% if show_results %}
-      {% for o in poll_options %}
-      <div class="bigpoll-result{% if total_votes and o['votes'] == top_votes %} bigpoll-leader{% endif %}">
-        <div class="bigpoll-line">
-          <span>{{ o['text'] }}
-            {%- if o['id'] in my_picks %} <span class="bigpoll-your">&#10003; you</span>{% endif %}
-            {%- if total_votes and o['votes'] == top_votes %} &#127942;{% endif %}</span>
-          <span class="bigpoll-pct">{{ o['votes'] }}</span>
-        </div>
-        <div class="bigpoll-track"><div class="bigpoll-bar"
-          style="width: {{ (100 * o['votes'] / total_votes) if total_votes else 0 }}%"></div></div>
-        {% if o['names'] and user %}<div class="bigpoll-names">{{ o['names'] | join(', ') }}</div>{% endif %}
-      </div>
-      {% endfor %}
-      {% endif %}
-      {% if user %}
-      <form method="post" action="{{ url_for('poll_vote', poll_id=poll['id']) }}" class="bigpoll-vote">
-        {% if poll['multi'] %}
-          {% for o in poll_options %}
-          <label class="bigpoll-opt"><input type="checkbox" name="option_id" value="{{ o['id'] }}"
-            {% if o['id'] in my_picks %}checked{% endif %}> {{ o['text'] }}</label>
-          {% endfor %}
-          <button type="submit">Vote</button>
-        {% else %}
-          {% for o in poll_options %}
-          <button type="submit" name="option_id" value="{{ o['id'] }}">{{ o['text'] }}</button>
-          {% endfor %}
-        {% endif %}
-      </form>
-      {% else %}
-      <p class="hint"><a href="{{ url_for('login') }}">Log in</a> to vote.</p>
-      {% endif %}
-    </div>
-  </div>
-  {% elif poll %}
-  <div class="bigpoll">
-    <div class="bigpoll-head">&#128202; BOARD POLL
-      <span>{{ total_votes }} vote{{ '' if total_votes == 1 else 's' }}</span></div>
-    <div class="bigpoll-body">
-    {% if user and my_vote is none %}
-    <form method="post" action="{{ url_for('poll_vote', poll_id=poll['id']) }}">
-      {% for o in poll_options %}
-      <label class="bigpoll-opt"><input type="radio" name="option_id" value="{{ o['id'] }}"> {{ o['text'] }}</label>
-      {% endfor %}
-      <button type="submit">Vote</button>
-    </form>
-    {% else %}
-      {% for o in poll_options %}
-      {% set pct = ((100 * o['votes'] / total_votes) | round | int) if total_votes else 0 %}
-      <div class="bigpoll-result{% if total_votes and o['votes'] == top_votes %} bigpoll-leader{% endif %}">
-        <div class="bigpoll-line">
-          <span>{{ o['text'] }}
-            {%- if my_vote == o['id'] %} <span class="bigpoll-your">&#10003; your vote</span>{% endif %}
-            {%- if total_votes and o['votes'] == top_votes %} &#127942;{% endif %}</span>
-          <span class="bigpoll-pct">{{ pct }}% <span class="bigpoll-n">&middot; {{ o['votes'] }}</span></span>
-        </div>
-        <div class="bigpoll-track"><div class="bigpoll-bar"
-          style="width: {{ (100 * o['votes'] / total_votes) if total_votes else 0 }}%"></div></div>
-      </div>
-      {% endfor %}
-      {% if user %}
-      <details class="poll-change">
-        <summary class="hint">Change your vote</summary>
-        <form method="post" action="{{ url_for('poll_vote', poll_id=poll['id']) }}">
-          {% for o in poll_options %}
-          <label class="bigpoll-opt"><input type="radio" name="option_id" value="{{ o['id'] }}"
-            {% if my_vote == o['id'] %}checked{% endif %}> {{ o['text'] }}</label>
-          {% endfor %}
-          <button type="submit">Change vote</button>
-        </form>
-      </details>
-      {% else %}
-      <p class="hint"><a href="{{ url_for('login') }}">Log in</a> to vote.</p>
-      {% endif %}
-    {% endif %}
-    </div>
-  </div>
-  {% endif %}
 
   <p>
-    {% if user and not msg['hof_at'] %}
-    <form class="inline-form" method="post"
-          action="{{ url_for('hof_nominate', message_id=msg['id']) }}">
-      <button type="submit">{{ 'Withdraw HOF nomination' if my_hof_vote
-        else '🏆 Nominate for HOF' }}{% if hof_votes %} ({{ hof_votes }}/{{ hof_threshold }}){% endif %}</button>
-    </form> |
-    {% endif %}
-    {% if user and (user['id'] == msg['user_id'] or user['is_admin']) %}
+    {% if user and not msg['deleted'] and (user['id'] == msg['user_id'] or user['is_admin']) %}
     <a href="{{ url_for('edit', message_id=msg['id']) }}">Edit Post</a> |
     {% endif %}
-    {% if user and user['id'] == msg['user_id'] and not user['is_admin']
-          and not has_replies and not msg['hof_at'] %}
-    <form class="inline-form" method="post"
-          action="{{ url_for('delete_own', message_id=msg['id']) }}"
-          onsubmit="return confirm('Delete this post?')">
-      <button type="submit">Delete</button>
-    </form> |
-    {% endif %}
-    <a class="nb" href="{{ url_for('index', board_name=msg['board']) }}"
-       onclick="if (history.length > 1 && document.referrer.indexOf(location.host) !== -1) { history.back(); return false; }">Back to the board</a>
-    {% if user and user['is_admin'] %}
-    | <form class="inline-form" method="post"
-          action="{{ url_for('hof_toggle', message_id=msg['id']) }}">
-      <button type="submit">{{ 'Un-enshrine' if msg['hof_at'] else 'Enshrine now (admin)' }}</button>
-    </form>
-    | <form class="inline-form" method="post"
-          action="{{ url_for('pin_message', message_id=msg['id']) }}">
-      <button type="submit">{{ 'Unpin' if msg['pinned'] else 'Pin to top' }}</button>
-    </form>
-    | <form class="inline-form" method="post"
-          action="{{ url_for('delete_message', message_id=msg['id']) }}"
-          onsubmit="return confirm('Delete this message and all its replies?')">
-      <button type="submit">Delete</button>
-    </form>
-    {% endif %}
+    <a class="nb" href="{{ url_for('index', board_name=msg['board']) }}">Back to the board</a>
   </p>
 
   {% if thread and (thread['children'] or thread['id'] != msg['id']) %}
@@ -235,17 +46,12 @@
   </ul>
   {% endif %}
 
-  {% if user %}
+  {% if msg['deleted'] %}
+  {% elif user %}
   <p><b>Post a reply:</b></p>
-  <form class="board-form" method="post" enctype="multipart/form-data"
-        action="{{ url_for('post', reply_to=msg['id']) }}">
+  <form class="board-form" method="post" action="{{ url_for('post', reply_to=msg['id']) }}">
     <label>Subject
-      <a href="#" class="hint alias-toggle">(alias)</a>
-      <input type="text" name="subject" maxlength="300" required
-             value="{{ reply_subject }}" data-default="{{ reply_subject }}">
-    </label>
-    <label class="alias-field">
-      <input type="text" name="alias" maxlength="30" placeholder="alias">
+      <input type="text" name="subject" maxlength="300" required value="{{ reply_subject }}">
     </label>
     <label>Message
       <textarea name="body"></textarea>
@@ -253,32 +59,10 @@
     <label>Image URL
       <input type="text" name="image_url">
     </label>
-    <label>Or upload pictures or a short video <span class="hint">(or just
-      paste a screenshot anywhere on this page)</span>
-      <input type="file" name="image_file" multiple accept="image/*,video/mp4,video/quicktime,video/webm,audio/mpeg">
-    </label>
-    {% if user and user['is_admin'] %}
-    <label>Voice memo <span class="hint">(admin only, two minutes max)</span></label>
-    <div id="voice-memo" data-max="{{ voice_seconds }}"
-         data-lame="{{ url_for('static', filename='lame.min.js') }}"></div>
-    {% endif %}
-    <label>Picture display size</label>
-    <p class="size-row">
-      {% for s in ('small', 'medium', 'large', 'full') %}
-      <label class="size-opt"><input type="radio" name="image_size" value="{{ s }}"
-        {% if s == 'full' %}checked{% endif %}> {{ s }}</label>
-      {% endfor %}
-    </p>
     <button type="submit">Post Reply</button>
   </form>
   {% else %}
   <p><a href="{{ url_for('login') }}">Log in to reply.</a></p>
   {% endif %}
 </div>
-{% if user %}
-<script src="{{ url_for('static', filename='postcheck.js') }}"></script>
-{% endif %}
-{% if user and user['is_admin'] %}
-<script src="{{ url_for('static', filename='voice.js') }}"></script>
-{% endif %}
 {% endblock %}

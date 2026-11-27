@@ -4,298 +4,48 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{% block title %}{{ site_title }}{% endblock %}</title>
-<script>
-(function () {
-  var saved = localStorage.getItem("theme");
-  if (!saved && window.matchMedia &&
-      window.matchMedia("(prefers-color-scheme: dark)").matches) {
-    saved = "dark";
-  }
-  if (saved === "dark" || saved === "goblue") {
-    document.documentElement.dataset.theme = saved;
-  }
-  var ts = localStorage.getItem("textsize");
-  if (ts === "large" || ts === "huge") {
-    document.documentElement.dataset.textsize = ts;
-  }
-})();
-</script>
-<meta name="impact-site-verification" value="548ce350-754b-4360-9d44-dc9ad8e2671d">
-<link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
-<link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
-<link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32.png') }}">
-<link rel="icon" type="image/png" sizes="192x192" href="{{ url_for('static', filename='icon-192.png') }}">
-<link rel="apple-touch-icon" sizes="180x180" href="{{ url_for('static', filename='apple-touch-icon.png') }}">
-<link rel="alternate" type="application/rss+xml" title="{{ site_title }} RSS"
-      href="{{ url_for('rss') }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-<body{% if request.path == '/chat' %} class="seal-bg chat-page"{% endif %}>
-<div class="header-block">{{ header_html | safe }}
-{% if pinned_threads %}
-<p class="pinned-row">
-  {% for p in pinned_threads %}
-  &#128204; <a href="{{ url_for('message', message_id=p['id']) }}">{{ p['subject'] }}</a>{% if p['when'] %} &middot; {{ p['when'] }}{% endif %}{% if not loop.last %}<br>{% endif %}
-  {% endfor %}
-</p>
+<body>
+<div class="header-block">{{ board.header | safe }}
+{{ board.rules | safe }}
+{{ board.staff_block | safe }}
+{% if board.moved_note %}
+<p class="moved-note">{{ board.moved_note }}</p>
 {% endif %}
-{% if sign %}
-<p class="sign" title="since {{ sign.since }}"><span class="sign-days">{{ sign.days }}</span>
-  <span class="sign-label">day{{ '' if sign.days == 1 else 's' }} since our last humiliation</span>{% if sign.what %}
-  <span class="sign-what">&middot; {{ sign.what }}</span>{% endif %}</p>
+{% if board.announcement %}
+<p class="announce-row">{{ board.announcement }}</p>
 {% endif %}
 </div>
 
 <h1 class="board-title"><a href="{{ url_for('index', board_name='main') }}">{{ site_title }}</a></h1>
 
-<p class="links-row">{{ links_html | safe }} ||
-  <span class="nb"><a href="{{ url_for('index', board_name='scores') }}">Scores</a> ||
-  <a href="{{ url_for('index', board_name='cards') }}">Cards</a> ||
-  <a href="{{ url_for('chat') }}">Chat</a> ||
-  <a href="{{ url_for('hof') }}">HOF</a> ||
-  <a href="{{ url_for('games') }}">Games</a></span></p>
+<p class="links-row">
+  {%- for l in board.link_bar %}<a href="{{ l.url }}">{{ l.text }}</a> || {% endfor -%}
+  <a href="{{ url_for('index', board_name='scores') }}">Scores</a></p>
 
-{% set cur_board = 'scores' if request.path.startswith('/scores')
-   else ('cards' if request.path.startswith('/cards') else None) %}
 <p class="nav-row post-row">
-  <b><a href="{{ url_for('post', board=cur_board) }}">Post a New Message</a></b>
+  <b><a href="{{ url_for('post', board='scores' if request.path.startswith('/scores') else None) }}">Post a New Message</a></b>
 </p>
 <p class="nav-row">
   <a href="{{ url_for('index', board_name='main') }}">Home</a>
   <span class="nb">| <a href="{{ url_for('search') }}">Search</a></span>
   {% if user %}
-    <span class="nb">| [ {{ user['handle'] }}{% if unread_replies %}<span class="replies-count"> &middot; <a href="{{ url_for('replies') }}">{{ unread_replies }}</a></span>{% endif %} ]</span>
-    {% if user['is_admin'] %}<span class="nb">| <a href="{{ url_for('admin') }}">Admin</a></span>{% endif %}
+    <span class="nb">| [ {{ user['handle'] }} ]</span>
+    <span class="nb">| <a href="{{ url_for('logout') }}">Logout</a></span>
   {% else %}
     <span class="nb">| <a href="{{ url_for('login') }}">Login</a></span>
     <span class="nb">| <a href="{{ url_for('register') }}">Register</a></span>
   {% endif %}
-  <span class="nb">| <a href="{{ url_for('settings') }}">Settings</a></span>
 </p>
 
-{% with msgs = get_flashed_messages(with_categories=true) %}
-  {% for category, m in msgs %}
-    <div class="flash {{ 'flash-success' if category in ('success', 'goblue') }}"><p>
-      {%- if category == 'goblue' %}<img class="flash-m" src="{{ url_for('static', filename='blockm-inline.png') }}" alt="M"> {% endif -%}
-      {{ m }}
-      {%- if category == 'goblue' %} <img class="flash-m" src="{{ url_for('static', filename='blockm-inline.png') }}" alt="M">{% endif -%}
-    </p></div>
+{% with msgs = get_flashed_messages() %}
+  {% for m in msgs %}
+    <div class="flash"><p>{{ m }}</p></div>
   {% endfor %}
 {% endwith %}
 
 {% block content %}{% endblock %}
 
-{% if countdown %}
-<p class="countdown" id="countdown" data-left="{{ countdown.seconds }}"
-   title="{{ countdown.when }}">
-  <span class="countdown-label">{{ countdown.label }}</span>
-  <span class="countdown-clock">&hellip;</span>
-</p>
-{% endif %}
-
-<p class="footer">Self-hosted <span id="goblue-egg">by</span>
-  <a href="https://nick-coston.com/" rel="noopener">Nick Coston</a> &middot;
-  <a href="{{ url_for('rss') }}">RSS</a> &middot;
-  <a href="{{ url_for('stats') }}">Stats</a> &middot;
-  <a href="{{ url_for('receipts') }}">Receipts</a>
-  {%- if tip_url %} &middot; <a href="{{ tip_url }}" rel="noopener" target="_blank">Server cost</a>{% endif %}
-  {%- if tickets_url %} &middot; <a href="{{ tickets_url }}" rel="sponsored noopener" target="_blank">Tickets{% if tickets_name %} on {{ tickets_name }}{% endif %} (affiliate link)</a>{% endif %}</p>
-<script>
-// the header clock. The server hands over the seconds remaining, so a
-// device with the wrong time still shows everyone the same number.
-(function () {
-  var box = document.getElementById("countdown");
-  if (!box) return;
-  var face = box.querySelector(".countdown-clock");
-  var left = parseInt(box.getAttribute("data-left"), 10);
-  var started = Date.now();
-  function tick() {
-    var s = left - Math.floor((Date.now() - started) / 1000);
-    if (s <= 0) {
-      box.classList.add("countdown-done");
-      face.textContent = "\u2014 time served.";
-      return;
-    }
-    var d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600);
-    var m = Math.floor(s % 3600 / 60), sec = s % 60;
-    face.textContent = d.toLocaleString() + "d " + h + "h " + m + "m " + sec + "s";
-    setTimeout(tick, 1000 - (Date.now() % 1000));
-  }
-  tick();
-})();
-</script>
-<script>
-// [fart] in a post renders a button; this plays the thing. One Audio for
-// the page, built on the first use so nobody downloads 190KB to read a
-// thread, and restarted rather than layered if it goes again. Exposed as
-// window.fart() because the post form has its own reasons to call it.
-(function () {
-  var sfx = null;
-  window.fart = function () {
-    if (!sfx) {
-      sfx = new Audio("{{ url_for('static', filename='fart.mp3') }}");
-      sfx.preload = "none";
-    }
-    try {
-      sfx.currentTime = 0;
-      var p = sfx.play();
-      if (p && p.catch) p.catch(function () {});
-    } catch (err) {}
-    return sfx;
-  };
-  document.addEventListener("click", function (e) {
-    if (e.target.closest && e.target.closest("[data-fart]")) window.fart();
-  });
-})();
-</script>
-<script>
-// the third theme. you either know or you don't.
-(function () {
-  var egg = document.getElementById("goblue-egg");
-  egg.addEventListener("click", function () {
-    var root = document.documentElement;
-    if (root.dataset.theme === "goblue") {
-      delete root.dataset.theme;
-      localStorage.setItem("theme", "light");
-    } else {
-      root.dataset.theme = "goblue";
-      localStorage.setItem("theme", "goblue");
-    }
-    var toggle = document.getElementById("theme-toggle");
-    if (toggle) {
-      toggle.textContent =
-        root.dataset.theme === "dark" ? "Light Mode" : "Dark Mode";
-    }
-  });
-})();
-</script>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<script async src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
-<script async src="https://www.tiktok.com/embed.js"></script>
-<script>
-// tap an alias and the member under it appears beside it; tap again and it
-// folds away. The real handle is in the markup already — this only decides
-// whether it's showing.
-document.addEventListener("click", function (e) {
-  var el = e.target.closest && e.target.closest(".alias");
-  if (!el) return;
-  var next = el.nextSibling;
-  if (next && next.className === "alias-real") { next.remove(); return; }
-  var who = document.createElement("span");
-  who.className = "alias-real";
-  who.textContent = " · " + el.getAttribute("data-real");
-  el.parentNode.insertBefore(who, el.nextSibling);
-});
-document.addEventListener("keydown", function (e) {
-  if ((e.key === "Enter" || e.key === " ") && e.target.classList &&
-      e.target.classList.contains("alias")) { e.preventDefault(); e.target.click(); }
-});
-// on the post form, the alias field stays folded behind "(alias)" until
-// asked for — unless it already holds something, or there's no script to
-// unfold it, in which case it just shows
-(function () {
-  var fields = document.querySelectorAll(".alias-field");
-  for (var i = 0; i < fields.length; i++) {
-    var input = fields[i].querySelector("input");
-    if (!input.value) fields[i].style.display = "none";
-  }
-  document.addEventListener("click", function (e) {
-    var t = e.target.closest && e.target.closest(".alias-toggle");
-    if (!t) return;
-    e.preventDefault();
-    var field = t.closest("form").querySelector(".alias-field");
-    var open = field.style.display === "none";
-    field.style.display = open ? "" : "none";
-    if (open) field.querySelector("input").focus();
-    else field.querySelector("input").value = "";
-  });
-})();
-</script>
-<script>
-// one click per post: disable submit buttons once a post form is sent
-(function () {
-  var forms = document.querySelectorAll("form.board-form");
-  for (var i = 0; i < forms.length; i++) {
-    forms[i].addEventListener("submit", function (e) {
-      var btn = e.target.querySelector("button");
-      if (btn) {
-        if (btn.disabled) { e.preventDefault(); return; }
-        setTimeout(function () { btn.disabled = true; btn.textContent = "Posting..."; }, 0);
-      }
-    });
-  }
-})();
-</script>
-<script>
-// paste a screenshot anywhere on a page with a post form and it attaches
-(function () {
-  var input = document.querySelector('input[name="image_file"]');
-  if (!input) return;
-  var form = input.form;
-  var pasted = [];      // our own copies; iOS won't let a page fill a file input
-  var carry = false;    // true once we know the input won't hold them
-
-  function note(n) {
-    var el = document.getElementById("paste-note");
-    if (!el) {
-      el = document.createElement("span");
-      el.id = "paste-note";
-      el.className = "hint";
-      input.parentNode.appendChild(el);
-    }
-    el.textContent = n === 1
-      ? " 📎 1 image attached — it will upload when you post"
-      : " 📎 " + n + " images attached — they will upload when you post";
-  }
-
-  document.addEventListener("paste", function (e) {
-    var items = (e.clipboardData && e.clipboardData.items) || [];
-    var blobs = [];
-    for (var i = 0; i < items.length; i++) {
-      if (items[i].type.indexOf("image/") === 0) {
-        var b = items[i].getAsFile();
-        if (b) blobs.push(b);
-      }
-    }
-    if (!blobs.length) return;
-    e.preventDefault();
-    for (var k = 0; k < blobs.length; k++) {
-      if (pasted.length + input.files.length >= 6) break;
-      var ext = (blobs[k].type.split("/")[1] || "png").replace("jpeg", "jpg");
-      pasted.push(new File([blobs[k]],
-        "pasted-" + Date.now() + "-" + k + "." + ext, { type: blobs[k].type }));
-    }
-    if (!carry) {
-      // preferred path: hand them to the input so a normal submit carries them
-      try {
-        var dt = new DataTransfer();
-        for (var j = 0; j < input.files.length; j++) dt.items.add(input.files[j]);
-        for (var p = 0; p < pasted.length; p++) dt.items.add(pasted[p]);
-        input.files = dt.files;
-        if (input.files.length === dt.items.length) {
-          pasted = [];                       // the input owns them now
-          note(input.files.length);
-          return;
-        }
-      } catch (err) { /* fall through */ }
-      carry = true;   // iOS: we'll attach them ourselves on submit
-    }
-    note(pasted.length + input.files.length);
-  });
-
-  // iOS path: send the form ourselves so the pasted images ride along
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      if (!carry || !pasted.length) return;
-      e.preventDefault();
-      var fd = new FormData(form);
-      for (var i = 0; i < pasted.length; i++) fd.append("image_file", pasted[i]);
-      fetch(form.action || location.href, { method: "POST", body: fd })
-        .then(function (r) { location.href = r.url || location.href; })
-        .catch(function () { location.reload(); });
-    });
-  }
-})();
-</script>
 </body>
 </html>
