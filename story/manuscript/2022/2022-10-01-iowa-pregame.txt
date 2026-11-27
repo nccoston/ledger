@@ -1,0 +1,15 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 1, 2022, 12:00 PM ET, Fox. Iowa Hawkeyes, at Kinnick Stadium, Iowa City, IA.
+# Final: Michigan 27, Iowa 14. Attendance 69,250.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2022-10-01 11:20
+subject: Noon on Fox from Iowa City
+---
+House is open if anyone is around. Plenty of chairs.
+
+Go Blue, be well.

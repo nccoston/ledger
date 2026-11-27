@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 14, 2023, 12:00 PM ET, Fox. Indiana Hoosiers, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 52, Indiana 7. Attendance 110,264.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2023-10-14 11:10
+subject: Noon kick. Tailgate from 9 at the usual spot *

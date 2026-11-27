@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 19, 2022, 12:00 PM ET, ABC, ERADM. Illinois Fighting Illini, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 19, Illinois 17. Attendance 110,433.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2022-11-19 11:10
+subject: Noon kick. Tailgate from 9 at the usual spot *

@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 3, 2018, 3:45 PM ET, ESPN. No. 14 Penn State Nittany Lions, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 42, Penn State 7. Attendance 111,747.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-11-03 14:59
+subject: Penn State. 3:45, ESPN. *

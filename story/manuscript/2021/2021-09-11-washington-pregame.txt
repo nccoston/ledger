@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 11, 2021, 8:00 PM ET, ABC, ERADM. Washington Huskies, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 31, Washington 10. Attendance 108,345.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2021-09-11 19:11
+subject: 8 kick. Tailgate from 5 at the usual spot *

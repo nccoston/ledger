@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Write one stub game thread per game in story/schedule.yaml.
+"""Write one stub pregame thread per game in story/schedule.yaml.
 
-Each stub is a manuscript file with a comment block carrying the game's
-facts and a single opening post. It never overwrites: a game whose date
-already has a game thread file is skipped, so running it again only adds
-games that are missing. Games inside the board's lost range, before its
-founding or after its end are skipped, and so are canceled games.
+The board does not do one long game thread. Game day is many short
+threads, the way the real engine's community posts: a pregame post, then
+a thread for every swing of the game, then the postgame. This tool writes
+only the first of them, a manuscript file with a comment block carrying
+the game's facts and a single pregame post; the rest of the day is
+written by hand beside it. It never overwrites: a game whose date already
+has any thread file is skipped, so running it again only adds games that
+are missing. Games inside the board's lost range, before its founding or
+after its end are skipped, and so are canceled games.
 
     python3 tools/skeleton.py            # write missing stubs
     python3 tools/skeleton.py --dry-run  # list what would be written
@@ -75,34 +79,32 @@ def op_time(game):
     return kick - timedelta(minutes=40 + h % 16)
 
 
-def op_body(game, handle):
+def pregame(game, handle, bowl):
+    """Subject and body of the day's first post. Body None means subject only."""
     when = clock(game["kickoff_et"])
     tv = (game.get("tv") or "").split(",")[0].strip() or "TV TBA"
-    where = ""
-    if game["site"] == "away":
-        where = f" from {game['city'].split(',')[0]}"
-    elif game["site"] == "neutral":
-        where = f" from {game['city'].split(',')[0]}"
+    opp = game["opponent"]
     night = game["kickoff_et"] and datetime.strptime(game["kickoff_et"], "%I:%M %p").hour >= 19
-    rival = game["opponent"] in ("Ohio State", "Michigan State", "Notre Dame")
     if handle == "HooverSt":
-        line = f"{when} on {tv}{where}."
-        if night:
-            line += " Night game, so pace yourselves."
+        subject = f"{opp}. {when}, {tv}."
+        if bowl:
+            subject = f"{bowl}. {when}, {tv}."
         if game["opponent"] == "Ohio State":
-            line += " It's The Game. Keep it in here and don't make me lock it."
-        elif rival:
-            line += " Keep it in here."
-        else:
-            line += " Keep it in here."
-        return line
-    # FaceValue
-    line = f"{when} on {tv}{where}."
+            return subject, "The Game. Don't make me lock anything today."
+        if night:
+            return subject + " Night game. *", None
+        return subject + " *", None
+    # FaceValue, from 2021 on
     if game["site"] == "home":
-        line += " Tailgate is at the usual spot from three hours before. Come find us."
-    else:
-        line += " We will have it on at the house if anyone is around."
-    return line + "\n\nGo Blue, be well."
+        return (f"{when} kick. Tailgate from {clock_minus(game['kickoff_et'], 3)} at the usual spot *", None)
+    where = game["city"].split(",")[0]
+    return (f"{when} on {tv} from {where}",
+            "House is open if anyone is around. Plenty of chairs.\n\nGo Blue, be well.")
+
+
+def clock_minus(kick, hours):
+    t = datetime.strptime(kick, "%I:%M %p") - timedelta(hours=hours)
+    return clock(t.strftime("%I:%M %p"))
 
 
 def main():
@@ -136,17 +138,17 @@ def main():
 
         folder = os.path.join(STORY, "manuscript", str(d.year))
         os.makedirs(folder, exist_ok=True)
-        existing = [f for f in os.listdir(folder) if f.startswith(g["date"]) and "game-thread" in f]
+        existing = [f for f in os.listdir(folder) if f.startswith(g["date"])]
         if existing:
-            skipped.append((g["date"], g["opponent"], f"exists: {existing[0]}"))
+            skipped.append((g["date"], g["opponent"], f"day exists: {existing[0]}"))
             continue
 
         handle = thread_starter(g["season"])
         if handle not in cast:
             sys.exit(f"{handle} is not in cast.yaml")
         bowl = bowl_name(g.get("game"))
-        subject = f"GAME THREAD: {g['opponent']}" + (f" ({bowl})" if bowl else "")
-        name = f"{g['date']}-{slug(g['opponent'])}-game-thread.txt"
+        subject, body = pregame(g, handle, bowl)
+        name = f"{g['date']}-{slug(g['opponent'])}-pregame.txt"
 
         rank = f"No. {g['opponent_rank']} " if g.get("opponent_rank") else ""
         site = {"home": f"{g['venue']}, {g['city']}",
@@ -157,9 +159,10 @@ def main():
         att = f" Attendance {g['attendance']:,}." if g.get("attendance") else ""
         head = datetime.strptime(g["date"], "%Y-%m-%d").strftime("%a %b %d, %Y").replace(" 0", " ")
         lines = [
-            "# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.",
+            "# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.",
             f"# {head}, {g['kickoff_et']} ET, {g.get('tv') or 'TV not recorded'}. {rank}{g['opponent_full']}, {site}.",
             f"# Final: Michigan {g['michigan']}, {g['opponent']} {g['opponent_score']}.{att}",
+            "# This is the day's first thread. The rest of the day is many short threads in files beside it.",
             "# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.",
             "",
             "=== post",
@@ -167,10 +170,10 @@ def main():
             f"handle: {handle}",
             f"time: {op_time(g).strftime('%Y-%m-%d %H:%M')}",
             f"subject: {subject}",
-            "---",
-            op_body(g, handle),
-            "",
         ]
+        if body is not None:
+            lines += ["---", body]
+        lines.append("")
         path = os.path.join(folder, name)
         if not args.dry_run:
             with open(path, "w") as f:

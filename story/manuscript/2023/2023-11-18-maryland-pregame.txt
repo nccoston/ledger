@@ -1,0 +1,15 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 18, 2023, 12:00 PM ET, Fox. Maryland Terrapins, at SECU Stadium, College Park, MD.
+# Final: Michigan 31, Maryland 24. Attendance 49,546.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2023-11-18 11:16
+subject: Noon on Fox from College Park
+---
+House is open if anyone is around. Plenty of chairs.
+
+Go Blue, be well.

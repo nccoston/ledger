@@ -1,0 +1,13 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 30, 2019, 12:00 PM ET, Fox. No. 1 Ohio State Buckeyes, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 27, Ohio State 56. Attendance 112,071.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-11-30 11:05
+subject: Ohio State. Noon, Fox.
+---
+The Game. Don't make me lock anything today.

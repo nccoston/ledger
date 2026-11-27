@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 10, 2018, 3:30 PM ET, BTN. Rutgers Scarlet Knights, at HighPoint.com Stadium, Piscataway, NJ.
+# Final: Michigan 42, Rutgers 7. Attendance 43,786.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-11-10 14:37
+subject: Rutgers. 3:30, BTN. *

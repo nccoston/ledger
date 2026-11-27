@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 7, 2020, 12:00 PM ET, FS1. No. 13 Indiana Hoosiers, at Memorial Stadium (Bloomington, IN), Bloomington, IN.
+# Final: Michigan 21, Indiana 38. Attendance 1,034.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2020-11-07 11:17
+subject: Indiana. Noon, FS1. *

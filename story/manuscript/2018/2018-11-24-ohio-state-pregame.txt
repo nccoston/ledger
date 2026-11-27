@@ -1,0 +1,13 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 24, 2018, 12:00 PM ET, Fox, ERADM. No. 10 Ohio State Buckeyes, at Ohio Stadium, Columbus, OH.
+# Final: Michigan 39, Ohio State 62. Attendance 106,588.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-11-24 11:13
+subject: Ohio State. Noon, Fox.
+---
+The Game. Don't make me lock anything today.

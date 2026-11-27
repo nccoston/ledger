@@ -1,0 +1,15 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 8, 2022, 12:00 PM ET, Fox. Indiana Hoosiers, at Memorial Stadium (Bloomington, IN), Bloomington, IN.
+# Final: Michigan 31, Indiana 10. Attendance 50,805.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2022-10-08 11:06
+subject: Noon on Fox from Bloomington
+---
+House is open if anyone is around. Plenty of chairs.
+
+Go Blue, be well.

@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 23, 2019, 3:30 PM ET, ESPN. Indiana Hoosiers, at Memorial Stadium (Bloomington, IN), Bloomington, IN.
+# Final: Michigan 39, Indiana 14. Attendance 43,671.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-11-23 14:38
+subject: Indiana. 3:30, ESPN. *

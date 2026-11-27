@@ -18,7 +18,18 @@ id_jumps: []                       # e.g. - {after: 2015-12-31, skip: 40000}
 
 # Identity text shown on the page. All PLACEHOLDER.
 header: "HEADER TEXT"
-rules: "RULES TEXT"
+rules: |
+  <p><b>Board rules.</b> Read them once.</p>
+  <ol>
+  <li>This is a Michigan football board. Other sports, recruiting and the rest of the Big Ten are fine. Keep it mostly football.</li>
+  <li>Off-topic goes in the subject line as OT: so people can skip it.</li>
+  <li>No politics. No religion. No exceptions.</li>
+  <li>Argue about the team all you want. Don't make it about the poster.</li>
+  <li>Ticket and tailgate arrangements between members are between members. The board doesn't referee them.</li>
+  <li>One account per person. Don't share your password.</li>
+  <li>Registration is by hand. Email the admin, say who sent you, and wait.</li>
+  <li>Mods can edit or delete anything. If you don't like it, there's a bigger board down the road.</li>
+  </ol>
 staff_block: "STAFF BLOCK"
 link_bar: []
 announcement: ""

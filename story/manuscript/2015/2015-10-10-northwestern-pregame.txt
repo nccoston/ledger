@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 10, 2015, 3:30 PM ET, BTN. No. 13 Northwestern Wildcats, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 38, Northwestern 0. Attendance 110,452.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-10-10 14:47
+subject: Northwestern. 3:30, BTN. *

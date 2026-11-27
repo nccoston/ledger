@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 31, 2015, 7:00 PM ET, ESPN. Minnesota Golden Gophers, at Huntington Bank Stadium, Minneapolis, MN.
+# Final: Michigan 29, Minnesota 26. Attendance 50,709.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-10-31 18:07
+subject: Minnesota. 7, ESPN. Night game. *

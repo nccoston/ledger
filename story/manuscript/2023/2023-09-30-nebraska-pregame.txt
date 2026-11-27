@@ -1,0 +1,15 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 30, 2023, 3:30 PM ET, Fox. Nebraska Cornhuskers, at Memorial Stadium (Lincoln, NE), Lincoln, NE.
+# Final: Michigan 45, Nebraska 7. Attendance 87,134.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2023-09-30 14:39
+subject: 3:30 on Fox from Lincoln
+---
+House is open if anyone is around. Plenty of chairs.
+
+Go Blue, be well.

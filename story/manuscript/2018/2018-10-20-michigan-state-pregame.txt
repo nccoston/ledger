@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 20, 2018, 12:00 PM ET, Fox. No. 24 Michigan State Spartans, at Spartan Stadium, East Lansing, MI.
+# Final: Michigan 21, Michigan State 7. Attendance 76,131.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-10-20 11:08
+subject: Michigan State. Noon, Fox. *

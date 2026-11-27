@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 14, 2020, 7:30 PM ET, ABC. No. 13 Wisconsin Badgers, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 11, Wisconsin 49. Attendance 605.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2020-11-14 18:49
+subject: Wisconsin. 7:30, ABC. Night game. *

@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 19, 2015, 12:00 PM ET, BTN. UNLV Rebels, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 28, UNLV 7. Attendance 108,683.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-09-19 11:07
+subject: UNLV. Noon, BTN. *

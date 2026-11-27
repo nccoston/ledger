@@ -1,0 +1,15 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Fri Dec 31, 2021, 7:30 PM ET, ESPN, ERADM. No. 3 Georgia Bulldogs, Orange Bowl, Hard Rock Stadium, Miami Gardens, FL (neutral).
+# Final: Michigan 11, Georgia 34. Attendance 66,839.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2021-12-31 18:44
+subject: 7:30 on ESPN from Miami Gardens
+---
+House is open if anyone is around. Plenty of chairs.
+
+Go Blue, be well.

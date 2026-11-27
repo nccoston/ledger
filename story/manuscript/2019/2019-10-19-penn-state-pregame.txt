@@ -1,0 +1,11 @@
+# Game day skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 19, 2019, 7:30 PM ET, ABC. No. 7 Penn State Nittany Lions, at Beaver Stadium, University Park, PA.
+# Final: Michigan 21, Penn State 28. Attendance 110,669.
+# This is the day's first thread. The rest of the day is many short threads in files beside it.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-10-19 18:47
+subject: Penn State. 7:30, ABC. Night game. *
