@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Wed Jan 1, 2020, 1:00 PM ET, ABC, ERADM. No. 13 Alabama Crimson Tide, Citrus Bowl, Camping World Stadium, Orlando, FL (neutral).
+# Final: Michigan 16, Alabama 35. Attendance 59,746.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2020-01-01 12:14
+subject: GAME THREAD: Alabama (Citrus Bowl)
+---
+1 on ABC from Orlando. Keep it in here.

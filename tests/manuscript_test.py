@@ -41,9 +41,10 @@ if times != sorted(times):
     fails.append("ids do not follow timestamps")
 if len({m["created_at"][-2:] for m in messages}) < 5:
     fails.append("seconds look constant: %r" % sorted({m["created_at"][-2:] for m in messages}))
-first = messages[0]
-if first["created_at"] != "2015-10-17T18:48:%s" % first["created_at"][-2:]:
-    fails.append("2015-10-17 14:48 Detroit should store as 18:48 UTC, got %s" % first["created_at"])
+msu = [m for m in messages if m["subject"] == "GAME THREAD: Michigan State"
+       and m["created_at"].startswith("2015-10-17")][0]
+if msu["created_at"] != "2015-10-17T18:48:%s" % msu["created_at"][-2:]:
+    fails.append("2015-10-17 14:48 Detroit should store as 18:48 UTC, got %s" % msu["created_at"])
 removed = [m for m in messages if m["deleted"]]
 if len(removed) != 1 or removed[0]["subject"] != "(removed)":
     fails.append("the removed post did not seed with its flag")
@@ -101,13 +102,13 @@ def jump(d):
     yaml_edit(d, "board.yaml", "id_jumps: []", "id_jumps:\n  - {after: 2015-10-18, skip: 1000}")
 _, msgs = plan(*load_manuscript(copy_story(jump)))
 bye_ids = [m["id"] for m in msgs if m["created_at"].startswith("2015-10-21")]
-if min(bye_ids) != 24 + 1000:
+if min(bye_ids) != goodbye[0]["id"] + 1000:
     fails.append("id_jumps did not skip: %r" % bye_ids[:2])
 
 # the scores board, from a board: scores header on the first post
 _, msgs = plan(*load_manuscript(copy_story(
     lambda d: edit(d, GAME, "label: op\n", "label: op\nboard: scores\n"))))
-if {m["board"] for m in msgs if m["thread_id"] == 1} != {"scores"}:
+if {m["board"] for m in msgs if m["thread_id"] == msu["id"]} != {"scores"}:
     fails.append("board: scores did not put the thread on Scores")
 
 # every error rule fails on a broken copy
@@ -174,14 +175,19 @@ import app as appmod  # noqa: E402
 appmod.app.config["TESTING"] = True
 c = appmod.app.test_client()
 home = c.get("/").get_data(as_text=True)
-if "GAME THREAD: Michigan State" not in home or "[removed by moderator]" not in home:
-    fails.append("the front page does not show the seeded threads")
-if "(removed)" in home:
+newest = max((m for m in messages if m["parent_id"] is None), key=lambda m: m["created_at"])
+if newest["subject"] not in home:
+    fails.append("the front page does not show the newest seeded thread")
+msu_page = c.get("/message/%d" % msu["id"]).get_data(as_text=True)
+if "GAME THREAD: Michigan State" not in msu_page or "[removed by moderator]" not in msu_page:
+    fails.append("the game thread does not show its posts and its removed post")
+if "(removed)" in msu_page:
     fails.append("the removed post's subject leaked")
-page = c.get("/message/24").get_data(as_text=True)
+page = c.get("/message/%d" % goodbye[0]["id"]).get_data(as_text=True)
 if "Stepping away for a while" not in page or "October 21, 2015 at 09:12" not in page:
     fails.append("the goodbye thread does not render at its manuscript time")
-if "Go Blue, be well." not in c.get("/message/26").get_data(as_text=True):
+reply = [m for m in messages if m["thread_id"] == goodbye[0]["id"] and m["author_name"] == "FaceValue"][0]
+if "Go Blue, be well." not in c.get("/message/%d" % reply["id"]).get_data(as_text=True):
     fails.append("a body did not render")
 r = c.post("/login", data={"handle": "FaceValue", "password": "!"}, follow_redirects=True)
 if "Wrong handle or password" not in r.get_data(as_text=True):

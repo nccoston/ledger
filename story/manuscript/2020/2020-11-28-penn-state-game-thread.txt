@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 28, 2020, 12:00 PM ET, ABC. Penn State Nittany Lions, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 17, Penn State 27.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2020-11-28 11:06
+subject: GAME THREAD: Penn State
+---
+Noon on ABC. Keep it in here.

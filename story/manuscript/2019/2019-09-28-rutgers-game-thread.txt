@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 28, 2019, 12:00 PM ET, BTN. Rutgers Scarlet Knights, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 52, Rutgers 0. Attendance 110,662.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-09-28 11:18
+subject: GAME THREAD: Rutgers
+---
+Noon on BTN. Keep it in here.

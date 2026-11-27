@@ -1,0 +1,14 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 17, 2022, 12:00 PM ET, ABC. UConn Huskies, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 59, UConn 0. Attendance 109,639.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2022-09-17 11:20
+subject: GAME THREAD: UConn
+---
+Noon on ABC. Tailgate is at the usual spot from three hours before. Come find us.
+
+Go Blue, be well.

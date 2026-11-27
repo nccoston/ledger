@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Aug 31, 2019, 7:30 PM ET, BTN. Middle Tennessee Blue Raiders, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 40, Middle Tennessee 21. Attendance 110,811.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-08-31 18:43
+subject: GAME THREAD: Middle Tennessee
+---
+7:30 on BTN. Night game, so pace yourselves. Keep it in here.

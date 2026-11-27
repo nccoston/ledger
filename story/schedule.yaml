@@ -1,0 +1,1804 @@
+# Michigan football, 2015 season through the January 2024 title game.
+# Pulled November 27, 2026 from ESPN's public schedule data (site.api.espn.com,
+# team 130, seasons 2015-2023, regular season and postseason) and checked
+# against the six anchor games in docs/STORY_BIBLE.md. Read by tools/skeleton.py.
+#
+# Times are Eastern, as kicked off. Two are odd on purpose: Sep 29, 2018 at
+# Northwestern (4:47, a weather delay; scheduled 4:30) and Sep 25, 2021 vs
+# Rutgers (3:41, a lightning delay; scheduled 3:30). Venues carry the name
+# ESPN uses today; venue_note gives the name of the day where it differs.
+# Attendance 0 means not reported. The 2020 season had no public crowds.
+# Nothing in a post may contradict this file. Anything not in it is not known.
+#
+games:
+- season: 2015
+  date: '2015-09-03'
+  weekday: Thu
+  kickoff_et: 8:30 PM
+  opponent: Utah
+  opponent_full: Utah Utes
+  site: away
+  venue: Rice-Eccles Stadium
+  city: Salt Lake City, UT
+  tv: FS1
+  result: L
+  michigan: 17
+  opponent_score: 24
+  attendance: 47825
+- season: 2015
+  date: '2015-09-12'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Oregon State
+  opponent_full: Oregon State Beavers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  result: W
+  michigan: 35
+  opponent_score: 7
+  attendance: 109651
+- season: 2015
+  date: '2015-09-19'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: UNLV
+  opponent_full: UNLV Rebels
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  result: W
+  michigan: 28
+  opponent_score: 7
+  attendance: 108683
+- season: 2015
+  date: '2015-09-26'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: BYU
+  opponent_full: BYU Cougars
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC, ESPN3
+  opponent_rank: 22
+  result: W
+  michigan: 31
+  opponent_score: 0
+  attendance: 108940
+- season: 2015
+  date: '2015-10-03'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: away
+  venue: SECU Stadium
+  city: College Park, MD
+  tv: BTN
+  michigan_rank: 22
+  result: W
+  michigan: 28
+  opponent_score: 0
+  attendance: 51802
+  venue_note: called Byrd Stadium until 2015, Maryland Stadium 2015-2022
+- season: 2015
+  date: '2015-10-10'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Northwestern
+  opponent_full: Northwestern Wildcats
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  opponent_rank: 13
+  michigan_rank: 18
+  result: W
+  michigan: 38
+  opponent_score: 0
+  attendance: 110452
+- season: 2015
+  date: '2015-10-17'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ESPN
+  opponent_rank: 7
+  michigan_rank: 12
+  result: L
+  michigan: 23
+  opponent_score: 27
+  attendance: 111740
+- season: 2015
+  date: '2015-10-31'
+  weekday: Sat
+  kickoff_et: 7:00 PM
+  opponent: Minnesota
+  opponent_full: Minnesota Golden Gophers
+  site: away
+  venue: Huntington Bank Stadium
+  city: Minneapolis, MN
+  tv: ESPN
+  michigan_rank: 15
+  result: W
+  michigan: 29
+  opponent_score: 26
+  attendance: 50709
+  venue_note: called TCF Bank Stadium until 2021
+- season: 2015
+  date: '2015-11-07'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 17
+  result: W
+  michigan: 49
+  opponent_score: 16
+  attendance: 109879
+- season: 2015
+  date: '2015-11-14'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: away
+  venue: Memorial Stadium (Bloomington, IN)
+  city: Bloomington, IN
+  tv: ABC
+  michigan_rank: 14
+  result: W
+  michigan: 48
+  opponent_score: 41
+  attendance: 49557
+- season: 2015
+  date: '2015-11-21'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: away
+  venue: Beaver Stadium
+  city: University Park, PA
+  tv: ABC
+  michigan_rank: 12
+  result: W
+  michigan: 28
+  opponent_score: 16
+  attendance: 107418
+- season: 2015
+  date: '2015-11-28'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC, ERADM
+  opponent_rank: 8
+  michigan_rank: 10
+  result: L
+  michigan: 13
+  opponent_score: 42
+  attendance: 111829
+- season: 2015
+  date: '2016-01-01'
+  weekday: Fri
+  kickoff_et: 1:00 PM
+  opponent: Florida
+  opponent_full: Florida Gators
+  site: neutral
+  venue: Camping World Stadium
+  city: Orlando, FL
+  tv: ABC, ERADM
+  opponent_rank: 19
+  michigan_rank: 14
+  result: W
+  michigan: 41
+  opponent_score: 7
+  attendance: 63113
+  game: BUFFALO WILD WINGS CITRUS BOWL
+- season: 2016
+  date: '2016-09-03'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Hawai'i
+  opponent_full: Hawai'i Rainbow Warriors
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ESPN
+  michigan_rank: 7
+  result: W
+  michigan: 63
+  opponent_score: 3
+  attendance: 110222
+- season: 2016
+  date: '2016-09-10'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: UCF
+  opponent_full: UCF Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 5
+  result: W
+  michigan: 51
+  opponent_score: 14
+  attendance: 109295
+- season: 2016
+  date: '2016-09-17'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Colorado
+  opponent_full: Colorado Buffaloes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 4
+  result: W
+  michigan: 45
+  opponent_score: 28
+  attendance: 110042
+- season: 2016
+  date: '2016-09-24'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC, ESPN3
+  michigan_rank: 4
+  result: W
+  michigan: 49
+  opponent_score: 10
+  attendance: 110319
+- season: 2016
+  date: '2016-10-01'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Wisconsin
+  opponent_full: Wisconsin Badgers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  opponent_rank: 8
+  michigan_rank: 4
+  result: W
+  michigan: 14
+  opponent_score: 7
+  attendance: 111846
+- season: 2016
+  date: '2016-10-08'
+  weekday: Sat
+  kickoff_et: 7:00 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: away
+  venue: HighPoint.com Stadium
+  city: Piscataway, NJ
+  tv: ESPN2
+  michigan_rank: 4
+  result: W
+  michigan: 78
+  opponent_score: 0
+  attendance: 53292
+- season: 2016
+  date: '2016-10-22'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Illinois
+  opponent_full: Illinois Fighting Illini
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 3
+  result: W
+  michigan: 41
+  opponent_score: 8
+  attendance: 111103
+- season: 2016
+  date: '2016-10-29'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: away
+  venue: Spartan Stadium
+  city: East Lansing, MI
+  tv: ESPN
+  michigan_rank: 2
+  result: W
+  michigan: 32
+  opponent_score: 23
+  attendance: 75802
+- season: 2016
+  date: '2016-11-05'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ESPN
+  michigan_rank: 3
+  result: W
+  michigan: 59
+  opponent_score: 3
+  attendance: 110626
+- season: 2016
+  date: '2016-11-12'
+  weekday: Sat
+  kickoff_et: 8:00 PM
+  opponent: Iowa
+  opponent_full: Iowa Hawkeyes
+  site: away
+  venue: Kinnick Stadium
+  city: Iowa City, IA
+  tv: ABC
+  michigan_rank: 3
+  result: L
+  michigan: 13
+  opponent_score: 14
+  attendance: 70585
+- season: 2016
+  date: '2016-11-19'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ESPN
+  michigan_rank: 3
+  result: W
+  michigan: 20
+  opponent_score: 10
+  attendance: 110288
+- season: 2016
+  date: '2016-11-26'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: away
+  venue: Ohio Stadium
+  city: Columbus, OH
+  tv: ABC, ERADM
+  result: L
+  michigan: 27
+  opponent_score: 30
+  attendance: 110045
+- season: 2016
+  date: '2016-12-30'
+  weekday: Fri
+  kickoff_et: 8:00 PM
+  opponent: Florida State
+  opponent_full: Florida State Seminoles
+  site: neutral
+  venue: Hard Rock Stadium
+  city: Miami Gardens, FL
+  tv: ESPN, ERADM
+  opponent_rank: 11
+  michigan_rank: 6
+  result: L
+  michigan: 32
+  opponent_score: 33
+  attendance: 67432
+  game: Capital One Orange Bowl
+- season: 2017
+  date: '2017-09-02'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Florida
+  opponent_full: Florida Gators
+  site: neutral
+  venue: AT&T Stadium
+  city: Arlington, TX
+  tv: ABC, ERADM
+  opponent_rank: 17
+  michigan_rank: 11
+  result: W
+  michigan: 33
+  opponent_score: 17
+  attendance: 75802
+- season: 2017
+  date: '2017-09-09'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Cincinnati
+  opponent_full: Cincinnati Bearcats
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 8
+  result: W
+  michigan: 36
+  opponent_score: 14
+  attendance: 111384
+- season: 2017
+  date: '2017-09-16'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Air Force
+  opponent_full: Air Force Falcons
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 7
+  result: W
+  michigan: 29
+  opponent_score: 13
+  attendance: 111387
+- season: 2017
+  date: '2017-09-23'
+  weekday: Sat
+  kickoff_et: 4:00 PM
+  opponent: Purdue
+  opponent_full: Purdue Boilermakers
+  site: away
+  venue: Ross-Ade Stadium
+  city: West Lafayette, IN
+  tv: Fox
+  michigan_rank: 8
+  result: W
+  michigan: 28
+  opponent_score: 10
+  attendance: 60042
+- season: 2017
+  date: '2017-10-07'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 7
+  result: L
+  michigan: 10
+  opponent_score: 14
+  attendance: 112432
+- season: 2017
+  date: '2017-10-14'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: away
+  venue: Memorial Stadium (Bloomington, IN)
+  city: Bloomington, IN
+  tv: ABC
+  michigan_rank: 17
+  result: W
+  michigan: 27
+  opponent_score: 20
+  attendance: 52929
+- season: 2017
+  date: '2017-10-21'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: away
+  venue: Beaver Stadium
+  city: University Park, PA
+  tv: ABC
+  opponent_rank: 2
+  michigan_rank: 19
+  result: L
+  michigan: 13
+  opponent_score: 42
+  attendance: 110823
+- season: 2017
+  date: '2017-10-28'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  result: W
+  michigan: 35
+  opponent_score: 14
+  attendance: 111213
+- season: 2017
+  date: '2017-11-04'
+  weekday: Sat
+  kickoff_et: 8:30 PM
+  opponent: Minnesota
+  opponent_full: Minnesota Golden Gophers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  result: W
+  michigan: 33
+  opponent_score: 10
+  attendance: 111090
+- season: 2017
+  date: '2017-11-11'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: away
+  venue: SECU Stadium
+  city: College Park, MD
+  tv: BTN
+  result: W
+  michigan: 35
+  opponent_score: 10
+  attendance: 44325
+  venue_note: called Byrd Stadium until 2015, Maryland Stadium 2015-2022
+- season: 2017
+  date: '2017-11-18'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Wisconsin
+  opponent_full: Wisconsin Badgers
+  site: away
+  venue: Camp Randall Stadium
+  city: Madison, WI
+  tv: Fox
+  opponent_rank: 5
+  michigan_rank: 24
+  result: L
+  michigan: 10
+  opponent_score: 24
+  attendance: 81216
+- season: 2017
+  date: '2017-11-25'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  opponent_rank: 9
+  result: L
+  michigan: 20
+  opponent_score: 31
+  attendance: 112028
+- season: 2017
+  date: '2018-01-01'
+  weekday: Mon
+  kickoff_et: 12:00 PM
+  opponent: South Carolina
+  opponent_full: South Carolina Gamecocks
+  site: neutral
+  venue: Raymond James Stadium
+  city: Tampa, FL
+  tv: ESPN2
+  result: L
+  michigan: 19
+  opponent_score: 26
+  attendance: 45687
+  game: OUTBACK BOWL
+- season: 2018
+  date: '2018-09-01'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Notre Dame
+  opponent_full: Notre Dame Fighting Irish
+  site: away
+  venue: Notre Dame Stadium
+  city: Notre Dame, IN
+  tv: NBC
+  opponent_rank: 12
+  michigan_rank: 14
+  result: L
+  michigan: 17
+  opponent_score: 24
+  attendance: 77622
+- season: 2018
+  date: '2018-09-08'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Western Michigan
+  opponent_full: Western Michigan Broncos
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: FS1
+  michigan_rank: 21
+  result: W
+  michigan: 49
+  opponent_score: 3
+  attendance: 110814
+- season: 2018
+  date: '2018-09-15'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: SMU
+  opponent_full: SMU Mustangs
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 19
+  result: W
+  michigan: 45
+  opponent_score: 20
+  attendance: 110549
+- season: 2018
+  date: '2018-09-22'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Nebraska
+  opponent_full: Nebraska Cornhuskers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: FS1
+  michigan_rank: 19
+  result: W
+  michigan: 56
+  opponent_score: 10
+  attendance: 111037
+- season: 2018
+  date: '2018-09-29'
+  weekday: Sat
+  kickoff_et: 4:47 PM
+  opponent: Northwestern
+  opponent_full: Northwestern Wildcats
+  site: away
+  venue: Ryan Field (1926)
+  city: Evanston, IL
+  tv: Fox, ERADM
+  michigan_rank: 14
+  result: W
+  michigan: 20
+  opponent_score: 17
+  attendance: 47330
+  venue_note: Ryan Field
+- season: 2018
+  date: '2018-10-06'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 15
+  result: W
+  michigan: 42
+  opponent_score: 21
+  attendance: 109531
+- season: 2018
+  date: '2018-10-13'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Wisconsin
+  opponent_full: Wisconsin Badgers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  opponent_rank: 15
+  michigan_rank: 12
+  result: W
+  michigan: 38
+  opponent_score: 13
+  attendance: 111360
+- season: 2018
+  date: '2018-10-20'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: away
+  venue: Spartan Stadium
+  city: East Lansing, MI
+  tv: Fox
+  opponent_rank: 24
+  michigan_rank: 6
+  result: W
+  michigan: 21
+  opponent_score: 7
+  attendance: 76131
+- season: 2018
+  date: '2018-11-03'
+  weekday: Sat
+  kickoff_et: 3:45 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ESPN
+  opponent_rank: 14
+  michigan_rank: 5
+  result: W
+  michigan: 42
+  opponent_score: 7
+  attendance: 111747
+- season: 2018
+  date: '2018-11-10'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: away
+  venue: HighPoint.com Stadium
+  city: Piscataway, NJ
+  tv: BTN
+  michigan_rank: 4
+  result: W
+  michigan: 42
+  opponent_score: 7
+  attendance: 43786
+- season: 2018
+  date: '2018-11-17'
+  weekday: Sat
+  kickoff_et: 4:00 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: FS1
+  michigan_rank: 4
+  result: W
+  michigan: 31
+  opponent_score: 20
+  attendance: 110118
+- season: 2018
+  date: '2018-11-24'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: away
+  venue: Ohio Stadium
+  city: Columbus, OH
+  tv: Fox, ERADM
+  opponent_rank: 10
+  michigan_rank: 4
+  result: L
+  michigan: 39
+  opponent_score: 62
+  attendance: 106588
+- season: 2018
+  date: '2018-12-29'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Florida
+  opponent_full: Florida Gators
+  site: neutral
+  venue: Mercedes-Benz Stadium
+  city: Atlanta, GA
+  tv: ESPN, ERADM
+  opponent_rank: 10
+  michigan_rank: 7
+  result: L
+  michigan: 15
+  opponent_score: 41
+  attendance: 74006
+  game: Chick-fil-A Peach Bowl
+- season: 2019
+  date: '2019-08-31'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Middle Tennessee
+  opponent_full: Middle Tennessee Blue Raiders
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 7
+  result: W
+  michigan: 40
+  opponent_score: 21
+  attendance: 110811
+- season: 2019
+  date: '2019-09-07'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Army
+  opponent_full: Army Black Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 7
+  result: W
+  michigan: 24
+  opponent_score: 21
+  attendance: 111747
+- season: 2019
+  date: '2019-09-21'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Wisconsin
+  opponent_full: Wisconsin Badgers
+  site: away
+  venue: Camp Randall Stadium
+  city: Madison, WI
+  tv: Fox
+  opponent_rank: 13
+  michigan_rank: 11
+  result: L
+  michigan: 14
+  opponent_score: 35
+  attendance: 80245
+- season: 2019
+  date: '2019-09-28'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 20
+  result: W
+  michigan: 52
+  opponent_score: 0
+  attendance: 110662
+- season: 2019
+  date: '2019-10-05'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Iowa
+  opponent_full: Iowa Hawkeyes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  opponent_rank: 14
+  michigan_rank: 19
+  result: W
+  michigan: 10
+  opponent_score: 3
+  attendance: 111519
+- season: 2019
+  date: '2019-10-12'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Illinois
+  opponent_full: Illinois Fighting Illini
+  site: away
+  venue: Gies Memorial Stadium
+  city: Champaign, IL
+  tv: ABC
+  michigan_rank: 16
+  result: W
+  michigan: 42
+  opponent_score: 25
+  attendance: 37275
+  venue_note: called Memorial Stadium until 2024
+- season: 2019
+  date: '2019-10-19'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: away
+  venue: Beaver Stadium
+  city: University Park, PA
+  tv: ABC
+  opponent_rank: 7
+  michigan_rank: 16
+  result: L
+  michigan: 21
+  opponent_score: 28
+  attendance: 110669
+- season: 2019
+  date: '2019-10-26'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Notre Dame
+  opponent_full: Notre Dame Fighting Irish
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  opponent_rank: 8
+  michigan_rank: 19
+  result: W
+  michigan: 45
+  opponent_score: 14
+  attendance: 111909
+- season: 2019
+  date: '2019-11-02'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: away
+  venue: SECU Stadium
+  city: College Park, MD
+  tv: ABC
+  michigan_rank: 14
+  result: W
+  michigan: 38
+  opponent_score: 7
+  attendance: 40701
+  venue_note: called Byrd Stadium until 2015, Maryland Stadium 2015-2022
+- season: 2019
+  date: '2019-11-16'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 15
+  result: W
+  michigan: 44
+  opponent_score: 10
+  attendance: 111496
+- season: 2019
+  date: '2019-11-23'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: away
+  venue: Memorial Stadium (Bloomington, IN)
+  city: Bloomington, IN
+  tv: ESPN
+  michigan_rank: 13
+  result: W
+  michigan: 39
+  opponent_score: 14
+  attendance: 43671
+- season: 2019
+  date: '2019-11-30'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  opponent_rank: 1
+  michigan_rank: 13
+  result: L
+  michigan: 27
+  opponent_score: 56
+  attendance: 112071
+- season: 2019
+  date: '2020-01-01'
+  weekday: Wed
+  kickoff_et: 1:00 PM
+  opponent: Alabama
+  opponent_full: Alabama Crimson Tide
+  site: neutral
+  venue: Camping World Stadium
+  city: Orlando, FL
+  tv: ABC, ERADM
+  opponent_rank: 13
+  michigan_rank: 14
+  result: L
+  michigan: 16
+  opponent_score: 35
+  attendance: 59746
+  game: Vrbo CITRUS BOWL
+- season: 2020
+  date: '2020-10-24'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Minnesota
+  opponent_full: Minnesota Golden Gophers
+  site: away
+  venue: Huntington Bank Stadium
+  city: Minneapolis, MN
+  tv: ABC
+  opponent_rank: 21
+  michigan_rank: 18
+  result: W
+  michigan: 49
+  opponent_score: 24
+  attendance: 589
+  venue_note: called TCF Bank Stadium until 2021
+- season: 2020
+  date: '2020-10-31'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 13
+  result: L
+  michigan: 24
+  opponent_score: 27
+  attendance: 615
+- season: 2020
+  date: '2020-11-07'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: away
+  venue: Memorial Stadium (Bloomington, IN)
+  city: Bloomington, IN
+  tv: FS1
+  opponent_rank: 13
+  michigan_rank: 23
+  result: L
+  michigan: 21
+  opponent_score: 38
+  attendance: 1034
+- season: 2020
+  date: '2020-11-14'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Wisconsin
+  opponent_full: Wisconsin Badgers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  opponent_rank: 13
+  result: L
+  michigan: 11
+  opponent_score: 49
+  attendance: 605
+- season: 2020
+  date: '2020-11-21'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: away
+  venue: SHI Stadium
+  city: Piscataway, NJ
+  tv: BTN
+  result: W
+  michigan: 48
+  opponent_score: 42
+  attendance: null
+  venue_note: called HighPoint.com Stadium until 2019
+- season: 2020
+  date: '2020-11-28'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  result: L
+  michigan: 17
+  opponent_score: 27
+  attendance: null
+- season: 2020
+  date: '2020-12-05'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  canceled: true
+- season: 2020
+  date: '2020-12-12'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: away
+  venue: Ohio Stadium
+  city: Columbus, OH
+  tv: Fox, ERADM
+  opponent_rank: 4
+  canceled: true
+- season: 2020
+  date: '2020-12-19'
+  weekday: Sat
+  kickoff_et: 7:00 PM
+  opponent: Iowa
+  opponent_full: Iowa Hawkeyes
+  site: away
+  venue: Kinnick Stadium
+  city: Iowa City, IA
+  tv: ESPN
+  opponent_rank: 16
+  canceled: true
+- season: 2021
+  date: '2021-09-04'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Western Michigan
+  opponent_full: Western Michigan Broncos
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ESPN
+  result: W
+  michigan: 47
+  opponent_score: 14
+  attendance: 109295
+- season: 2021
+  date: '2021-09-11'
+  weekday: Sat
+  kickoff_et: 8:00 PM
+  opponent: Washington
+  opponent_full: Washington Huskies
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC, ERADM
+  result: W
+  michigan: 31
+  opponent_score: 10
+  attendance: 108345
+- season: 2021
+  date: '2021-09-18'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Northern Illinois
+  opponent_full: Northern Illinois Huskies
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 25
+  result: W
+  michigan: 63
+  opponent_score: 10
+  attendance: 106263
+- season: 2021
+  date: '2021-09-25'
+  weekday: Sat
+  kickoff_et: 3:41 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  result: W
+  michigan: 20
+  opponent_score: 13
+  attendance: 106943
+- season: 2021
+  date: '2021-10-02'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Wisconsin
+  opponent_full: Wisconsin Badgers
+  site: away
+  venue: Camp Randall Stadium
+  city: Madison, WI
+  tv: Fox
+  michigan_rank: 14
+  result: W
+  michigan: 38
+  opponent_score: 17
+  attendance: 74855
+- season: 2021
+  date: '2021-10-09'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Nebraska
+  opponent_full: Nebraska Cornhuskers
+  site: away
+  venue: Memorial Stadium (Lincoln, NE)
+  city: Lincoln, NE
+  tv: ABC
+  michigan_rank: 9
+  result: W
+  michigan: 32
+  opponent_score: 29
+  attendance: 87380
+- season: 2021
+  date: '2021-10-23'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Northwestern
+  opponent_full: Northwestern Wildcats
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 6
+  result: W
+  michigan: 33
+  opponent_score: 7
+  attendance: 109449
+- season: 2021
+  date: '2021-10-30'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: away
+  venue: Spartan Stadium
+  city: East Lansing, MI
+  tv: Fox
+  opponent_rank: 8
+  michigan_rank: 6
+  result: L
+  michigan: 33
+  opponent_score: 37
+  attendance: 76549
+- season: 2021
+  date: '2021-11-06'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 7
+  result: W
+  michigan: 29
+  opponent_score: 7
+  attendance: null
+- season: 2021
+  date: '2021-11-13'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: away
+  venue: Beaver Stadium
+  city: University Park, PA
+  tv: ABC
+  michigan_rank: 6
+  result: W
+  michigan: 21
+  opponent_score: 17
+  attendance: 109534
+- season: 2021
+  date: '2021-11-20'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: away
+  venue: SECU Stadium
+  city: College Park, MD
+  tv: BTN
+  michigan_rank: 6
+  result: W
+  michigan: 59
+  opponent_score: 18
+  attendance: null
+  venue_note: called Byrd Stadium until 2015, Maryland Stadium 2015-2022
+- season: 2021
+  date: '2021-11-27'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  opponent_rank: 2
+  michigan_rank: 5
+  result: W
+  michigan: 42
+  opponent_score: 27
+  attendance: 111156
+- season: 2021
+  date: '2021-12-04'
+  weekday: Sat
+  kickoff_et: 8:00 PM
+  opponent: Iowa
+  opponent_full: Iowa Hawkeyes
+  site: neutral
+  venue: Lucas Oil Stadium
+  city: Indianapolis, IN
+  tv: Fox
+  opponent_rank: 13
+  michigan_rank: 2
+  result: W
+  michigan: 42
+  opponent_score: 3
+  attendance: 67183
+  game: Big Ten Championship Game
+- season: 2021
+  date: '2021-12-31'
+  weekday: Fri
+  kickoff_et: 7:30 PM
+  opponent: Georgia
+  opponent_full: Georgia Bulldogs
+  site: neutral
+  venue: Hard Rock Stadium
+  city: Miami Gardens, FL
+  tv: ESPN, ERADM
+  opponent_rank: 3
+  michigan_rank: 2
+  result: L
+  michigan: 11
+  opponent_score: 34
+  attendance: 66839
+  game: CFP Semifinal at the Capital One Orange Bowl
+- season: 2022
+  date: '2022-09-03'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Colorado State
+  opponent_full: Colorado State Rams
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 8
+  result: W
+  michigan: 51
+  opponent_score: 7
+  attendance: 109575
+- season: 2022
+  date: '2022-09-10'
+  weekday: Sat
+  kickoff_et: 8:00 PM
+  opponent: Hawai'i
+  opponent_full: Hawai'i Rainbow Warriors
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 4
+  result: W
+  michigan: 56
+  opponent_score: 10
+  attendance: 110012
+- season: 2022
+  date: '2022-09-17'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: UConn
+  opponent_full: UConn Huskies
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 4
+  result: W
+  michigan: 59
+  opponent_score: 0
+  attendance: 109639
+- season: 2022
+  date: '2022-09-24'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 4
+  result: W
+  michigan: 34
+  opponent_score: 27
+  attendance: 110225
+- season: 2022
+  date: '2022-10-01'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Iowa
+  opponent_full: Iowa Hawkeyes
+  site: away
+  venue: Kinnick Stadium
+  city: Iowa City, IA
+  tv: Fox
+  michigan_rank: 4
+  result: W
+  michigan: 27
+  opponent_score: 14
+  attendance: 69250
+- season: 2022
+  date: '2022-10-08'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: away
+  venue: Memorial Stadium (Bloomington, IN)
+  city: Bloomington, IN
+  tv: Fox
+  michigan_rank: 4
+  result: W
+  michigan: 31
+  opponent_score: 10
+  attendance: 50805
+- season: 2022
+  date: '2022-10-15'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox, ERADM
+  opponent_rank: 10
+  michigan_rank: 5
+  result: W
+  michigan: 41
+  opponent_score: 17
+  attendance: 110812
+- season: 2022
+  date: '2022-10-29'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  michigan_rank: 4
+  result: W
+  michigan: 29
+  opponent_score: 7
+  attendance: 111083
+- season: 2022
+  date: '2022-11-05'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: away
+  venue: SHI Stadium
+  city: Piscataway, NJ
+  tv: BTN
+  michigan_rank: 5
+  result: W
+  michigan: 52
+  opponent_score: 17
+  attendance: 51117
+  venue_note: called HighPoint.com Stadium until 2019
+- season: 2022
+  date: '2022-11-12'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Nebraska
+  opponent_full: Nebraska Cornhuskers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC
+  result: W
+  michigan: 34
+  opponent_score: 3
+  attendance: 110192
+- season: 2022
+  date: '2022-11-19'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Illinois
+  opponent_full: Illinois Fighting Illini
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: ABC, ERADM
+  michigan_rank: 3
+  result: W
+  michigan: 19
+  opponent_score: 17
+  attendance: 110433
+- season: 2022
+  date: '2022-11-26'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: away
+  venue: Ohio Stadium
+  city: Columbus, OH
+  tv: Fox
+  opponent_rank: 2
+  michigan_rank: 3
+  result: W
+  michigan: 45
+  opponent_score: 23
+  attendance: 106787
+- season: 2022
+  date: '2022-12-03'
+  weekday: Sat
+  kickoff_et: 8:00 PM
+  opponent: Purdue
+  opponent_full: Purdue Boilermakers
+  site: neutral
+  venue: Lucas Oil Stadium
+  city: Indianapolis, IN
+  tv: Fox
+  michigan_rank: 2
+  result: W
+  michigan: 43
+  opponent_score: 22
+  attendance: 67107
+  game: Big Ten Championship Game
+- season: 2022
+  date: '2022-12-31'
+  weekday: Sat
+  kickoff_et: 4:00 PM
+  opponent: TCU
+  opponent_full: TCU Horned Frogs
+  site: neutral
+  venue: State Farm Stadium
+  city: Glendale, AZ
+  tv: ESPN, ERADM
+  opponent_rank: 3
+  michigan_rank: 2
+  result: L
+  michigan: 45
+  opponent_score: 51
+  attendance: 71723
+  game: CFP Semifinal at the Vrbo Fiesta Bowl
+- season: 2023
+  date: '2023-09-02'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: East Carolina
+  opponent_full: East Carolina Pirates
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Peacock
+  michigan_rank: 2
+  result: W
+  michigan: 30
+  opponent_score: 3
+  attendance: 109480
+- season: 2023
+  date: '2023-09-09'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: UNLV
+  opponent_full: UNLV Rebels
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: CBS
+  michigan_rank: 2
+  result: W
+  michigan: 35
+  opponent_score: 7
+  attendance: 109482
+- season: 2023
+  date: '2023-09-16'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Bowling Green
+  opponent_full: Bowling Green Falcons
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 2
+  result: W
+  michigan: 31
+  opponent_score: 6
+  attendance: 109955
+- season: 2023
+  date: '2023-09-23'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Rutgers
+  opponent_full: Rutgers Scarlet Knights
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: BTN
+  michigan_rank: 2
+  result: W
+  michigan: 31
+  opponent_score: 7
+  attendance: 109756
+- season: 2023
+  date: '2023-09-30'
+  weekday: Sat
+  kickoff_et: 3:30 PM
+  opponent: Nebraska
+  opponent_full: Nebraska Cornhuskers
+  site: away
+  venue: Memorial Stadium (Lincoln, NE)
+  city: Lincoln, NE
+  tv: Fox
+  michigan_rank: 2
+  result: W
+  michigan: 45
+  opponent_score: 7
+  attendance: 87134
+- season: 2023
+  date: '2023-10-07'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Minnesota
+  opponent_full: Minnesota Golden Gophers
+  site: away
+  venue: Huntington Bank Stadium
+  city: Minneapolis, MN
+  tv: NBC, Peacock
+  michigan_rank: 2
+  result: W
+  michigan: 52
+  opponent_score: 10
+  attendance: 52179
+  venue_note: called TCF Bank Stadium until 2021
+- season: 2023
+  date: '2023-10-14'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Indiana
+  opponent_full: Indiana Hoosiers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  michigan_rank: 2
+  result: W
+  michigan: 52
+  opponent_score: 7
+  attendance: 110264
+- season: 2023
+  date: '2023-10-21'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Michigan State
+  opponent_full: Michigan State Spartans
+  site: away
+  venue: Spartan Stadium
+  city: East Lansing, MI
+  tv: NBC
+  michigan_rank: 2
+  result: W
+  michigan: 49
+  opponent_score: 0
+  attendance: 74206
+- season: 2023
+  date: '2023-11-04'
+  weekday: Sat
+  kickoff_et: 7:30 PM
+  opponent: Purdue
+  opponent_full: Purdue Boilermakers
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: NBC
+  michigan_rank: 3
+  result: W
+  michigan: 41
+  opponent_score: 13
+  attendance: 110245
+- season: 2023
+  date: '2023-11-11'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Penn State
+  opponent_full: Penn State Nittany Lions
+  site: away
+  venue: Beaver Stadium
+  city: University Park, PA
+  tv: Fox
+  opponent_rank: 10
+  michigan_rank: 3
+  result: W
+  michigan: 24
+  opponent_score: 15
+  attendance: 110856
+- season: 2023
+  date: '2023-11-18'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Maryland
+  opponent_full: Maryland Terrapins
+  site: away
+  venue: SECU Stadium
+  city: College Park, MD
+  tv: Fox
+  michigan_rank: 3
+  result: W
+  michigan: 31
+  opponent_score: 24
+  attendance: 49546
+  venue_note: called Byrd Stadium until 2015, Maryland Stadium 2015-2022
+- season: 2023
+  date: '2023-11-25'
+  weekday: Sat
+  kickoff_et: 12:00 PM
+  opponent: Ohio State
+  opponent_full: Ohio State Buckeyes
+  site: home
+  venue: Michigan Stadium
+  city: Ann Arbor, MI
+  tv: Fox
+  opponent_rank: 2
+  michigan_rank: 3
+  result: W
+  michigan: 30
+  opponent_score: 24
+  attendance: 110615
+- season: 2023
+  date: '2023-12-02'
+  weekday: Sat
+  kickoff_et: 8:00 PM
+  opponent: Iowa
+  opponent_full: Iowa Hawkeyes
+  site: neutral
+  venue: Lucas Oil Stadium
+  city: Indianapolis, IN
+  tv: Fox
+  opponent_rank: 16
+  michigan_rank: 2
+  result: W
+  michigan: 26
+  opponent_score: 0
+  attendance: 67842
+  game: Big Ten Championship
+- season: 2023
+  date: '2024-01-01'
+  weekday: Mon
+  kickoff_et: 5:00 PM
+  opponent: Alabama
+  opponent_full: Alabama Crimson Tide
+  site: neutral
+  venue: Rose Bowl
+  city: Pasadena, CA
+  tv: ESPN, ERADM
+  opponent_rank: 4
+  michigan_rank: 1
+  result: W
+  michigan: 27
+  opponent_score: 20
+  attendance: 96371
+  game: CFP Semifinal at the Rose Bowl Game Pres. by Prudential
+- season: 2023
+  date: '2024-01-08'
+  weekday: Mon
+  kickoff_et: 7:30 PM
+  opponent: Washington
+  opponent_full: Washington Huskies
+  site: neutral
+  venue: Reliant Stadium
+  city: Houston, TX
+  tv: ESPN, ERADM
+  opponent_rank: 2
+  michigan_rank: 1
+  result: W
+  michigan: 34
+  opponent_score: 13
+  attendance: 72808
+  game: CFP National Championship Pres. by AT&T
+  venue_note: NRG Stadium since 2014; ESPN's data kept the old name

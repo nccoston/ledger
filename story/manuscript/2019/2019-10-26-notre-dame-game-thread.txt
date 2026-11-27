@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 26, 2019, 7:30 PM ET, ABC. No. 8 Notre Dame Fighting Irish, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 45, Notre Dame 14. Attendance 111,909.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-10-26 18:41
+subject: GAME THREAD: Notre Dame
+---
+7:30 on ABC. Night game, so pace yourselves. Keep it in here.

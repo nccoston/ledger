@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 5, 2019, 12:00 PM ET, Fox. No. 14 Iowa Hawkeyes, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 10, Iowa 3. Attendance 111,519.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-10-05 11:06
+subject: GAME THREAD: Iowa
+---
+Noon on Fox. Keep it in here.

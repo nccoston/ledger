@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 8, 2018, 12:00 PM ET, FS1. Western Michigan Broncos, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 49, Western Michigan 3. Attendance 110,814.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-09-08 11:09
+subject: GAME THREAD: Western Michigan
+---
+Noon on FS1. Keep it in here.

@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Thu Sep 3, 2015, 8:30 PM ET, FS1. Utah Utes, at Rice-Eccles Stadium, Salt Lake City, UT.
+# Final: Michigan 17, Utah 24. Attendance 47,825.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-09-03 19:48
+subject: GAME THREAD: Utah
+---
+8:30 on FS1 from Salt Lake City. Night game, so pace yourselves. Keep it in here.

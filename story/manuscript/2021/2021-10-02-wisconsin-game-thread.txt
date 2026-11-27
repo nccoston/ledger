@@ -1,0 +1,14 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 2, 2021, 12:00 PM ET, Fox. Wisconsin Badgers, at Camp Randall Stadium, Madison, WI.
+# Final: Michigan 38, Wisconsin 17. Attendance 74,855.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2021-10-02 11:12
+subject: GAME THREAD: Wisconsin
+---
+Noon on Fox from Madison. We will have it on at the house if anyone is around.
+
+Go Blue, be well.

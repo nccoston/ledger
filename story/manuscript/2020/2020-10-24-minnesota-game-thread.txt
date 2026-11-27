@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 24, 2020, 7:30 PM ET, ABC. No. 21 Minnesota Golden Gophers, at Huntington Bank Stadium, Minneapolis, MN.
+# Final: Michigan 49, Minnesota 24. Attendance 589.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2020-10-24 18:47
+subject: GAME THREAD: Minnesota
+---
+7:30 on ABC from Minneapolis. Night game, so pace yourselves. Keep it in here.

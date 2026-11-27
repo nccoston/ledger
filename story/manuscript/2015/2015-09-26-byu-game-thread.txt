@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 26, 2015, 12:00 PM ET, ABC, ESPN3. No. 22 BYU Cougars, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 31, BYU 0. Attendance 108,940.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-09-26 11:09
+subject: GAME THREAD: BYU
+---
+Noon on ABC. Keep it in here.

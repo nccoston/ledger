@@ -1,0 +1,14 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 29, 2022, 7:30 PM ET, ABC. Michigan State Spartans, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 29, Michigan State 7. Attendance 111,083.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2022-10-29 18:45
+subject: GAME THREAD: Michigan State
+---
+7:30 on ABC. Tailgate is at the usual spot from three hours before. Come find us.
+
+Go Blue, be well.

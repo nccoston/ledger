@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 7, 2019, 12:00 PM ET, Fox. Army Black Knights, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 24, Army 21. Attendance 111,747.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2019-09-07 11:19
+subject: GAME THREAD: Army
+---
+Noon on Fox. Keep it in here.

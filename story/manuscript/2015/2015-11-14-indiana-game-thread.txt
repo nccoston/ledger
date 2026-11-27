@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 14, 2015, 3:30 PM ET, ABC. Indiana Hoosiers, at Memorial Stadium (Bloomington, IN), Bloomington, IN.
+# Final: Michigan 48, Indiana 41. Attendance 49,557.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-11-14 14:39
+subject: GAME THREAD: Indiana
+---
+3:30 on ABC from Bloomington. Keep it in here.

@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Nov 17, 2018, 4:00 PM ET, FS1. Indiana Hoosiers, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 31, Indiana 20. Attendance 110,118.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-11-17 15:18
+subject: GAME THREAD: Indiana
+---
+4 on FS1. Keep it in here.

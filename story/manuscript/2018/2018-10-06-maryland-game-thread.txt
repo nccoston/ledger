@@ -1,0 +1,12 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Oct 6, 2018, 12:00 PM ET, ABC. Maryland Terrapins, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 42, Maryland 21. Attendance 109,531.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: HooverSt
+time: 2018-10-06 11:09
+subject: GAME THREAD: Maryland
+---
+Noon on ABC. Keep it in here.

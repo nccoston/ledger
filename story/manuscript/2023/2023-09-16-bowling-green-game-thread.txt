@@ -1,0 +1,14 @@
+# Game thread skeleton, written by tools/skeleton.py from story/schedule.yaml.
+# Sat Sep 16, 2023, 7:30 PM ET, BTN. Bowling Green Falcons, Michigan Stadium, Ann Arbor, MI.
+# Final: Michigan 31, Bowling Green 6. Attendance 109,955.
+# Nothing past this line is known. Scoring plays, weather and stats need a source before a post names them.
+
+=== post
+label: op
+handle: FaceValue
+time: 2023-09-16 18:48
+subject: GAME THREAD: Bowling Green
+---
+7:30 on BTN. Tailgate is at the usual spot from three hours before. Come find us.
+
+Go Blue, be well.
