@@ -1,0 +1,11 @@
+.git
+.gitignore
+docs
+tests
+BUILD.md
+CLAUDE.md
+README.md
+render.yaml
+**/__pycache__
+**/*.pyc
+**/data

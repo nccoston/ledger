@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ledger
+    runtime: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATA_DIR
+        value: /srv/data
+      - key: STAGING_PASSWORD
+        sync: false
