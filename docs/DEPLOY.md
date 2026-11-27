@@ -22,12 +22,16 @@ board's repository or service.
 2. It will ask for `STAGING_PASSWORD`, because the blueprint marks it
    `sync: false`. Set it. The whole site then sits behind that password and
    tells search engines to stay out.
-3. Wait for the first deploy. The service address is `ledger.onrender.com`.
+3. Wait for the first deploy. Render assigns the service address; the bare
+   `ledger` subdomain was taken, so ours is `ledger-1j1i.onrender.com`.
    Never share it; it is a tell.
 4. Register the real domain and attach it under the service's Settings,
    Custom Domains, the same way the real board's was attached. Put the
-   domain on Cloudflare and add a Response Header Transform Rule removing
-   `x-render-origin-server`, `rndr-id` and `via`.
+   domain on Cloudflare (proxied, orange cloud) and add a Response Header
+   Transform Rule: Rules, Transform Rules, Modify Response Header, applying
+   to all incoming requests, with three "Remove" actions for
+   `x-render-origin-server`, `rndr-id` and `via`. Check with
+   `curl -I https://DOMAIN/` that none of the three remain.
 5. Set `moved_on` in `story/board.yaml` to the domain's real registration
    date and write the `moved_note`.
 6. At launch, unset `STAGING_PASSWORD` (or keep it until the premiere).
