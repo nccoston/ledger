@@ -8,8 +8,10 @@ Run locally:
     python app.py            # http://localhost:8080
 
 Production:  gunicorn -b 0.0.0.0:8080 app:app
-Data lives in $DATA_DIR/board.db (default ./data/board.db).
-The board's name, header and link bar come from story/board.yaml.
+The database is $DATA_DIR/board.db (default ./data/board.db), built by
+tools/seed.py from the manuscript and opened read-only here: nothing a
+visitor does can write to it. The board's name, header and link bar come
+from story/board.yaml.
 """
 
 import os
@@ -25,7 +27,7 @@ from flask import (Flask, abort, flash, g, redirect, render_template, request,
                    session, url_for)
 from markupsafe import Markup
 from werkzeug.middleware.proxy_fix import ProxyFix
-from werkzeug.security import check_password_hash, generate_password_hash
+
 
 from postmarkup import render_post
 from story import load_board
@@ -70,11 +72,12 @@ DEFAULT_SETTINGS = {
 # ----------------------------------------------------------------- database
 
 def get_db():
+    """The seeded database, read-only. SQLite refuses every write on this
+    connection, whatever the code above it tries."""
     if "db" not in g:
-        g.db = sqlite3.connect(DB_PATH)
+        g.db = sqlite3.connect("file:%s?mode=ro" % DB_PATH, uri=True)
         g.db.row_factory = sqlite3.Row
-        g.db.execute("PRAGMA foreign_keys = ON")
-        g.db.execute("PRAGMA busy_timeout = 10000")
+        g.db.execute("PRAGMA query_only = ON")
     return g.db
 
 
@@ -85,14 +88,10 @@ def close_db(_exc):
         db.close()
 
 
-def init_db():
-    db = sqlite3.connect(DB_PATH)
-    db.executescript((APP_DIR / "schema.sql").read_text())
-    for key, value in DEFAULT_SETTINGS.items():
-        db.execute("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)",
-                   (key, value))
-    db.commit()
-    db.close()
+def check_db():
+    """The app never creates or changes the database; the seed does."""
+    if not DB_PATH.exists():
+        raise RuntimeError("no database at %s: run tools/seed.py first" % DB_PATH)
 
 
 def get_setting(key):
@@ -352,14 +351,8 @@ def register():
         elif db.execute("SELECT 1 FROM users WHERE handle = ?", (handle,)).fetchone():
             flash("That handle is taken.")
         else:
-            cur = db.execute(
-                "INSERT INTO users (handle, password_hash, created_at)"
-                " VALUES (?, ?, ?)",
-                (handle, generate_password_hash(password), now_utc_iso()))
-            db.commit()
-            session.clear()
-            session["user_id"] = cur.lastrowid
-            session.permanent = True
+            # new handles were approved by hand. Nothing is kept.
+            flash("Thanks. New handles are approved by hand; check back in a day or two.")
             return redirect(url_for("index", board_name="main"))
     return render_template("register.html", closed=False)
 
@@ -367,22 +360,8 @@ def register():
 @app.route("/login", methods=["GET", "POST"])
 def login():
     if request.method == "POST":
-        handle = request.form.get("handle", "").strip()
-        password = request.form.get("password", "")
-        row = get_db().execute("SELECT * FROM users WHERE handle = ?", (handle,)).fetchone()
-        if row and check_password_hash(row["password_hash"], password):
-            if row["is_banned"]:
-                flash("This account is banned.")
-            else:
-                session.clear()
-                session["user_id"] = row["id"]
-                session.permanent = True
-                target = request.args.get("next") or url_for("index", board_name="main")
-                if not target.startswith("/"):
-                    target = url_for("index", board_name="main")
-                return redirect(target)
-        else:
-            flash("Wrong handle or password.")
+        # no password on this board can match, and no session is ever set
+        flash("Wrong handle or password.")
     return render_template("login.html")
 
 
@@ -407,7 +386,7 @@ def robots_txt():
     return app.response_class(ROBOTS_TXT, mimetype="text/plain")
 
 
-init_db()
+check_db()
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 8080)), debug=False)
