@@ -1,0 +1,32 @@
+# Board identity and timeline settings.
+# Values marked PLACEHOLDER are stand-ins so the fixtures load. Nick sets the real ones.
+
+name: "BOARD NAME"                 # PLACEHOLDER. Not The Victors.
+timezone: America/Detroit          # board local time for every manuscript timestamp
+
+founded: 2015-01-10                # PLACEHOLDER. First possible post date.
+ends: 2024-01-09                   # PLACEHOLDER. Last possible post date (title-night thread).
+
+# Posts lost "in the server move". No manuscript post may fall inside this range.
+lost_range:
+  start: 2016-01-01                # PLACEHOLDER edge
+  end: 2017-12-31                  # PLACEHOLDER edge
+
+# Post numbering.
+id_start: 1                        # PLACEHOLDER
+id_jumps: []                       # e.g. - {after: 2015-12-31, skip: 40000}
+
+# Identity text shown on the page. All PLACEHOLDER.
+header: "HEADER TEXT"
+rules: "RULES TEXT"
+staff_block: "STAFF BLOCK"
+link_bar: []
+announcement: ""
+
+# The header note explaining why the board is at this address.
+# The domain's registration date is public, so this date should match the real one.
+moved_on: "PLACEHOLDER"
+moved_note: "PLACEHOLDER"
+
+# Shown on the registration page. Whether this address exists is an open decision.
+registration_contact: "PLACEHOLDER"

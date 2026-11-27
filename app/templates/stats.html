@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}Board Stats - {{ site_title }}{% endblock %}
+
+{% block content %}
+<div class="message-box">
+  <h2>Board Stats</h2>
+  <p class="byline">{{ total }} posts by {{ members }} members.
+    Board rush hour: <b>{{ rush_label }}</b> ({{ rush_count }} posts).
+    {% if changelog_count %}&middot;
+    <a href="{{ url_for('changelog') }}">The running log</a>
+    ({{ changelog_count }} changes){% endif %}</p>
+
+  <h3>Volume Leaders</h3>
+  <table class="admin-table">
+    <tr><th></th><th>Poster</th><th>Posts</th></tr>
+    {% for p in top_posters %}
+    <tr><td>{{ loop.index }}</td><td><b>{{ p['author_name'] }}</b></td>
+        <td>{{ p['c'] }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <h3>Most-Replied Threads</h3>
+  <table class="admin-table">
+    <tr><th></th><th>Thread</th><th>By</th><th>Replies</th></tr>
+    {% for t in top_threads %}
+    <tr>
+      <td>{% if loop.index == 1 %}&#128172;{% else %}{{ loop.index }}{% endif %}</td>
+      <td><a href="{{ url_for('message', message_id=t['id']) }}">{{ t['subject'][:80] }}</a></td>
+      <td><b>{{ t['author_name'] }}</b></td>
+      <td>{{ t['replies'] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+
+  {% if busiest %}
+  <h3>Busiest day</h3>
+  <p><b>{{ busiest.label }}</b> &mdash; {{ '{:,}'.format(busiest.posts) }}
+    post{{ '' if busiest.posts == 1 else 's' }}.
+    {% if peak and peak['day'] != busiest.day %}
+    <br>Most visitors: <b>{{ peak_label }}</b> &mdash;
+      {{ '{:,}'.format(peak['uniques']) }} visitor{{ '' if peak['uniques'] == 1 else 's' }},
+      {{ '{:,}'.format(peak['pageviews']) }} pageviews.
+    {% elif peak %}
+    <br>Also the most visitors: {{ '{:,}'.format(peak['uniques']) }},
+      and {{ '{:,}'.format(peak['pageviews']) }} pageviews.
+    {% endif %}</p>
+  {% endif %}
+
+  {% if traffic_days %}
+  <h3>Traffic</h3>
+  <p class="hint">Counts only — no individual tracking, nothing tied to handles.
+    {{ month_name }} so far: <b>{{ month['uv'] }}</b> daily visitors,
+    <b>{{ month['pv'] }}</b> pageviews.</p>
+  <table class="admin-table">
+    <tr><th>Day</th><th>Visitors</th><th>Members</th><th>Lurkers</th><th>Pageviews</th><th>Robots</th></tr>
+    {% for d in traffic_days %}
+    <tr><td>{{ d['day'] }}</td><td>{{ d['uniques'] }}</td>
+      <td>{% if d['member_accounts'] %}{{ d['member_accounts'] }}{% else %}&mdash;{% endif %}</td>
+      <td>{% if d['member_uniques'] %}{{ d['uniques'] - d['member_uniques'] }}{% else %}&mdash;{% endif %}</td>
+      <td>{{ d['pageviews'] }}</td>
+      <td>{% if d['robots'] %}{{ d['robots'] }}{% else %}&mdash;{% endif %}</td></tr>
+    {% endfor %}
+  </table>
+  <p class="hint"><b>Members</b> are distinct accounts that visited, however
+    many phones and laptops they used. <b>Visitors</b> and <b>Lurkers</b> are
+    devices for a day, not people &mdash; a phone that changes address on the
+    way to work is two &mdash; so Lurkers overstates readers. <b>Robots</b>
+    are requests from crawlers that said so; they're kept out of everything
+    else. Dashes mean the board wasn't counting that yet.</p>
+  {% endif %}
+  {% if amazon_tag %}
+  <p class="hint affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+  {% endif %}
+
+</div>
+{% endblock %}

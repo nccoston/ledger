@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Victard Bowl - {{ site_title }}{% endblock %}
+
+{% block content %}
+<div class="bowl-wrap">
+  <canvas id="bowl" width="320" height="180"></canvas>
+</div>
+<script>window.BOWL = {{ bowl_cfg | tojson }};</script>
+<script src="{{ url_for('static', filename='bowl.js') }}"></script>
+{% endblock %}

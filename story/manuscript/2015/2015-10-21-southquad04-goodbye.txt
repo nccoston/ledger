@@ -1,0 +1,27 @@
+# FIXTURE. Placeholder posts for testing the loader. Nick rewrites all of this.
+# Tests a clue tag: the first post breaks southquad04's lowercase rule on purpose.
+
+=== post
+label: op
+handle: southquad04
+time: 2015-10-21 09:12
+subject: Stepping away for a while
+clue: First post he has ever capitalized. The voice break is intentional.
+---
+I am going to take a break from the board. Work has gotten busy and I need to focus on some things at home. Thank you all for the good times this season. Go Blue.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-21 09:40
+subject: We'll miss you. Come back for The Game! nm
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2015-10-21 10:03
+subject: Take care of yourself
+---
+Good having you up here Saturday, even with how it ended. The door is always open.
+
+Go Blue, be well.

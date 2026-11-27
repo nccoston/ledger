@@ -1,0 +1,756 @@
+:root {
+  --bg: #fff;
+  --text: #000;
+  --link: #00e;
+  --link-visited: #551a8b;
+  --muted: #333;
+  --hint: #555;
+  --faint: #777;
+  --border: #999;
+  --table-border: #bbb;
+  --flash-bg: #ffeaea;
+  --flash-border: #c00;
+  --success-bg: #e8f7e8;
+  --success-border: #2a7d2a;
+  --input-bg: #fff;
+  --input-text: #000;
+  --stripe: #f4f4f4;
+}
+/* the hidden third theme — found by clicking "by" in the footer */
+:root[data-theme="goblue"] {
+  --bg: #00274C;
+  --text: #FFCB05;
+  --link: #FFCB05;
+  --link-visited: #c4a339;   /* read links: antique gold, still legible */
+  --muted: #e8c93a;
+  --hint: #d9bc2e;
+  --faint: #b89f28;
+  --border: #FFCB05;
+  --table-border: #3d5a7d;
+  --flash-bg: #3a1f1f;
+  --flash-border: #ff9d9d;
+  --success-bg: #1e3320;
+  --success-border: #8fe08f;
+  --input-bg: #001b36;
+  --input-text: #FFCB05;
+  --stripe: #003058;
+}
+:root[data-theme="goblue"] button {
+  background: #FFCB05;
+  color: #00274C;
+  border-color: #00274C;
+}
+:root[data-theme="goblue"] .inline-form button {
+  background: none;
+  color: var(--link);
+}
+:root[data-theme="goblue"] .gameday { border-color: #FFCB05; }
+:root[data-theme="goblue"] .bigpoll { border-color: #FFCB05; }
+
+:root[data-theme="dark"] {
+  --bg: #1a1a1b;
+  --text: #d7d7d7;
+  --link: #8ab4f8;
+  --link-visited: #c58af9;
+  --muted: #aaa;
+  --hint: #999;
+  --faint: #888;
+  --border: #555;
+  --table-border: #444;
+  --flash-bg: #3a1f1f;
+  --flash-border: #c66;
+  --success-bg: #1e3320;
+  --success-border: #5cb85c;
+  --input-bg: #2a2a2b;
+  --input-text: #ddd;
+  --stripe: #222;
+}
+
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 13px;
+  background: var(--bg);
+  color: var(--text);
+  margin: 12px 16px;
+}
+a { color: var(--link); }
+a:visited { color: var(--link-visited); }
+a.read { color: var(--link-visited); }  /* read on another device */
+.nb { white-space: nowrap; }
+
+/* one button look on every platform (iOS renders bare buttons as blue pills):
+   blue with maize text, matching the Go Blue flash banner */
+button {
+  -webkit-appearance: none;
+  appearance: none;
+  font-family: inherit;
+  font-size: 13px;
+  background: #00274C;
+  color: #FFCB05;
+  border: 1px solid #FFCB05;
+  border-radius: 3px;
+  padding: 3px 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  body { margin: 12px 8px; }
+  .links-row, .nav-row { font-size: 12px; }
+}
+
+.header-block { font-size: 12px; }
+.header-block ol { margin: 4px 0 8px 24px; padding: 0; }
+.pinned-row { margin: 10px 0 0; font-size: 12px; }
+
+.board-title {
+  text-align: center;
+  font-size: 22px;
+  margin: 14px 0 10px;
+}
+.board-title a, .board-title a:visited {
+  color: inherit;
+  text-decoration: none;
+}
+.links-row, .nav-row, .page-row {
+  text-align: center;
+  margin: 9px 0;
+}
+
+.flash {
+  border: 1px solid var(--flash-border);
+  background: var(--flash-bg);
+  padding: 4px 10px;
+  margin: 10px auto;
+  max-width: 600px;
+  text-align: center;
+}
+.flash-success {
+  /* maize and blue in every theme */
+  border: 2px solid #FFCB05;
+  background: #00274C;
+  color: #FFCB05;
+  font-weight: bold;
+}
+.flash-m {
+  height: 16px;
+  vertical-align: -3px;
+  margin: 0 5px;
+}
+
+ul.thread-list, ul.thread-list ul {
+  list-style-type: disc;
+  margin: 4px 0 4px 22px;
+  padding: 0;
+}
+ul.thread-list ul { list-style-type: circle; }
+ul.thread-list ul ul { list-style-type: square; }
+ul.thread-list li { margin: 5px 0; }
+.byline { font-size: 11px; }
+.byline b { font-size: 12px; }
+.byline i { color: var(--muted); }
+
+.message-box {
+  margin: 12px 0;
+  max-width: 1100px;
+}
+.message-box h2 { margin: 0 0 4px; font-size: 22px; }
+.message-body { margin: 12px 0; overflow-x: auto; }
+.message-body img { max-width: 100%; }
+/* poster-chosen display sizes; the picture links to its full-size self */
+img.img-small { max-width: min(200px, 100%); }
+img.img-medium { max-width: min(420px, 100%); }
+img.img-large { max-width: min(720px, 100%); }
+/* one horizontal row of radios; outranks the form's block-label rule */
+form.board-form label.size-opt {
+  display: inline;
+  font-weight: normal;
+  margin: 0 14px 0 0;
+}
+.size-row { margin: 4px 0 0; }
+video.clip { max-width: 100%; width: 560px; }
+
+form.board-form { max-width: 640px; margin: 12px 0; }
+form.board-form label { display: block; margin-top: 10px; font-weight: bold; }
+form.board-form input[type=text],
+form.board-form input[type=password],
+form.board-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 13px;
+  /* generous side padding: on a phone this is the difference between
+     tapping just past what you typed and missing the field entirely */
+  padding: 5px 10px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  border: 1px solid var(--border);
+}
+form.board-form textarea { height: 160px; }
+/* jjwalker: the subject bar ran to the very edge of the screen, so getting
+   the caret back to the end of a long subject took precision engineering.
+   Hold it in, clear of where phones put their edge-swipe. This has to sit
+   AFTER the width:100% above — same specificity, so last one wins. */
+@media (max-width: 480px) {
+  form.board-form input[type=text],
+  form.board-form input[type=password],
+  form.board-form textarea { width: calc(100% - 12px); }
+}
+form.board-form button {
+  margin-top: 12px;
+  font-size: 13px;
+  padding: 4px 14px;
+}
+.hint { font-size: 11px; color: var(--hint); font-weight: normal; }
+
+table.admin-table { border-collapse: collapse; }
+table.admin-table td, table.admin-table th {
+  border: 1px solid var(--table-border);
+  padding: 3px 8px;
+  font-size: 12px;
+}
+.inline-form { display: inline; }
+/* per-user actions tuck behind a link-looking Manage toggle */
+.manage-details { display: inline; }
+.manage-details summary {
+  display: inline;
+  cursor: pointer;
+  color: var(--link);
+  text-decoration: underline;
+  list-style: none;
+}
+.manage-details summary::-webkit-details-marker { display: none; }
+.manage-details[open] summary { font-weight: bold; }
+
+.user-table { width: 100%; }
+.user-table tr:nth-child(even) td { background: var(--stripe); }
+.user-table td { padding: 5px 10px; }
+.row-actions { white-space: nowrap; font-size: 11px; color: var(--faint); }
+.row-actions .inline-form button { font-size: 11px; }
+.row-actions .manage-details summary { font-size: 11px; }
+.user-flag {
+  font-size: 10px;
+  font-weight: bold;
+  color: var(--hint);
+  text-transform: uppercase;
+}
+.flag-banned { color: var(--flash-border); }
+/* inline actions read as links, matching Edit Post / Back to the board */
+.inline-form button {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-size: 13px;
+  font-weight: normal;
+  color: var(--link);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 11px;
+  color: var(--faint);
+}
+.footer a { color: var(--faint); }
+.footer .affiliate-note { font-size: 10px; }
+.legacy-tag { font-size: 10px; color: var(--faint); }
+.poll-tag { font-size: 10px; color: var(--link); font-weight: bold; }
+.chat-sys { color: var(--faint); font-style: italic; text-align: center; }
+.chat-mention { background: rgba(255, 203, 5, 0.22); }  /* your handle came up */
+
+.hof-year { border-top: 1px solid var(--border); padding-top: 10px; }
+.hof-year h3 { margin: 0 0 4px; font-size: 15px; }
+
+.hof-entry {
+  border: 2px solid #FFCB05;
+  padding: 12px 16px;
+  margin: 16px 0;
+}
+
+.poll-box {
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  margin: 12px 0;
+  max-width: 480px;
+}
+.poll-opt { display: block; margin: 4px 0; font-weight: normal; }
+.poll-change summary { cursor: pointer; margin-top: 8px; }
+
+/* ------- big maize-and-blue poll widget (message pages) ------- */
+.bigpoll {
+  border: 2px solid #00274C;
+  margin: 16px 0;
+  max-width: 640px;
+}
+:root[data-theme="dark"] .bigpoll { border-color: #FFCB05; }
+.bigpoll-head {
+  background: #00274C;
+  color: #FFCB05;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 2px;
+  padding: 7px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.bigpoll-head span { letter-spacing: 0; font-size: 12px; }
+.bigpoll-body { padding: 12px 16px 14px; }
+.bigpoll-opt {
+  display: block;
+  font-size: 15px;
+  margin: 8px 0;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+.bigpoll-opt:hover { background: var(--stripe); }
+.bigpoll-result { margin: 14px 0; }
+.bigpoll-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+.bigpoll-leader .bigpoll-line { font-weight: bold; }
+.bigpoll-pct { font-weight: bold; white-space: nowrap; }
+.bigpoll-n { font-weight: normal; color: var(--hint); font-size: 12px; }
+.bigpoll-your { color: var(--success-border); font-size: 12px; font-weight: bold; }
+.bigpoll-track {
+  height: 20px;
+  background: var(--stripe);
+  border: 1px solid var(--border);
+}
+.bigpoll-bar {
+  height: 100%;
+  min-width: 3px;
+  background: #8ea6bd;
+  transform-origin: left;
+  animation: bigpoll-grow 0.7s ease-out;
+}
+.bigpoll-leader .bigpoll-bar { background: #FFCB05; }
+@keyframes bigpoll-grow { from { transform: scaleX(0); } }
+
+#live-scores-box {
+  border: 1px solid var(--border);
+  padding: 5px 14px 7px;
+  margin: 8px auto 12px;
+  max-width: 760px;
+  text-align: left;
+}
+#live-scores-box summary { cursor: pointer; font-size: 12px; }
+#live-scores {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 2px 16px;
+  padding-top: 5px;
+}
+.score-row { margin: 3px 0; font-size: 12px; }
+
+.chat-rocking { text-align: center; font-size: 13px; margin: 10px 0; }
+.chat-rocking a { font-weight: bold; }
+
+/* the quiet Monday-to-kickoff pick 'em pointer (game day gets the banner) */
+.pickem-line { text-align: center; font-size: 13px; margin: 10px 0; }
+
+/* per-device text size (Settings) — scales the whole page like ctrl-plus,
+   for phones and the home-screen install where browser zoom isn't handy */
+:root[data-textsize="large"] body { zoom: 1.15; }
+:root[data-textsize="huge"] body { zoom: 1.35; }
+
+/* Victard Bowl: the canvas is 320x180 logical pixels, scaled crisp */
+.bowl-wrap { max-width: 960px; margin: 8px auto; }
+#bowl {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  touch-action: none;
+  background: #1c2a1c;
+  border: 2px solid #00274C;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.bowl-help { text-align: center; margin: 6px 0; }
+/* admin: who has tried it */
+.bowl-tally { margin: 10px 0 4px; }
+tr.bowl-looker td { opacity: 0.72; }
+
+/* the settings page */
+.replies-count a { font-weight: bold; }
+.replies-list { list-style: none; padding: 0; margin: 10px 0; }
+.replies-list li { margin: 8px 0; }
+.replies-list .byline { margin: 2px 0 0; }
+.settings-box { max-width: 560px; }
+.setting-group { margin: 18px 0; }
+.setting-group h3 { margin: 0 0 8px; font-size: 15px; }
+.setting-choices { display: flex; gap: 8px; flex-wrap: wrap; }
+.setting-choices button {
+  font-weight: normal;
+  padding: 6px 16px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  border: 1px solid var(--border);
+}
+.setting-choices button.chosen {
+  background: #00274C;
+  color: #FFCB05;
+  border-color: #FFCB05;
+  font-weight: bold;
+}
+.setting-choices .size-normal { font-size: 13px; }
+.setting-choices .size-large { font-size: 16px; }
+.setting-choices .size-huge { font-size: 20px; }
+.setting-choices button span { font-size: 11px; vertical-align: middle; }
+/* feedback radios: one per line, plain weight (outranks board-form's bold block labels) */
+form.board-form label.fb-kind { font-weight: normal; margin-top: 4px; }
+form.board-form label.fb-kind input { margin-right: 4px; }
+
+/* fight song button inside the game day banner */
+.gameday-song { font-size: 12.5px; margin-top: 4px; }
+.gameday-song a { color: inherit; font-weight: bold; }
+
+/* maize-and-blue banner on the homepage whenever Michigan plays today */
+.gameday {
+  background: #FFCB05;
+  color: #00274C;
+  border: 3px solid #00274C;
+  max-width: 640px;
+  margin: 10px auto 12px;
+  padding: 10px 16px 12px;
+  text-align: center;
+}
+.gameday-title {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+.gameday-live { font-size: 11px; letter-spacing: 1px; vertical-align: 2px; }
+.gd-flag { height: 30px; vertical-align: -8px; margin: 0 2px; }
+@media (max-width: 480px) { .gd-flag { height: 24px; vertical-align: -6px; } }
+.gameday-line { font-size: 15px; font-weight: bold; margin: 5px 0 4px; }
+.gameday-pickem { font-size: 12.5px; margin: 2px 0 4px; }
+.gameday-links { font-size: 12px; }
+.gameday a { color: #00274C; font-weight: bold; }
+
+.pod-box {
+  border: 1px solid var(--border);
+  padding: 5px 14px 7px;
+  margin: 8px auto 12px;
+  max-width: 640px;
+  text-align: left;
+}
+.pod-box summary { cursor: pointer; font-size: 12px; }
+.pod-box .yt-embed iframe { width: 100%; }
+.score-tag { color: var(--faint); font-size: 10px; }
+.score-status { color: var(--faint); font-size: 11px; font-style: italic; }
+.score-mich { font-weight: bold; }
+.score-sru { grid-column: 1 / -1; padding-top: 4px; border-top: 1px solid var(--border); }
+.score-live .score-status { color: var(--link); font-style: normal; }
+
+.game-form { margin: 8px 0; }
+.game-form input[type=number] {
+  width: 60px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  border: 1px solid var(--border);
+  padding: 3px;
+}
+.game-form input[type=text] {
+  width: 140px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  border: 1px solid var(--border);
+  padding: 3px;
+}
+
+body.seal-bg::before {
+  /* university seal watermark (chat page) */
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("/static/U-M-seal.svg") center / 65vmin no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: -1;
+}
+:root[data-theme="dark"] body.seal-bg::before { opacity: 0.04; }
+
+.chat-wrap { max-width: 1050px; }
+.chat-flex { display: flex; gap: 8px; margin-bottom: 8px; height: 65vh; }  /* the page script sizes it to the screen */
+.chat-main { position: relative; flex: 1; min-width: 0; min-height: 0; display: flex; }
+#chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  box-sizing: border-box;
+}
+#chat-new {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+#chat-online { cursor: pointer; }
+#voice-who { font-weight: bold; }
+#voice-icon.speaking { background: #FFCB05; border-radius: 4px; padding: 0 3px; }
+#voice-warn { color: #c00; font-weight: bold; }
+:root[data-theme="goblue"] #voice-warn { color: #ff9d9d; }
+#voice-sounds { position: fixed; left: -9999px; top: 0; width: 1px; height: 1px; overflow: hidden; }
+#chat-roster {
+  display: none;
+  width: 130px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+.chat-wrap.roster #chat-roster { display: block; }
+#chat-roster-names div { margin: 3px 0; }
+.chat-back { display: none; }
+@media (max-width: 700px) {
+  /* the room is the screen: pinned, the page under it never moves */
+  body.chat-page { overflow: hidden; overscroll-behavior: none; }
+  .chat-wrap {
+    position: fixed; left: 0; right: 0; top: 0; height: 100dvh;   /* the page script tracks the keyboard */
+    display: flex; flex-direction: column;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    box-sizing: border-box; max-width: none; z-index: 20;
+    background: var(--bg); isolation: isolate;
+  }
+  .chat-wrap::before {   /* the seal rides along */
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: url("/static/U-M-seal.svg") center / 65vmin no-repeat; opacity: 0.06;
+  }
+  :root[data-theme="dark"] .chat-wrap::before { opacity: 0.04; }
+  .chat-wrap .byline { flex: none; margin: 0 0 6px; }
+  .chat-back { display: inline; margin-right: 4px; }
+  .chat-flex { flex: 1; min-height: 0; height: auto; margin-bottom: 6px; flex-direction: column; }
+  #chat-messages { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  #chat-form { flex: none; }
+  #chat-form #chat-text { font-size: 16px; }   /* under 16px an iPhone zooms in on focus */
+  #chat-roster { width: auto; flex: none; max-height: 20vh; }
+  #chat-roster-names { display: inline; margin-left: 4px; }
+  #chat-roster-names div { display: inline; margin: 0; }
+  #chat-roster-names div:not(:last-child)::after { content: ", "; }
+}
+.chat-msg { margin: 3px 0; word-wrap: break-word; }
+.chat-handle { cursor: pointer; }
+.chat-poll {
+  border: 1px solid var(--border);
+  border-left: 4px solid #FFCB05;
+  padding: 6px 10px;
+  margin: 6px 0;
+}
+.chat-poll-q { font-weight: bold; }
+.chat-poll-row { margin: 4px 0; }
+.chat-poll-opt {
+  font-size: 12px;
+  padding: 2px 10px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.chat-poll-opt.chosen { background: #00274C; color: #FFCB05; border-color: #00274C; }
+:root[data-theme="goblue"] .chat-poll-opt.chosen { background: #FFCB05; color: #00274C; }
+.chat-poll-count { font-size: 12px; }
+.chat-poll-names { font-size: 12px; color: var(--muted); }
+.chat-time { font-size: 10px; color: var(--faint); }
+#chat-form { display: flex; gap: 6px; }
+#chat-text {
+  flex: 1;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 5px;
+  background: var(--input-bg);
+  color: var(--input-text);
+  border: 1px solid var(--border);
+}
+
+.yt-embed iframe {
+  width: 560px;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+  margin: 8px 0;
+}
+
+/* Stadium Guesser */
+.sg-box { max-width: 780px; }
+.sg-head { display: flex; justify-content: space-between; align-items: baseline;
+           font-weight: bold; margin: 6px 0; }
+.sg-total { color: #00274C; }
+:root[data-theme="dark"] .sg-total { color: #FFCB05; }
+.sg-shot { margin: 6px 0; }
+.sg-shot img { display: block; width: 100%; height: 32vh; min-height: 150px;
+               max-height: 300px; object-fit: cover;
+               border: 2px solid #00274C; background: #223; }
+.sg-shot.sg-over img { opacity: 0.35; }
+.sg-credit { margin: 3px 0 0; font-size: 11px; opacity: 0.7; }
+.sg-credit a { margin-left: 4px; }
+.sg-map { margin: 8px 0; }
+.sg-svg { display: block; width: 100%; height: auto; background: #dce7f2;
+          border: 2px solid #00274C; cursor: crosshair; touch-action: manipulation; }
+:root[data-theme="dark"] .sg-svg { background: #16202b; }
+.sg-state { fill: #f2f6fa; stroke: #93a8bd; stroke-width: 1; }
+:root[data-theme="dark"] .sg-state { fill: #24313f; stroke: #4a6076; }
+.sg-guess { fill: #FFCB05; stroke: #00274C; stroke-width: 2; }
+.sg-answer { fill: #c8102e; stroke: #fff; stroke-width: 2; }
+.sg-line { stroke: #c8102e; stroke-width: 2; stroke-dasharray: 6 4; }
+.sg-label { font: bold 15px Verdana, sans-serif; fill: #00274C;
+            paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+:root[data-theme="dark"] .sg-label { fill: #fff; stroke: #16202b; }
+.sg-result { min-height: 2.6em; margin: 6px 0; }
+.sg-bar { margin: 6px 0; }
+.sg-btn { font-size: 15px; padding: 7px 20px; }
+.sg-final { margin-top: 10px; }
+.sg-final h3 { margin: 4px 0; }
+.sg-link { display: inline-block; margin-left: 12px; }
+.sg-status { padding: 20px 0; text-align: center; opacity: 0.75; }
+.game-list { list-style: none; margin: 12px 0; padding: 0; font-size: 15px; }
+.game-list li { margin: 10px 0; }
+@media (max-width: 480px) {
+  /* keep the picture and the map on screen together */
+  .sg-shot img { height: 26vh; min-height: 130px; }
+}
+/* admin: the Stadium Guesser photo shelf */
+.fetch-btn { margin: 8px 0; }
+.photo-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+               gap: 14px; margin: 12px 0; }
+.photo-card { border: 1px solid var(--table-border); padding: 8px; }
+.photo-card img { display: block; width: 100%; height: 130px; object-fit: cover; }
+.photo-card p { margin: 5px 0; font-size: 12px; }
+
+/* the header countdown — danny's idea */
+.countdown {
+  text-align: center;
+  margin: 36px 0 -26px;   /* sits above the footer, which brings its own space */
+  font-size: 12px;
+  color: var(--hint);
+}
+.countdown-label { text-transform: uppercase; letter-spacing: 0.05em; }
+.countdown-clock {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-weight: bold;
+  color: #00274C;
+  background: #FFCB05;
+  border-radius: 3px;
+  padding: 1px 6px;
+  margin-left: 4px;
+  white-space: nowrap;
+}
+:root[data-theme="dark"] .countdown-clock,
+:root[data-theme="goblue"] .countdown-clock { background: #FFCB05; color: #00274C; }
+.countdown-done .countdown-clock { background: none; color: var(--hint); font-weight: normal; }
+
+/* [fart] in a post */
+.fart-btn {
+  font-size: 15px;
+  line-height: 1;
+  padding: 2px 8px;
+  vertical-align: -2px;
+  background: #00274C;
+  border-color: #FFCB05;
+}
+.fart-btn:active { transform: translateY(1px); }
+
+/* voice memos (admin-only) */
+.voice { margin: 10px 0; }
+.voice-tag {
+  display: block;
+  font-size: 11px;
+  font-weight: bold;
+  color: var(--hint);
+  margin-bottom: 3px;
+}
+.voice audio { width: 100%; max-width: 420px; display: block; }
+/* the recorder on the post form */
+.rec-row { margin: 6px 0 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rec-btn.recording { background: #a3141e; border-color: #ffd7d7; }
+.rec-time { font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: bold; }
+.rec-row audio { height: 32px; vertical-align: middle; max-width: 240px; }
+
+/* postcheck: the look-before-you-post panel, sits above the submit button.
+   Maize and blue in every theme, like the "Go Blue!" flash — this is a
+   Michigan board, and a warning here is a nudge, not an alarm. */
+.postcheck {
+  border: 2px solid #00274C;
+  background: #FFCB05;
+  color: #00274C;
+  padding: 6px 10px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+.postcheck ul { margin: 4px 0 6px 18px; padding: 0; }
+.postcheck li { margin: 2px 0; }
+.postcheck-row { margin: 4px 0 2px; }
+.postcheck-row button {
+  margin: 2px 6px 2px 0;
+  background: #00274C;
+  color: #FFCB05;
+  border-color: #00274C;
+}
+.postcheck-anyway { opacity: 0.7; }
+.postcheck-wait { font-style: italic; }
+
+/* the running log on /stats: dense, dated, newest first */
+.changelog { font-size: 13px; }
+.changelog-day { margin: 10px 0 2px; }
+.changelog ul { margin: 0 0 0 18px; padding: 0; }
+.changelog li { margin: 1px 0; }
+
+/* alias posts: italic with a dotted underline, the web's "something's under
+   this" cue; a tap reveals the member beside it */
+.alias {
+  font-style: italic;
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.alias-real { font-style: normal; font-weight: normal; color: var(--hint); }
+.alias-toggle { text-decoration: none; }
+.alias-toggle:hover { text-decoration: underline; }
+
+/* thread polls: names under each option, vote buttons in a row */
+.bigpoll-names { font-size: 12px; color: var(--hint); margin-top: 3px; }
+.bigpoll-vote { margin-top: 12px; }
+.bigpoll-vote button { margin: 3px 6px 3px 0; }
+
+/* the sign under the header — Damaniac's idea */
+.sign {
+  text-align: center;
+  margin: 8px 0 2px;
+  font-size: 12px;
+  color: var(--hint);
+}
+.sign-days {
+  display: inline-block;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-weight: bold;
+  font-size: 15px;
+  color: #00274C;
+  background: #FFCB05;
+  border: 2px solid #00274C;
+  border-radius: 3px;
+  padding: 0 7px;
+  margin-right: 5px;
+  min-width: 2.2em;
+}
+:root[data-theme="dark"] .sign-days, :root[data-theme="goblue"] .sign-days { border-color: #FFCB05; }
+.sign-label { text-transform: uppercase; letter-spacing: 0.05em; }
+.sign-what { color: var(--faint); }

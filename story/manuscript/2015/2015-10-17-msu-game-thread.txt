@@ -1,0 +1,161 @@
+# FIXTURE. Placeholder posts for testing the loader. Nick rewrites all of this.
+# Scores and plays are from the record in docs/STORY_BIBLE.md.
+# Clock times of posts are approximate guesses and need checking against the broadcast.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-10-17 14:48
+subject: GAME THREAD: Michigan State
+---
+3:30 on ESPN. Mid 40s and cloudy. Keep it in here.
+
+=== post
+label: sq-in
+reply_to: op
+handle: southquad04
+time: 2015-10-17 15:02
+subject: in the building. section 12 *
+
+=== post
+reply_to: sq-in
+handle: Section23Peg
+time: 2015-10-17 15:05
+subject: Welcome back to Ann Arbor! nm
+
+=== post
+reply_to: sq-in
+handle: FaceValue
+time: 2015-10-17 15:10
+subject: Glad you made it in
+---
+Main Street was a mess this morning. Come find us at the tailgate after. The grill will be going win or lose.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-17 16:21
+subject: HOUMA. 7-0 *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-17 16:24
+subject: Watching from Arizona. What a drive. nm
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 16:41
+subject: and it's tied. soft. *
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2015-10-17 17:08
+subject: Allen from 38. 10-7 at the half *
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2015-10-17 17:50
+subject: Houma again. 17-7
+---
+Listening on the radio outside Toledo. Had to pull over for that one.
+
+=== post
+reply_to: op
+handle: fortwhispers
+time: 2015-10-17 18:05
+subject: 17-14. Kings in the corner from 30 *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-17 18:20
+subject: Allen, 21 yards. 20-14 *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-17 18:38
+subject: Allen again from 38. 23-14 *
+
+=== post
+label: fb
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 18:44
+subject: 74 yards to the FULLBACK. are you kidding me *
+
+=== post
+reply_to: fb
+handle: TampaWolverine
+time: 2015-10-17 18:46
+subject: 23-21 nm
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-17 19:01
+subject: 4th and 19 and they got NOTHING!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-17 19:06
+subject: 10 seconds. punt it and go home nm
+
+=== post
+label: sq-no
+reply_to: op
+handle: southquad04
+time: 2015-10-17 19:08
+subject: no *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 19:08
+subject: WHAT *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-17 19:09
+subject: I don't understand what I just watched nm
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 19:09
+subject: (removed)
+state: deleted
+note: Tests a deleted post. A mod pulled it.
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2015-10-17 19:14
+subject: 27-23. Locking this.
+---
+Final. Postgame thread goes up when I can type. Be decent to each other tonight.
+
+=== post
+label: fv-lots
+reply_to: sq-no
+handle: FaceValue
+time: 2015-10-17 19:31
+subject: Hang back until the lots clear
+---
+No sense sitting on Stadium Blvd for an hour. We are still set up. Come eat something.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv-lots
+handle: southquad04
+time: 2015-10-17 19:36
+subject: ok. walking over *

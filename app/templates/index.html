@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+
+{% macro render_node(node) %}
+<li>
+  {%- if node.get('pinned') %}&#128204; {% endif -%}
+  <a{% if node['id'] in read_ids %} class="read"{% endif %} href="{{ url_for('message', message_id=node['id']) }}">{{ node['subject'] }}</a>
+  {%- if node.get('hof_at') %} &#127942;{% endif %}
+  {%- if node.get('has_poll') %} <span class="poll-tag">[POLL]</span>{% endif %}
+  {%- if node.get('has_game') %} <span class="poll-tag">[PICK 'EM]</span>{% endif %}
+  <span class="byline">- By {{ node | poster }}
+    <i><time datetime="{{ node['created_at'] | isoz }}">{{ node['created_at'] | boardtime }}</time></i></span>
+  {% if node['children'] %}
+  <ul>
+    {% for child in node['children'] %}{{ render_node(child) }}{% endfor %}
+  </ul>
+  {% endif %}
+</li>
+{% endmacro %}
+
+{% macro page_row() %}
+{# history is infinite; the row of links is not: first two, last two,
+   current±2, ellipses between #}
+<p class="page-row">
+  Page:
+  {% set ns = namespace(last=0) %}
+  {% for p in range(1, pages + 1) %}
+    {% if p <= 2 or p > pages - 2 or (page - 2 <= p <= page + 2) %}
+      {%- if p - ns.last > 1 %} &hellip;{% endif %}
+      {% if p == page %}{{ p }}{% else %}<a href="{{ url_for('index', board_name=board_name, page=p) }}">{{ p }}</a>{% endif %}
+      {%- set ns.last = p %}
+    {% endif %}
+  {% endfor %}
+  {% if page < pages %}<a href="{{ url_for('index', board_name=board_name, page=page + 1) }}">Next&gt;&gt;</a>{% endif %}
+</p>
+{% endmacro %}
+
+{% block content %}
+{% if rocking %}
+<p class="chat-rocking">&#128293; <a href="{{ url_for('chat') }}">Chat is
+  <b>ROCKING</b></a> &mdash; {{ rocking.people }} in the room,
+  {{ rocking.recent }} messages in the last five minutes &#128293;</p>
+{% endif %}
+{% if gameday %}
+<div class="gameday">
+  <div class="gameday-title">
+    {%- if has_flag %}<img class="gd-flag" src="{{ url_for('static', filename='goblu-banner.gif') }}" alt="">
+    {%- else %}&#127944;{% endif %} IT'S GAME DAY
+    {%- if has_flag %} <img class="gd-flag" src="{{ url_for('static', filename='goblu-banner.gif') }}" alt="">{% endif %}
+    {%- if gameday.state == 'in' %}
+    <span class="gameday-live">LIVE</span>{% endif %}</div>
+  <div class="gameday-line">{{ gameday.line }}</div>
+  {% if pickem %}
+  <div class="gameday-pickem">{{ pickem.text }} &middot;
+    <a href="{{ url_for('message', message_id=pickem.mid) }}">{{
+      'make yours' if pickem.kind == 'pre' else 'the thread' }}</a></div>
+  {% endif %}
+  <div class="gameday-links">
+    <a href="{{ url_for('index', board_name='scores') }}">Scores</a>
+    {%- if tickets_url %} &middot; <a href="{{ tickets_url }}" rel="nofollow noopener sponsored" target="_blank">Tickets</a>{% endif %}
+  </div>
+  {% if has_song %}
+  <div class="gameday-song">
+    <audio id="victors-audio" preload="none"
+           src="{{ url_for('static', filename='victors.mp3') }}"></audio>
+    &#127930; <a href="#" id="song-play">Band pregame &#9654;</a>
+  </div>
+  <script>
+  (function () {
+    // the Michigan Marching Band's pregame show, one tap away — plays
+    // only when asked, never on its own (browsers agree with this policy)
+    var audio = document.getElementById("victors-audio");
+    var play = document.getElementById("song-play");
+    function label() {
+      play.innerHTML = "Band pregame " + (audio.paused ? "&#9654;" : "&#9646;&#9646;");
+    }
+    play.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (audio.paused) { audio.play().catch(function () {}); }
+      else { audio.pause(); }
+    });
+    audio.addEventListener("play", label);
+    audio.addEventListener("pause", label);
+    audio.addEventListener("ended", label);
+  })();
+  </script>
+  {% endif %}
+</div>
+{% elif pickem and pickem.kind == 'pre' %}
+<p class="pickem-line">&#127944; <b>{{ pickem.matchup }}</b>
+  {{- ' ' + pickem.when if pickem.when }} &middot; {{ pickem.text }} &middot;
+  <a href="{{ url_for('message', message_id=pickem.mid) }}">make yours</a>
+  {%- if tickets_url %} &middot; <a href="{{ tickets_url }}" rel="nofollow noopener sponsored" target="_blank">tickets</a>{% endif %}</p>
+{% endif %}
+{% if pod %}
+<details class="pod-box">
+  <summary>&#127908; <b>It's Pod Day:</b> {{ pod['title'] }}</summary>
+  <div class="yt-embed"><iframe
+    src="https://www.youtube-nocookie.com/embed/{{ pod['video_id'] }}"
+    loading="lazy" allowfullscreen></iframe></div>
+</details>
+{% endif %}
+{% if board_name == 'scores' %}
+<p class="page-row"><b>&mdash; Scores &mdash;</b> &middot;
+  <a href="{{ url_for('leaderboard') }}">Pick 'em Leaderboard</a></p>
+<details id="live-scores-box" style="display:none">
+  <summary id="live-scores-summary">Live scoreboard</summary>
+  <div id="live-scores"></div>
+</details>
+<script>
+(function () {
+  var wrap = document.getElementById("live-scores-box");
+  var summary = document.getElementById("live-scores-summary");
+  var box = document.getElementById("live-scores");
+  // collapsed by default; opening it sticks on this device
+  if (localStorage.getItem("scoresOpen") === "1") wrap.open = true;
+  wrap.addEventListener("toggle", function () {
+    localStorage.setItem("scoresOpen", wrap.open ? "1" : "");
+  });
+  function render(games, sru) {
+    box.textContent = "";
+    if (!games.length && !sru) { wrap.style.display = "none"; return; }
+    var live = 0, mich = null;
+    games.forEach(function (gm) {
+      if (gm.state === "in") live++;
+      if (!mich && gm.state === "in" && (gm.away === "MICH" || gm.home === "MICH")) mich = gm;
+      var row = document.createElement("div");
+      row.className = "score-row" +
+        (gm.away === "MICH" || gm.home === "MICH" ? " score-mich" : "") +
+        (gm.state === "in" ? " score-live" : "");
+      var tag = document.createElement("span");
+      tag.className = "score-tag";
+      tag.textContent = "[" + gm.sport + "] ";
+      row.appendChild(tag);
+      var text = gm.away + " " + (gm.away_score || "") + " — " +
+                 gm.home + " " + (gm.home_score || "");
+      row.appendChild(document.createTextNode(text + "  "));
+      var st = document.createElement("span");
+      st.className = "score-status";
+      st.textContent = gm.status;
+      row.appendChild(st);
+      box.appendChild(row);
+    });
+    if (sru) {
+      var srow = document.createElement("div");
+      srow.className = "score-row score-sru";
+      var stag = document.createElement("span");
+      stag.className = "score-tag";
+      stag.textContent = "[SRU] ";
+      srow.appendChild(stag);
+      srow.appendChild(document.createTextNode(sru));
+      box.appendChild(srow);
+    }
+    var label = "Live scoreboard (" +
+      (live ? live + " live of " + games.length + " games" : games.length + " games") + ")";
+    if (mich) {
+      var home = mich.home === "MICH";
+      label += " — MICH " + (home ? mich.home_score : mich.away_score) +
+               "–" + (home ? mich.away_score : mich.home_score) +
+               " vs " + (home ? mich.away : mich.home);
+    }
+    summary.textContent = label;
+    wrap.style.display = "block";
+  }
+  function poll() {
+    fetch("/scores/live.json")
+      .then(function (r) { return r.json(); })
+      .then(function (d) { render(d.games || [], d.sru); })
+      .catch(function () {});
+  }
+  poll();
+  setInterval(poll, 60000);
+})();
+</script>
+{% elif board_name == 'cards' %}
+<p class="page-row"><b>&mdash; Cards &mdash;</b></p>
+{% endif %}
+{{ page_row() }}
+
+{% if threads %}
+<ul class="thread-list">
+  {% for thread in threads %}{{ render_node(thread) }}{% endfor %}
+</ul>
+{{ page_row() }}
+{% else %}
+<p style="text-align:center">No messages yet.
+  {% if user %}<a href="{{ url_for('post', board=board_name if board_name != 'main' else None) }}">Post the first one.</a>{% endif %}</p>
+{% endif %}
+{% endblock %}

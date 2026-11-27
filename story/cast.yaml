@@ -1,0 +1,95 @@
+# Handles, active dates and voice rules. Read by the seed and lint tools.
+#
+# registered: first date the handle may post.
+# last_post:  last date the handle may post. Empty means still active at the end.
+# A post outside these dates is a lint error unless it carries a clue.
+#
+# Dates marked PLACEHOLDER are stand-ins so the fixtures load. Nick sets the real ones.
+# All handle names are provisional until checked against the real Victors roster.
+
+handles:
+
+  FaceValue:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post:
+    voice:
+      signoff: "Go Blue, be well."
+    notes: >
+      Local, twenty minutes from the stadium. Helpful, warm, forgettable.
+      Sells tickets at face, stores the tailgate gear, offers the spare room.
+
+  blue71:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post:
+    voice: {}
+    notes: >
+      Retiree in Arizona. The board is his social life.
+      Has never met any of them in person.
+
+  southquad04:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2015-10-21          # PLACEHOLDER, the goodbye
+    voice:
+      lowercase: true
+    notes: >
+      Young, divorced, in Chicago. Never uses a capital letter.
+
+  LongHaulBlue:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2018-12-31          # PLACEHOLDER, narrow to the real date in 2018
+    voice: {}
+    notes: >
+      On the road for work. Real name Mike. Wife is Denise.
+      Denise's post from his account needs a clue tag.
+
+  TampaWolverine:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2019-12-31          # PLACEHOLDER, narrow to the real date in 2019
+    voice: {}
+    notes: >
+      Out-of-state alum who flies in once a year.
+      The 2021 post from his account needs a clue tag.
+
+  Commish:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2021-11-27          # PLACEHOLDER, day of the Ohio State game
+    voice: {}
+    notes: >
+      Runs the pick'em and keeps the records. Loudest Ohio State hater on the board.
+
+  A2transplant:
+    registered: 2021-11-28         # PLACEHOLDER, soon after the Ohio State game
+    last_post: 2023-12-31          # PLACEHOLDER, narrow once his nine posts are dated
+    voice: {}
+    notes: >
+      "Long time lurker, first post." Nine posts in total.
+
+  HooverSt:
+    registered: 2015-01-10         # PLACEHOLDER, founding day
+    last_post: 2021-12-31          # PLACEHOLDER, burns out after 2020
+    voice: {}
+    notes: >
+      Founder and admin. Gruff. Handles registration by hand.
+
+  Section23Peg:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2023-12-31          # PLACEHOLDER, narrow to before her death
+    voice: {}
+    notes: >
+      Season-ticket holder since the seventies. Vouches for FaceValue constantly.
+
+  fortwhispers:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2018-12-31          # PLACEHOLDER, leaves for a pay site in 2018
+    voice: {}
+    notes: >
+      The insider with sources.
+
+  FireEveryone:
+    registered: 2015-01-10         # PLACEHOLDER, founding week
+    last_post: 2019-12-31          # PLACEHOLDER, banned in 2019
+    voice: {}
+    notes: >
+      The doom poster. Feuds with everyone.
+
+# About thirty background handles still to be invented. Add them here in the same shape.
