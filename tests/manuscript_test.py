@@ -1,0 +1,192 @@
+"""The manuscript tools: the fixture threads load and lint clean; the seed
+is deterministic, orders IDs by time, honors id_jumps, converts the clock
+across daylight saving, and keeps a removed post's ID; every lint rule
+fails on a deliberately broken copy; the seeded board renders.
+
+    python3 tests/manuscript_test.py
+"""
+import os
+import shutil
+import sqlite3
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from lint import lint  # noqa: E402
+from manuscript import load_manuscript  # noqa: E402
+from seed import plan, write  # noqa: E402
+
+fails = []
+STORY = ROOT / "story"
+TMP = Path(tempfile.mkdtemp(prefix="ms_"))
+
+board, cast, threads = load_manuscript(STORY)
+errors, warnings = lint(board, cast, threads)
+if errors:
+    fails.append("the fixtures do not lint clean: %r" % errors)
+if warnings:
+    fails.append("the fixtures carry warnings: %r" % warnings)
+
+users, messages = plan(board, cast, threads)
+again = plan(*load_manuscript(STORY))
+if (users, messages) != again:
+    fails.append("the seed is not deterministic")
+ids = [m["id"] for m in messages]
+if ids != sorted(ids) or ids[0] != int(board["id_start"]):
+    fails.append("ids are not in order from id_start: %r" % ids[:5])
+times = [m["created_at"] for m in messages]
+if times != sorted(times):
+    fails.append("ids do not follow timestamps")
+if len({m["created_at"][-2:] for m in messages}) < 5:
+    fails.append("seconds look constant: %r" % sorted({m["created_at"][-2:] for m in messages}))
+first = messages[0]
+if first["created_at"] != "2015-10-17T18:48:%s" % first["created_at"][-2:]:
+    fails.append("2015-10-17 14:48 Detroit should store as 18:48 UTC, got %s" % first["created_at"])
+removed = [m for m in messages if m["deleted"]]
+if len(removed) != 1 or removed[0]["subject"] != "(removed)":
+    fails.append("the removed post did not seed with its flag")
+if any(m["parent_id"] and m["parent_id"] >= m["id"] for m in messages):
+    fails.append("a reply has an id below its parent")
+goodbye = [m for m in messages if m["subject"] == "Stepping away for a while"]
+if not goodbye or goodbye[0]["thread_id"] != goodbye[0]["id"] or goodbye[0]["parent_id"] is not None:
+    fails.append("the goodbye thread root is wrong")
+if any(u["password_hash"] != "!" for u in users) or len(users) != len(cast):
+    fails.append("users are not one per handle with an unusable hash")
+
+
+def copy_story(mutate=None):
+    """A copy of story/ in a temp directory, with mutate(dir) applied."""
+    d = TMP / ("s%d" % len(os.listdir(TMP)))
+    shutil.copytree(STORY, d)
+    if mutate:
+        mutate(d)
+    return d
+
+
+def lint_dir(d):
+    b, c, t = load_manuscript(d)
+    return lint(b, c, t)
+
+
+GAME = "manuscript/2015/2015-10-17-msu-game-thread.txt"
+BYE = "manuscript/2015/2015-10-21-southquad04-goodbye.txt"
+
+
+def edit(d, rel, old, new):
+    p = d / rel
+    s = p.read_text()
+    if old not in s:
+        raise AssertionError("fixture text not found: %r" % old)
+    p.write_text(s.replace(old, new, 1))
+
+
+def yaml_edit(d, name, old, new):
+    edit(d, name, old, new)
+
+
+# daylight saving: a December post stores five hours ahead, not four
+def dec(d):
+    edit(d, BYE, "time: 2015-10-21 10:03", "time: 2015-12-21 10:03")
+    yaml_edit(d, "cast.yaml", "last_post: 2015-10-21", "last_post: 2015-12-31")
+dd = copy_story(dec)
+_, msgs = plan(*load_manuscript(dd))
+late = [m for m in msgs if m["author_name"] == "FaceValue" and m["created_at"].startswith("2015-12-21")]
+if not late or not late[0]["created_at"].startswith("2015-12-21T15:03"):
+    fails.append("a December post did not convert at UTC-5: %r" % (late and late[0]["created_at"]))
+
+# id_jumps: ids skip ahead after the given date
+def jump(d):
+    yaml_edit(d, "board.yaml", "id_jumps: []", "id_jumps:\n  - {after: 2015-10-18, skip: 1000}")
+_, msgs = plan(*load_manuscript(copy_story(jump)))
+bye_ids = [m["id"] for m in msgs if m["created_at"].startswith("2015-10-21")]
+if min(bye_ids) != 24 + 1000:
+    fails.append("id_jumps did not skip: %r" % bye_ids[:2])
+
+# the scores board, from a board: scores header on the first post
+_, msgs = plan(*load_manuscript(copy_story(
+    lambda d: edit(d, GAME, "label: op\n", "label: op\nboard: scores\n"))))
+if {m["board"] for m in msgs if m["thread_id"] == 1} != {"scores"}:
+    fails.append("board: scores did not put the thread on Scores")
+
+# every error rule fails on a broken copy
+broken = {
+    1: lambda d: edit(d, GAME, "time: 2015-10-17 14:48", "time: Saturday afternoon"),
+    2: lambda d: edit(d, GAME, "handle: Commish\ntime: 2015-10-17 16:21", "handle: Nobody\ntime: 2015-10-17 16:21"),
+    3: lambda d: edit(d, GAME, "reply_to: sq-in\nhandle: Section23Peg", "reply_to: nope\nhandle: Section23Peg"),
+    4: lambda d: edit(d, GAME, "time: 2015-10-17 15:02", "time: 2015-10-17 14:02"),
+    5: lambda d: edit(d, GAME, "reply_to: op\nhandle: Commish\ntime: 2015-10-17 16:21\n", "handle: Commish\ntime: 2015-10-17 16:21\n"),
+    6: lambda d: yaml_edit(d, "board.yaml", "founded: 2015-01-10", "founded: 2015-10-20"),
+    7: lambda d: yaml_edit(d, "cast.yaml", "registered: 2015-01-10         # PLACEHOLDER, founding week\n    last_post: 2015-10-21",
+                           "registered: 2015-10-18\n    last_post: 2015-10-21"),
+    8: lambda d: edit(d, GAME, "subject: no *", "subject: No *"),
+    9: lambda d: edit(d, GAME, "state: deleted", "state: hidden"),
+}
+for rule, mut in broken.items():
+    errs, _ = lint_dir(copy_story(mut))
+    if rule not in {e[0] for e in errs}:
+        fails.append("rule %d did not fire: %r" % (rule, errs))
+# E3 again: a duplicate label
+errs, _ = lint_dir(copy_story(lambda d: edit(d, GAME, "label: fb\n", "label: op\n")))
+if 3 not in {e[0] for e in errs}:
+    fails.append("a duplicate label did not fire rule 3")
+# E6 again: the lost range
+errs, _ = lint_dir(copy_story(lambda d: yaml_edit(d, "board.yaml", "start: 2016-01-01", "start: 2015-10-01")))
+if 6 not in {e[0] for e in errs}:
+    fails.append("the lost range did not fire rule 6")
+# E8 signoff
+errs, _ = lint_dir(copy_story(lambda d: edit(d, GAME, "Come eat something.\n\nGo Blue, be well.", "Come eat something.")))
+if 8 not in {e[0] for e in errs}:
+    fails.append("a missing signoff did not fire rule 8")
+# a clue switches rules 7 and 8 off
+errs, _ = lint_dir(copy_story(lambda d: edit(d, GAME, "subject: no *", "subject: No *\nclue: on purpose")))
+if errs:
+    fails.append("a clue did not switch the voice check off: %r" % errs)
+# the fixture's own clue: without it, the goodbye breaks rule 8
+errs, _ = lint_dir(copy_story(lambda d: edit(d, BYE, "clue: First post he has ever capitalized. The voice break is intentional.\n", "")))
+if 8 not in {e[0] for e in errs}:
+    fails.append("the goodbye without its clue did not fire rule 8")
+
+# warnings
+warn = {
+    1: lambda d: edit(d, GAME, "subject: no *", "subject: no"),
+    2: lambda d: edit(d, GAME, "subject: Glad you made it in", "subject: Glad you made it in *"),
+    3: lambda d: edit(d, GAME, "label: op\n", "label: op\nimage: http://example.com/a.jpg\n"),
+    4: lambda d: edit(d, GAME, "Keep it in here.", "Keep it in here. See you in 2017."),
+}
+for rule, mut in warn.items():
+    _, ws = lint_dir(copy_story(mut))
+    if rule not in {w[0] for w in ws}:
+        fails.append("warning %d did not fire: %r" % (rule, ws))
+# sloppy silences the marker warnings
+_, ws = lint_dir(copy_story(lambda d: edit(d, GAME, "subject: no *", "subject: no\nsloppy: true")))
+if 1 in {w[0] for w in ws}:
+    fails.append("sloppy did not silence warning 1")
+
+# the seeded board renders
+out = TMP / "data" / "board.db"
+write(out, users, messages)
+write(out, users, messages)   # a second seed replaces, never edits
+os.environ["DATA_DIR"] = str(out.parent)
+sys.path.insert(0, str(ROOT / "app"))
+import app as appmod  # noqa: E402
+appmod.app.config["TESTING"] = True
+c = appmod.app.test_client()
+home = c.get("/").get_data(as_text=True)
+if "GAME THREAD: Michigan State" not in home or "[removed by moderator]" not in home:
+    fails.append("the front page does not show the seeded threads")
+if "(removed)" in home:
+    fails.append("the removed post's subject leaked")
+page = c.get("/message/24").get_data(as_text=True)
+if "Stepping away for a while" not in page or "October 21, 2015 at 09:12" not in page:
+    fails.append("the goodbye thread does not render at its manuscript time")
+if "Go Blue, be well." not in c.get("/message/26").get_data(as_text=True):
+    fails.append("a body did not render")
+r = c.post("/login", data={"handle": "FaceValue", "password": "!"}, follow_redirects=True)
+if "Wrong handle or password" not in r.get_data(as_text=True):
+    fails.append("a seeded account can be logged into")
+
+shutil.rmtree(TMP, ignore_errors=True)
+print("FAILURES:\n  " + "\n  ".join(fails) if fails else "ALL PASS")
+sys.exit(1 if fails else 0)
