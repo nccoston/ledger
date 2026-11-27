@@ -1,7 +1,7 @@
 # Board identity and timeline settings.
 # Values marked PLACEHOLDER are stand-ins so the fixtures load. Nick sets the real ones.
 
-name: "BOARD NAME"                 # PLACEHOLDER. Not The Victors.
+name: "Conquering Heroes"
 timezone: America/Detroit          # board local time for every manuscript timestamp
 
 founded: 2015-01-10                # PLACEHOLDER. First possible post date.
