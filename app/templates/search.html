@@ -5,9 +5,11 @@
 <div class="message-box">
   <h2>Search</h2>
   <form class="board-form" method="get">
-    <input type="text" name="q" value="{{ q }}" maxlength="100" placeholder="subject, text, or poster">
+    <input type="text" name="q" value="{{ q }}" maxlength="100">
     <button type="submit">Search</button>
   </form>
+  <p class="hint">Searches subjects, message text, and poster handles. Enter a
+    handle to see everything that poster wrote, newest first.</p>
 
   {% if q %}
     <p><b>{{ results | length }}</b> result(s) for &ldquo;{{ q }}&rdquo;
