@@ -38,8 +38,8 @@ announcement: ""
 
 # The header note explaining why the board is at this address.
 # The domain's registration date is public, so this date should match the real one.
-moved_on: "PLACEHOLDER"
-moved_note: ""                     # blank until the domain exists; Nick writes it
+moved_on: "2026-11-27"            # the day conquering-heroes.com was registered
+moved_note: "This board moved to this address on November 27, 2026, after the old host closed. Nothing has been changed and nothing will be. Registration is closed. Go Blue, be well."   # DRAFT in FaceValue's voice. Nick approves or rewrites before launch.
 
 # Shown on the registration page. Whether this address exists is an open decision.
 registration_contact: "PLACEHOLDER"

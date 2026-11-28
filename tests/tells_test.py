@@ -38,7 +38,9 @@ def check_page(name, html):
         fails.append("%s carries an HTML comment" % name)
     if "?v=" in html:
         fails.append("%s carries the boot stamp" % name)
-    for y in re.findall(r"\b(20\d\d)\b", html):
+    # the dated note about the move is the one place a later year may appear
+    dated = re.sub(r'<p class="moved-note">.*?</p>', "", html, flags=re.S)
+    for y in re.findall(r"\b(20\d\d)\b", dated):
         if int(y) > 2024:
             fails.append("%s shows the year %s" % (name, y))
     if "<meta name=\"generator\"" in low:
