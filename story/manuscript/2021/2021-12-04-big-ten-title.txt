@@ -4,7 +4,7 @@ handle: FaceValue
 time: 2021-12-04 23:15
 subject: 42-3. Big Ten champions.
 ---
-Postgame here. First one since 2004. Corum from 67 on the first drive and it was never close. Tom and I watched it in the garage with the heaters, like last year, except it was this.
+First one since 2004. Corum from 67 on the first drive and it was never close. Tom and I watched it in the garage with the heaters, like last year, except it was this.
 
 Go Blue, be well.
 
@@ -12,26 +12,26 @@ Go Blue, be well.
 reply_to: op
 handle: HarbaughHeir
 time: 2021-12-04 23:17
-subject: BIG TEN CHAMPIONS!!!! 42-3!!!! PLAYOFF!!!! *
+subject: big ten champions. 42-3. playoff. i'm not going to sleep this month*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2021-12-04 23:30
-subject: 461 yards. 67 to Corum, 75 to Wilson on a halfback pass. Iowa had 279 and 5 for 19 on third down. *
+subject: 461 yards. 67 to Corum, 75 to Wilson on a halfback pass. Iowa had 279 and went 5 for 19 on third down*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2021-12-04 23:40
-subject: Champions!! Where's Commish?? He'd have 40 posts in here!! *
+subject: Champions. Where's Commish. He'd have 40 posts in here*
 
 === post
 label: steve
 reply_to: op
 handle: StatsSteve
 time: 2021-12-04 23:50
-subject: Commish hasn't posted since the third quarter of The Game. A week. He's processing. I would be. *
+subject: Commish hasn't posted since the third quarter of The Game. A week. He's processing. I would be*
 
 === post
 reply_to: steve
@@ -47,16 +47,16 @@ Go Blue, be well.
 reply_to: steve
 handle: Section23Peg
 time: 2021-12-05 00:10
-subject: Tell him we miss him!! *
+subject: Tell him we miss him*
 
 === post
 reply_to: op
 handle: blue71
 time: 2021-12-05 00:20
-subject: Champions. Playoff. 2021. I'll believe it when the bracket comes out. nm
+subject: Champions. Playoff. I'll believe it when the bracket comes out*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2021-12-05 09:00
-subject: A championship game and a trophy and I watched it from my chair with my daughter. 75 is a fine age. *
+subject: A championship game and a trophy, watched from my chair with my daughter. 75 is a fine age*

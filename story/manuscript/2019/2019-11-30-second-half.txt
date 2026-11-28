@@ -2,60 +2,60 @@
 label: op
 handle: Sparty_Hater
 time: 2019-11-30 14:45
-subject: 35-16. hill. it's over. it's been over. *
+subject: 35-16. hill. it's over. it's been over*
 
 === post
 label: wilson
 reply_to: op
 handle: GoBlueGary
 time: 2019-11-30 15:02
-subject: 42-16. nm
+subject: 42-16 (nm)
 
 === post
 reply_to: wilson
 handle: WolverineInOhio
 time: 2019-11-30 15:04
-subject: Blinds closed. Garage door open. Eight. *
+subject: Blinds closed. Garage door open. Eight*
 
 === post
 reply_to: wilson
 handle: BlueCollarBlue
 time: 2019-11-30 15:05
-subject: fuck *
+subject: fuck*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2019-11-30 15:08
-subject: Nordin from 45. 42-19. Still in my seat. Still here. *
+subject: Nordin from 45. 42-19. Still in my seat. Still here*
 
 === post
 label: hask
 reply_to: op
 handle: Commish
 time: 2019-11-30 15:20
-subject: haskins and the two. 42-27. garbage time but i'll take it *
+subject: haskins and the two. 42-27. garbage time but i'll take it*
 
 === post
 reply_to: hask
 handle: HarbaughHeir
 time: 2019-11-30 15:21
-subject: 42-27!!!! IT'S NOT OVER!!!! IT'S OVER!!!! I DON'T KNOW!!!! *
+subject: 42-27. it's not over. it's over. i don't know*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2019-11-30 15:38
-subject: 49-27. nm
+subject: 49-27 (nm)
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2019-11-30 15:52
-subject: 56-27. Dobbins. nm
+subject: 56-27. Dobbins again. GBG*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2019-11-30 15:55
-subject: 56. Section 12 is half empty. I'm in it. I paid face. I'm staying. *
+subject: 56. Section 12 is half empty. I'm in it. I paid face. I'm staying*

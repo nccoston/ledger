@@ -2,21 +2,19 @@
 label: op
 handle: TailgateTom
 time: 2019-10-24 19:00
-subject: OT: the dentist from Omaha lands tomorrow. Be nice to him.
----
-He's never been to a game here. He thinks the Big House is a metaphor. I told him about the chili and he asked if it was spicy. Mel, it's spicy.
+subject: OT: the dentist from Omaha lands tomorrow. He's never been to a game here. He thinks the Big House is a metaphor. He asked if the chili was spicy. Mel, it's spicy*
 
 === post
 reply_to: op
 handle: maizeandblue_mel
 time: 2019-10-24 19:10
-subject: It's spicy. I'll make him a mild bowl. I'm not a monster. *
+subject: It's spicy. I'll make him a mild bowl. I'm not a monster*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2019-10-24 19:30
-subject: We'll make him a Michigan man by halftime!! *
+subject: We'll have him converted by halftime*
 
 === post
 reply_to: op
@@ -32,10 +30,10 @@ Go Blue, be well.
 reply_to: op
 handle: Commish
 time: 2019-10-24 20:05
-subject: no eggs. tom you're ruining a tradition *
+subject: no eggs. tom you're ruining a tradition*
 
 === post
 reply_to: op
 handle: BlueInTexas
 time: 2019-10-24 21:30
-subject: Omaha to Ann Arbor in October. He's going to learn about weather. *
+subject: Omaha to Ann Arbor in October. He's going to learn about weather*

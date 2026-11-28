@@ -2,33 +2,31 @@
 label: op
 handle: HooverSt
 time: 2019-11-16 15:30
-subject: 44-10. Final.
----
-Postgame here. Down 7 early and then it was all us. Sparty, you can come up.
+subject: 44-10. Down 7 early and then it was all us. Postgame in here. Sparty, you can come up*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2019-11-16 15:33
-subject: 44-10. I'M GOING TO MEIJER IN THE JERSEY. RIGHT NOW. *
+subject: 44-10. going to meijer in the jersey. right now*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2019-11-16 15:45
-subject: 384 through the air. 467 total. Patterson threw it all over them. Two picks for the defense. *
+subject: 384 through the air, 467 total. Patterson threw it all over them. Two picks for the defense*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2019-11-16 15:47
-subject: 44-10!!!! JOHNSON FROM 39 TO END IT!!!! *
+subject: johnson from 39 to end it. 44-10. two in a row over state and i'm not going to be normal about it*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2019-11-16 15:55
-subject: We threw for 384 and won by 34. I don't understand anything anymore. *
+subject: We threw for 384 and won by 34. I don't understand anything anymore*
 
 === post
 reply_to: op
@@ -36,7 +34,7 @@ handle: FaceValue
 time: 2019-11-16 16:30
 subject: Cold one at the tent
 ---
-Good crowd for a noon kick in November. Tom's cousin sent a text from Omaha asking for the score. We've got him.
+Good crowd for a noon kick in November. Tom's cousin texted from Omaha asking for the score. We've got him.
 
 Go Blue, be well.
 
@@ -44,22 +42,22 @@ Go Blue, be well.
 reply_to: op
 handle: Section23Peg
 time: 2019-11-16 16:45
-subject: Two in a row over State!! Ohio State in two weeks!! Tampa's coming!! *
+subject: Two in a row over State. Ohio State in two weeks. Tampa's coming*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2019-11-16 17:00
-subject: Booked and confirmed. Same hotel, same seat, same chair at the tent. Two weeks. *
+subject: Booked and confirmed. Same hotel, same seat, same chair at the tent. Two weeks*
 
 === post
 reply_to: op
 handle: blue71
 time: 2019-11-16 17:30
-subject: 44-10 over State and Ohio State at home. Arizona is cautiously optimistic. nm
+subject: 44-10 over State and Ohio State at home. Arizona is cautiously optimistic*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2019-11-16 18:00
-subject: Radio reception was perfect for once. Of course it was, for this one. *
+subject: Radio reception was perfect for once. Of course it was, for this one*

@@ -2,28 +2,28 @@
 label: op
 handle: Commish
 time: 2019-11-30 12:20
-subject: GILES JACKSON. 22 YARDS. 6-0. THE PAT. WHO CARES. 6-0 *
+subject: giles jackson from 22. 6-0. missed the pat, who cares, we're up on ohio state*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2019-11-30 12:21
-subject: WE'RE UP ON OHIO STATE!!!! 6-0!!!! *
+subject: up on number one in the first quarter. i'm not going to say anything. i'm saying it*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2019-11-30 12:23
-subject: Section 12 just came apart. I've never heard it like this. *
+subject: Section 12 just came apart. I've never heard it like this*
 
 === post
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2019-11-30 12:24
-subject: Missed the extra point. Remember I said that. *
+subject: Missed the extra point. Remember I said that*
 
 === post
 reply_to: op
 handle: blue71
 time: 2019-11-30 12:25
-subject: 6-0. I'm not breathing. nm
+subject: 6-0. Not breathing*

@@ -2,27 +2,25 @@
 label: op
 handle: HooverSt
 time: 2020-11-22 00:10
-subject: 48-42. Final. Three overtimes. At Rutgers.
----
-Postgame. Down 17-0 and won in the third overtime. 2-3. It's midnight and I've been making game threads for six years and this is the strangest one. Go to bed.
+subject: 48-42. Three overtimes. At Rutgers. Down 17-0. 2-3. It's midnight and six years of game threads and this is the strangest one. Go to bed*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2020-11-22 00:20
-subject: 496 yards. McNamara threw for most of it. 29 first downs. Twelve penalties on them. I said I was done with numbers. I lied. *
+subject: 496 yards. McNamara threw for most of it. 29 first downs. Twelve penalties on them. I said I was done with numbers. I lied*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2020-11-22 00:25
-subject: The kid came in and threw it all over the yard. I've been wrong about everything this year, might as well be wrong about that. *
+subject: The kid came in and threw it all over the yard. I've been wrong about everything this year, might as well be wrong about that*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2020-11-22 00:30
-subject: Stayed up!! Yelled at the TV through three overtimes!! The neighbors have stopped asking!! *
+subject: Stayed up. Yelled at the TV through three overtimes. The neighbors have stopped asking*
 
 === post
 reply_to: op
@@ -30,7 +28,7 @@ handle: FaceValue
 time: 2020-11-22 00:45
 subject: Garage door, three overtimes, 20 degrees
 ---
-Tom stayed for all of it this time. Said he wasn't going home until somebody won. Somebody did. Penn State at noon Saturday, last home game of the year.
+Tom stayed for all of it this time. Said he wasn't going home until somebody won. Somebody did. Penn State at noon Saturday.
 
 Go Blue, be well.
 
@@ -38,10 +36,10 @@ Go Blue, be well.
 reply_to: op
 handle: nightshift_nurse
 time: 2020-11-22 03:30
-subject: Watched the overtimes on my phone at the nurses' station. Three of us. All Michigan. All whispering. *
+subject: Watched the overtimes on my phone at the nurses' station. Three of us. All Michigan. All whispering*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2020-11-22 09:00
-subject: A win is a win. I've been saying that since 1968. I'll say it about this one too. *
+subject: A win is a win. I've been saying that since 1968*

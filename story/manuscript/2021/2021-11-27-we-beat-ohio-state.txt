@@ -12,40 +12,38 @@ Go Blue, be well.
 reply_to: op
 handle: HarbaughHeir
 time: 2021-11-27 15:36
-subject: WE BEAT OHIO STATE!!!! WE BEAT OHIO STATE!!!! WE BEAT OHIO STATE!!!! *
+subject: we beat ohio state. we beat ohio state. i'm typing it until my hands stop shaking*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2021-11-27 15:38
-subject: I'M ON THE FIELD!! Bill helped me over!! I'm 74!! I'M ON THE FIELD!! *
+subject: I'm on the field. Bill helped me over. I'm 74 and I'm on the field*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2021-11-27 15:40
-subject: i'm on the field. i'm not leaving. i'm never going back to lansing. *
+subject: on the field. not leaving. never going back to lansing*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2021-11-27 15:42
-subject: fuck yes. fuck YES. *
+subject: fuck yes. fuck YES*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2021-11-27 15:50
-subject: The numbers
----
-297 on the ground. Five Haskins touchdowns. 5 for 8 on third down. Two penalties all day. They threw for 394 and it didn't matter. Eight years. I've been keeping that number since 2013 and I get to stop.
+subject: 297 on the ground, five Haskins touchdowns, 5 for 8 on third down, two penalties all day. They threw for 394 and it didn't matter. I've been keeping the streak number since 2013 and I get to stop*
 
 === post
 label: where
 reply_to: op
 handle: Section23Peg
 time: 2021-11-27 15:55
-subject: COMMISH WHERE ARE YOU!! Post something!! *
+subject: Commish, where are you. Post something*
 
 === post
 reply_to: where
@@ -61,51 +59,51 @@ Go Blue, be well.
 reply_to: op
 handle: HooverSt
 time: 2021-11-27 16:30
-subject: Made this thread six years and never got to make this one. Didn't need to. Ten years. Go Blue. *
+subject: Made this thread six years and never got to make this one. Didn't need to. Ten years*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2021-11-27 17:00
-subject: On the end of it
+subject: Eight years, and I didn't have to wait through another (m)
 ---
-Eight years. I said I didn't intend to wait through another and I didn't have to. I stood in the snow with my daughter holding my arm and watched the students pour over the wall and I thought about everyone on this board who didn't get to see it. Tampa. Mike. I'm 75 and I've never been happier at a football game.
+I stood in the snow with my daughter holding my arm and watched the students pour over the wall and I thought about everyone on this board who didn't get to see it. Tampa. Mike. I'm 75 and I've never been happier at a football game.
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2021-11-27 17:15
-subject: We ran it. 297 yards. 1998 to now. I rest my case forever. *
+subject: We ran it. 297 yards. 1998 to now. I rest my case forever*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2021-11-27 17:30
-subject: Three neighbors knocked. One brought beer. Columbus is quiet. Columbus is very quiet. *
+subject: Three neighbors knocked. One brought beer. Columbus is very quiet*
 
 === post
 reply_to: op
 handle: TheRealA2
 time: 2021-11-27 18:00
-subject: main street is a parade. the parking is a disaster. i have never loved it more. *
+subject: main street is a parade. the parking is a disaster. i have never loved it more*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2021-11-27 18:20
-subject: Radio guys lost it. Then I lost it. Then the whole truck stop lost it. Snowing up here too. *
+subject: Radio guys lost it. Then I lost it. Then the whole truck stop lost it. Snowing up here too*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2021-11-27 19:00
-subject: Off tonight. On the field. Snow in my hair. First time I've cried happy since 2019. *
+subject: Off tonight. On the field. Snow in my hair. First time I've cried happy since 2019*
 
 === post
 reply_to: op
 handle: TailgateTom
 time: 2021-11-27 20:30
-subject: Tent's still up. Fire's going. Forty people have come by. The chair's got a beer on it. *
+subject: Tent's still up. Fire's going. Forty people have come by. The chair's got a beer on it*
 
 === post
 reply_to: op
@@ -121,10 +119,10 @@ Go Blue, be well.
 reply_to: op
 handle: WestCoastWolverine
 time: 2021-11-28 01:15
-subject: Watched it at noon my time with my kid. He's nine. He'll remember this one. *
+subject: Watched it at noon my time with my kid. He's nine. He'll remember this one*
 
 === post
 reply_to: op
 handle: blue71
 time: 2021-11-28 01:30
-subject: Can't sleep. Don't want to. 42-27. Night, everybody. nm
+subject: Can't sleep. Don't want to. 42-27. Night, everybody*

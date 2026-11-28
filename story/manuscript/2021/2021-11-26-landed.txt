@@ -2,19 +2,19 @@
 label: op
 handle: Commish
 time: 2021-11-26 17:20
-subject: landed. there's a sign. it says COMMISH in block letters. i'm going to cry in an airport *
+subject: landed. there's a sign. it says COMMISH in block letters. i'm going to cry in an airport*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2021-11-26 17:30
-subject: THE SIGN!! Welcome home Commish!! *
+subject: The sign. Welcome home, Commish*
 
 === post
 reply_to: op
 handle: Commish
 time: 2021-11-26 21:45
-subject: at fv's. the room has its own bathroom. tom was right about everything. it's snowing. *
+subject: at fv's. the room has its own bathroom. tom was right about everything. it's snowing*
 
 === post
 label: fv
@@ -23,7 +23,7 @@ handle: FaceValue
 time: 2021-11-26 22:30
 subject: He made it
 ---
-Fed him, showed him the room, listened to twenty years of Ohio State grievances in one sitting. Lot by 8, kick's at noon. Snow's coming. See everybody there.
+Fed him, showed him the room, listened to twenty years of Ohio State grievances in one sitting. Lot by 8, kick's at noon. Snow's coming.
 
 Go Blue, be well.
 
@@ -31,10 +31,10 @@ Go Blue, be well.
 reply_to: fv
 handle: TailgateTom
 time: 2021-11-26 22:40
-subject: 8? I'm there at 7. The good coffee. Snow shovel. *
+subject: 8? I'm there at 7. The good coffee. Snow shovel*
 
 === post
 reply_to: fv
 handle: blue71
 time: 2021-11-26 23:00
-subject: Commish in the spare room before The Game. This board at its best. Arizona's up early tomorrow. nm
+subject: Commish in the spare room before The Game. Arizona's up early tomorrow*

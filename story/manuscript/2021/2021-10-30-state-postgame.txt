@@ -2,9 +2,9 @@
 label: op
 handle: FaceValue
 time: 2021-10-30 15:40
-subject: 37-33. Final. In East Lansing.
+subject: 37-33. In East Lansing. Up 30-14 in the third.
 ---
-Postgame here. Up 30-14 in the third. Walker ran for five. I don't have anything else. Be decent.
+Walker ran for five. I don't have anything else. Be decent.
 
 Go Blue, be well.
 
@@ -12,40 +12,40 @@ Go Blue, be well.
 reply_to: op
 handle: Sparty_Hater
 time: 2021-10-30 15:43
-subject: up 16. UP SIXTEEN. and i live here. i have to go outside eventually. *
+subject: up 16. UP SIXTEEN. and i live here. i have to go outside eventually*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2021-10-30 15:55
-subject: 552 yards and lost. 406 through the air. Two turnovers. One running back beat us. Five touchdowns. *
+subject: 552 yards and lost. 406 through the air. Two turnovers. One running back beat us. Five touchdowns*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2021-10-30 16:00
-subject: Up 16 and we threw it. I've said it since 1998. I'll say it in Columbus. *
+subject: Up 16 and we threw it. 1998*
 
 === post
 reply_to: op
 handle: Commish
 time: 2021-10-30 16:15
-subject: denver basement. 6 vs 8. up 16. the 58 yarder. i threw a remote. i'm 44. *
+subject: denver basement. 6 vs 8. up 16. the 58 yarder. i threw a remote. i'm 44*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2021-10-30 16:20
-subject: 93 YARDS TO ANTHONY ON THE FIRST DRIVE AND WE LOST. HOW. *
+subject: 93 yards to anthony on the first drive and we lost. how. somebody explain how*
 
 === post
 reply_to: op
 handle: blue71
 time: 2021-10-30 17:00
-subject: 7-1. Ohio State in four weeks. I'm not ready to talk about it. nm
+subject: 7-1. Ohio State in four weeks. Not ready to talk about it*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2021-10-30 17:30
-subject: I've lost to them with a 16 point lead before. It was worse in person. Small mercies. *
+subject: I've lost to them with a 16 point lead before. It was worse in person. Small mercies*

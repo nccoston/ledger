@@ -2,23 +2,19 @@
 label: op
 handle: Commish
 time: 2019-10-27 18:00
-subject: Pick'em after Notre Dame. 26 entries. We had 31 in 2015.
+subject: Pick'em after Notre Dame. 26 entries. We had 31 in 2015. Where did everybody go (m)
 ---
-Top five.
-
 1. StatsSteve 61
 2. FaceValue 59
 3. Section23Peg 57
 4. blue71 55
 5. TampaWolverine 54
 
-Twenty-six. Where did everybody go.
-
 === post
 reply_to: op
 handle: Section23Peg
 time: 2019-10-27 18:15
-subject: People get busy!! Life!! Third!! *
+subject: People get busy. Life. Third*
 
 === post
 reply_to: op
@@ -34,16 +30,16 @@ Go Blue, be well.
 reply_to: op
 handle: StatsSteve
 time: 2019-10-27 18:40
-subject: Five years and the mean still hasn't found me. I've stopped waiting. *
+subject: Five years and the mean still hasn't found me. I've stopped waiting*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2019-10-27 19:00
-subject: Fifth from Tampa. Flying in for Ohio State like every year. Same hotel. Save me a chair. *
+subject: Fifth from Tampa. Flying in for Ohio State like every year. Same hotel. Save me a chair*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2019-10-27 19:30
-subject: Twenty-six is twenty-five more than most boards get. Pick your games, Commish. *
+subject: Twenty-six is twenty-five more than most boards get. Pick your games, Commish*

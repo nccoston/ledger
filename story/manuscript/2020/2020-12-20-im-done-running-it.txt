@@ -2,7 +2,7 @@
 label: op
 handle: HooverSt
 time: 2020-12-20 10:00
-subject: Iowa's off too. The season's over. So am I, running this. Read this one.
+subject: Iowa's off too. The season's over. So am I, running this. Read this one (m)
 ---
 Six years. Every registration by hand, every pulled post, every game thread, two servers, one dead host, two lost years. I'm tired in a way I didn't know a message board could make a person tired. This year finished it. I'm not going to run the board anymore.
 
@@ -14,13 +14,13 @@ Thank you. It was a good board. It still is.
 reply_to: op
 handle: Section23Peg
 time: 2020-12-20 10:15
-subject: Oh Hoov. Six years. Thank you for every one of them. We'll keep it the way you left it!! *
+subject: Six years. Thank you for every one of them, Hoov. We'll keep it the way you left it*
 
 === post
 reply_to: op
 handle: Commish
 time: 2020-12-20 10:20
-subject: registrations and pulled posts. ok. i'll be terrible at it. thank you hoov. for all of it. *
+subject: registrations and pulled posts. ok. i'll be terrible at it. thank you hoov. for all of it*
 
 === post
 label: fv
@@ -37,54 +37,52 @@ Go Blue, be well.
 reply_to: fv
 handle: TailgateTom
 time: 2020-12-20 10:50
-subject: Of course it's him. Of course it is. Thanks FV. *
+subject: Of course it's him. Of course it is*
 
 === post
 reply_to: fv
 handle: Section23Peg
 time: 2020-12-20 10:55
-subject: Who else would it be!! *
+subject: Who else would it be*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2020-12-20 11:30
-subject: On Hoov
----
-I have been on message boards since there were message boards and I have never seen one run with more care or less thanks. You made a room where forty strangers became something else. Go sit down. We'll be here, and so will you, in every thread you ever made.
+subject: I have been on message boards since there were message boards and I have never seen one run with more care or less thanks. You made a room where forty strangers became something else. Go sit down*
 
 === post
 reply_to: op
 handle: blue71
 time: 2020-12-20 12:00
-subject: Thank you, Hoov. And thank you, FV, for keeping the lights on. This place is my whole week. nm
+subject: Thank you, Hoov. And thank you, FV, for keeping the lights on. This place is my whole week*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2020-12-20 12:30
-subject: Six years, 2,000-some threads by my count, and the only pulled posts were the ones that deserved it. Thank you. *
+subject: Six years, 2,000-some threads by my count, and the only pulled posts were the ones that deserved it*
 
 === post
 reply_to: op
 handle: BigHouseBill
 time: 2020-12-20 13:00
-subject: Thanks Hoov. See you in the seats next fall, if they let us. *
+subject: Thanks Hoov. See you in the seats next fall, if they let us*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2020-12-20 13:30
-subject: you let me stay through five years of posting from lansing. that's grace. thank you. *
+subject: you let me stay through five years of posting from lansing. that's grace*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2020-12-21 03:15
-subject: Rest, Hoov. Nurse's orders. The real kind this time. *
+subject: Rest, Hoov. Nurse's orders. The real kind this time*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2020-12-21 09:00
-subject: Thank you all. Happy Christmas. Go Blue. *
+subject: Thank you all. Happy Christmas. Go Blue*

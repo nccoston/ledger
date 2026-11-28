@@ -2,87 +2,87 @@
 label: op
 handle: GoBlueGary
 time: 2020-11-21 20:40
-subject: 17-0 Rutgers. In the second quarter. nm
+subject: 17-0 Rutgers. In the second quarter. GBG*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2020-11-21 20:42
-subject: rutgers. seventeen nothing. i'm going to bed. *
+subject: rutgers. seventeen nothing. going to bed*
 
 === post
 label: cj
 reply_to: op
 handle: Commish
 time: 2020-11-21 20:52
-subject: McNamara to Johnson from 46. 17-7. Something's happening *
+subject: mcnamara to johnson from 46. 17-7. something's happening*
 
 === post
 label: kr
 reply_to: op
 handle: HarbaughHeir
 time: 2020-11-21 21:20
-subject: GILES JACKSON!!!! 95 YARDS!!!! TO OPEN THE HALF!!!! 17-14!!!! *
+subject: giles jackson 95 yards to open the half. 17-14. don't look now*
 
 === post
 reply_to: kr
 handle: UpNorthBlue
 time: 2020-11-21 21:22
-subject: Radio guy lost his voice. I lost mine. 17-14. *
+subject: Radio guy lost his voice. I lost mine. 17-14*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2020-11-21 21:30
-subject: 61 yards to melton. 24-14. every time. every single time. *
+subject: 61 yards to melton. 24-14. every time. every single time*
 
 === post
 label: lead
 reply_to: op
 handle: Commish
 time: 2020-11-21 22:35
-subject: SAINRISTIL. 28-27. WE LEAD. AT RUTGERS. I'LL TAKE IT *
+subject: sainristil. 28-27. we lead. at rutgers. i'll take it*
 
 === post
 reply_to: lead
 handle: GoBlueGary
 time: 2020-11-21 22:50
-subject: Johnson again. 35-27. nm
+subject: Johnson again. 35-27. GBG*
 
 === post
 label: tie
 reply_to: op
 handle: Sparty_Hater
 time: 2020-11-21 23:12
-subject: 35-35. 27 seconds. they got the two. overtime. at rutgers. i hate this year. *
+subject: 35-35. 27 seconds. they got the two. overtime. at rutgers. i hate this year*
 
 === post
 reply_to: tie
 handle: blue71
 time: 2020-11-21 23:15
-subject: Overtime at Rutgers. It's 8 o'clock in Arizona and I've aged ten years. nm
+subject: Overtime at Rutgers. 8 o'clock in Arizona and I've aged ten years*
 
 === post
 reply_to: tie
 handle: WolverineInOhio
 time: 2020-11-21 23:30
-subject: Nobody scored in the first OT. I don't know what I'm watching. *
+subject: Nobody scored in the first OT. I don't know what I'm watching*
 
 === post
 label: ot2
 reply_to: op
 handle: Commish
 time: 2020-11-21 23:45
-subject: 42-42. McNamara keeps it. THIRD OVERTIME. AT RUTGERS. *
+subject: 42-42. mcnamara keeps it. third overtime. at rutgers*
 
 === post
 reply_to: ot2
 handle: HarbaughHeir
 time: 2020-11-21 23:55
-subject: HASKINS!!!! 48-42!!!! STOP THEM!!!! *
+subject: haskins. 48-42. stop them once. once*
 
 === post
 reply_to: ot2
 handle: GoBlueGary
 time: 2020-11-22 00:02
-subject: Stopped them. 48-42. Final. Three overtimes. nm
+subject: Stopped them. 48-42. Three overtimes (nm)

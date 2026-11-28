@@ -2,68 +2,68 @@
 label: op
 handle: TampaWolverine
 time: 2019-10-26 21:55
-subject: Kmet. 17-7. Not worried. Mostly. *
+subject: Kmet. 17-7. Not worried. Mostly*
 
 === post
 label: dpj
 reply_to: op
 handle: Commish
 time: 2019-10-26 22:05
-subject: DPJ. 24-7. ANSWERED *
+subject: dpj from 8. 24-7. answered in three minutes*
 
 === post
 reply_to: dpj
 handle: HarbaughHeir
 time: 2019-10-26 22:06
-subject: 24-7!!!! RIGHT BACK!!!! *
+subject: answered right back. that's a good team doing good team things*
 
 === post
 label: collins
 reply_to: op
 handle: GoBlueGary
 time: 2019-10-26 22:30
-subject: Collins. 31-7 nm
+subject: Collins from 16. 31-7. GBG*
 
 === post
 reply_to: collins
 handle: Sparty_Hater
 time: 2019-10-26 22:32
-subject: basement lights are on. this is a rout. *
+subject: basement lights are on. this is a rout*
 
 === post
 label: wilson
 reply_to: op
 handle: Commish
 time: 2019-10-26 22:42
-subject: TRU WILSON. 27 YARDS. 38-7. GOOD FUCKING NIGHT *
+subject: tru wilson from 27. 38-7. good fucking night*
 
 === post
 reply_to: wilson
 handle: WestCoastWolverine
 time: 2019-10-26 22:44
-subject: Nobody is leaving on the TV shot. Nobody. *
+subject: Nobody's leaving on the TV shot. Nobody*
 
 === post
 label: sain
 reply_to: op
 handle: TampaWolverine
 time: 2019-10-26 22:58
-subject: McCaffrey to Sainristil. 45-7. The backups are scoring. *
+subject: McCaffrey to Sainristil. 45-7. The backups are scoring on Notre Dame*
 
 === post
 reply_to: sain
 handle: StatsSteve
 time: 2019-10-26 23:00
-subject: That's over 300 rushing against Notre Dame. Over 300. *
+subject: That's over 300 rushing against Notre Dame. Over 300*
 
 === post
 reply_to: sain
 handle: BigHouseBill
 time: 2019-10-26 23:02
-subject: 11 at night, up 38, and the dentist will not sit down. *
+subject: 11 at night, up 38, and the dentist will not sit down*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2019-10-26 23:03
-subject: They got a late one. 45-14. nm
+subject: They got a late one. 45-14 (nm)

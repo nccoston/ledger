@@ -2,15 +2,13 @@
 label: op
 handle: TailgateTom
 time: 2019-10-26 14:20
-subject: Lot report. Tent's up. The dentist has a beer. He's fine.
----
-FV's grill is lit. Mel's chili at 4, one pot mild for Omaha. Peg brought a cake again and won't say what for.
+subject: Lot report. Tent's up, dentist has a beer, he's fine. FV's grill is lit. Mel's chili at 4, one pot mild for Omaha. Peg brought a cake again and won't say what for*
 
 === post
 reply_to: op
 handle: maizeandblue_mel
 time: 2019-10-26 16:00
-subject: Chili is on. The mild one is labeled. Don't be a hero, Omaha. *
+subject: Chili is on. The mild one is labeled. Don't be a hero, Omaha*
 
 === post
 reply_to: op
@@ -18,7 +16,7 @@ handle: FaceValue
 time: 2019-10-26 17:30
 subject: Lot is full
 ---
-Blue tent, light pole, you know. The dentist has eaten the spicy chili on purpose and survived. Late game, we'll be here after.
+Blue tent, light pole. The dentist has eaten the spicy chili on purpose and survived. Late game, we'll be here after.
 
 Go Blue, be well.
 
@@ -26,10 +24,10 @@ Go Blue, be well.
 reply_to: op
 handle: Section23Peg
 time: 2019-10-26 17:45
-subject: The cake is for Hoov!! Five years!! Don't tell him!! *
+subject: The cake is for Hoov. Five years. Don't tell him*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2019-10-26 18:00
-subject: I can read, Peg. Thank you. Kickoff in 90. A few threads. *
+subject: I can read, Peg. Thank you. Kickoff in 90. A few threads*

@@ -12,54 +12,50 @@ Go Blue, be well.
 reply_to: op
 handle: Section23Peg
 time: 2019-12-10 08:30
-subject: No. No no no. He was just at the table. *
+subject: No. He was just at the table*
 
 === post
 reply_to: op
 handle: blue71
 time: 2019-12-10 08:45
-subject: We were the two out-of-staters. He said we'd meet someday. nm
+subject: We were the two out-of-staters. He said we'd meet someday*
 
 === post
 reply_to: op
 handle: Commish
 time: 2019-12-10 08:55
-subject: he was in the pick'em from day one. fifth place. i can't. *
+subject: he was in the pick'em from day one. fifth place. i can't*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2019-12-10 09:10
-subject: His account stays exactly as it is
----
-Nobody logs into it, nobody touches it, his posts stay where they are. Same as I'd want for any of you. FV, thank you for telling us. I'm sorry you had to.
+subject: His account stays exactly as it is. Nobody logs into it, nobody touches it, his posts stay where they are. FV, thank you for telling us. I'm sorry you had to*
 
 === post
 reply_to: op
 handle: TailgateTom
 time: 2019-12-10 09:30
-subject: The chair stays empty. I'm not moving it. *
+subject: The chair stays empty. I'm not moving it*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2019-12-10 10:00
-subject: On Tampa
----
-Sixty-one is no age. He flew in every November for five years to sit in the cold with people he knew from a screen, and he said every time that it was the best week of his year. I believe that is a life well spent. I am sorry for his sister and I am sorry for us.
+subject: Sixty-one is no age. He flew in every November for five years to sit in the cold with people he knew from a screen and said every time it was the best week of his year. That is a life well spent*
 
 === post
 reply_to: op
 handle: TicketStubTim
 time: 2019-12-10 10:20
-subject: He kept every stub. Three Ohio State games here and two Novembers on FV's couch. I hope his sister knows what the stubs are. *
+subject: He kept every stub. Three Ohio State games here and two Novembers on FV's couch. I hope his sister knows what the stubs are*
 
 === post
 label: obit
 reply_to: op
 handle: StatsSteve
 time: 2019-12-10 11:00
-subject: Is there an obituary? I'd like to send something to the family. *
+subject: Is there an obituary? I'd like to send something to the family*
 
 === post
 reply_to: obit
@@ -75,46 +71,46 @@ Go Blue, be well.
 reply_to: obit
 handle: Section23Peg
 time: 2019-12-10 11:40
-subject: I'll write something tonight FV. Thank you for doing this. *
+subject: I'll write something tonight, FV. Thank you for doing this*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2019-12-10 12:05
-subject: fuck. he was a good one. *
+subject: fuck. he was a good one*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2019-12-10 12:30
-subject: He sat at that table in a 56-27 loss and said it was the best week of his year. That's the whole guy. *
+subject: He sat at that table in a 56-27 loss and said it was the best week of his year. That's the whole guy*
 
 === post
 reply_to: op
 handle: maizeandblue_mel
 time: 2019-12-10 13:00
-subject: First bowl. Every year. I'll keep doing it. Somebody will eat it. *
+subject: First bowl. Every year. I'll keep doing it. Somebody will eat it*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2019-12-10 14:00
-subject: he never once gave me shit about living in lansing. only one who didn't. *
+subject: he never once gave me shit about living in lansing. only one who didn't*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2019-12-10 15:00
-subject: Four of us from out of state at the start. Mike. Tampa. Rest easy. *
+subject: Four of us from out of state at the start. Mike. Tampa. Rest easy*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2019-12-11 03:00
-subject: Sixty-one and his heart. I see it every week and it never stops being sudden. I'm so sorry, everybody. *
+subject: Sixty-one and his heart. I see it every week and it never stops being sudden. I'm so sorry, everybody*
 
 === post
 reply_to: op
 handle: WestCoastWolverine
 time: 2019-12-11 01:20
-subject: Read this at 10 at night and sat with it. He was always the first to welcome a new name. *
+subject: Read this at 10 at night and sat with it. He was always the first to welcome a new name*

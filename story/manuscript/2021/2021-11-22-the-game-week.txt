@@ -2,7 +2,7 @@
 label: op
 handle: Commish
 time: 2021-11-22 07:30
-subject: The Game. 5 vs 2. Our house. Eight straight. I'm flying in. I'm 44. I waited my whole life.
+subject: The Game. 5 vs 2, our house, eight straight. I'm flying in. I'm 44 and I waited my whole life (m)
 ---
 Landing Friday. First time in the building for this game since 2019. FV's extra, face, like always, and the room since the hotel I used is $600 a night this week. I've hated that school since I was six and I'm flying 1,200 miles to watch us lose to them in person because I can't not. Pick'em by Friday noon. Gary.
 
@@ -10,7 +10,7 @@ Landing Friday. First time in the building for this game since 2019. FV's extra,
 reply_to: op
 handle: GoBlueGary
 time: 2021-11-22 07:45
-subject: Six years. Picked. Beat them. GBG *
+subject: Six years. Picked. Beat them. GBG*
 
 === post
 label: fv
@@ -27,48 +27,46 @@ Go Blue, be well.
 reply_to: fv
 handle: Section23Peg
 time: 2021-11-22 08:20
-subject: The sign!! Commish finally gets the sign!! *
+subject: The sign. Commish finally gets the sign*
 
 === post
 reply_to: fv
 handle: TailgateTom
 time: 2021-11-22 08:30
-subject: Eggs. He's going to get the eggs. Six years of asking. *
+subject: Eggs. He's going to get the eggs. Six years of asking*
 
 === post
 reply_to: fv
 handle: Commish
 time: 2021-11-22 08:40
-subject: THE EGGS. finally. i'll report on the eggs. *
+subject: the eggs. finally. i'll report on the eggs*
 
 === post
 reply_to: op
 handle: TicketStubTim
 time: 2021-11-22 09:00
-subject: Lower bowl for this one is a car payment. Face. Every year. You're a saint, FV. *
+subject: Lower bowl for this one is a car payment. Face. Every year*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2021-11-22 09:30
-subject: Columbus is insufferable. They think it's nine. I think it's nine. Prove us both wrong. *
+subject: Columbus is insufferable. They think it's nine. I think it's nine. Prove us both wrong*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2021-11-22 10:00
-subject: THIS IS THE YEAR!!!! I'VE SAID IT EVERY YEAR AND I'M RIGHT THIS TIME!!!! *
+subject: this is the year. i've said it every year and this time i'm right. this time*
 
 === post
 reply_to: op
 handle: BigHouseBill
 time: 2021-11-22 18:00
-subject: Snow in the forecast. 32 years. I've seen snow games. Layers, and then layers. *
+subject: Snow in the forecast. 32 years. Layers, and then layers*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2021-11-22 19:00
-subject: On this one
----
-I have waited through longer streaks than this and I am 75 and I don't intend to wait through another. My daughter is driving me. I'll be in my seat. That's all I'll say until Saturday.
+subject: I've waited through longer streaks than this one and I'm 75 and I don't intend to wait through another. My daughter is driving me. That's all I'll say until Saturday*

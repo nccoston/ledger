@@ -2,7 +2,7 @@
 label: op
 handle: nightshift_nurse
 time: 2020-12-13 03:40
-subject: OT: this year. That's the whole subject.
+subject: OT: this year. That's the whole subject (m)
 ---
 Hoov said keep it in OT so here it is. I have worked more nights since March than in the five years before it. I have held phones up to people so their families could say things. I come home and I read this board because it's the only place where the worst thing that happened is a football score. Thank you for that. I mean it. That's all. I need to go back on the floor.
 
@@ -10,27 +10,25 @@ Hoov said keep it in OT so here it is. I have worked more nights since March tha
 reply_to: op
 handle: Section23Peg
 time: 2020-12-13 07:30
-subject: We love you Nurse!! Every one of us!! Sleep when you can!! *
+subject: We love you, Nurse. Every one of us. Sleep when you can*
 
 === post
 reply_to: op
 handle: blue71
 time: 2020-12-13 08:00
-subject: I've been alone in this house since March. This board is most of my days. Thank you for yours. nm
+subject: I've been alone in this house since March. This board is most of my days. Thank you for yours*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2020-12-13 09:00
-subject: Thank you
----
-Nine months in this house. My daughter leaves groceries on the step and waves through the glass. I come in here and argue with Coach about the running game and for twenty minutes it's 1997 and I'm fine. Thank you, Nurse, and thank you all.
+subject: Nine months in this house. My daughter leaves groceries on the step and waves through the glass. I come in here and argue with Coach about the running game and for twenty minutes it's 1997 and I'm fine. Thank you, Nurse*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2020-12-13 09:20
-subject: Dan, I'll argue with you about the running game until one of us dies. That's a promise. *
+subject: Dan, I'll argue with you about the running game until one of us dies. That's a promise*
 
 === post
 reply_to: op
@@ -46,10 +44,10 @@ Go Blue, be well.
 reply_to: op
 handle: BlueCollarBlue
 time: 2020-12-13 12:00
-subject: plant's been shut twice. still here. still blue. thanks nurse. *
+subject: plant's been shut twice. still here. still blue. thanks nurse*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2020-12-13 14:00
-subject: This is the thread I'd keep if I could only keep one. *
+subject: This is the thread I'd keep if I could only keep one*

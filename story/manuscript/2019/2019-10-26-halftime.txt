@@ -2,9 +2,7 @@
 label: op
 handle: StatsSteve
 time: 2019-10-26 21:08
-subject: Half. 17-0. They've done nothing.
----
-Thirty minutes and they haven't crossed midfield with anything to show for it. If we run it like that for thirty more this is a rout.
+subject: Half. 17-0. They haven't crossed midfield with anything to show for it. Run it like that for thirty more and this is a rout*
 
 === post
 reply_to: op
@@ -12,7 +10,7 @@ handle: FaceValue
 time: 2019-10-26 21:12
 subject: Up 17 and I still want them to run it every down
 ---
-I don't care about style points. Three yards, three yards, three yards. Coach is right for once and I'm saying it in public.
+Three yards, three yards, three yards. Coach is right for once and I'm saying it in public.
 
 Go Blue, be well.
 
@@ -20,16 +18,16 @@ Go Blue, be well.
 reply_to: op
 handle: CoachKnowsBetter
 time: 2019-10-26 21:14
-subject: Screenshotting that. *
+subject: Screenshotting that*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2019-10-26 21:20
-subject: Frozen!! Happy!! 17-0!! *
+subject: Frozen. Happy. 17-0*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2019-10-26 21:25
-subject: Columbus is watching this one carefully. They don't like it. *
+subject: Columbus is watching this one carefully. They don't like it*

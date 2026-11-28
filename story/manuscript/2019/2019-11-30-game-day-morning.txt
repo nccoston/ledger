@@ -2,36 +2,34 @@
 label: op
 handle: BigHouseBill
 time: 2019-11-30 06:45
-subject: The Game. Lot at 8. Everything you own, wear it.
----
-Thirty-one years of these. The cold ones are the ones you remember. Peg. Gloves.
+subject: The Game. Lot at 8. Everything you own, wear it. Thirty-one years of these and the cold ones are the ones you remember. Peg. Gloves*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2019-11-30 07:00
-subject: THREE pairs!! BEAT OHIO!! *
+subject: Three pairs. Beat Ohio*
 
 === post
 reply_to: op
 handle: Commish
 time: 2019-11-30 07:30
-subject: BEAT OHIO STATE. that's the thread. that's the day. that's my whole life. *
+subject: beat ohio state. that's the day. that's my whole life*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2019-11-30 08:10
-subject: Walking to the lot from the hotel. Town is already loud. Fifth time. Never gets old. *
+subject: Walking to the lot from the hotel. Town is already loud. Fifth time. Never gets old*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2019-11-30 08:30
-subject: Watching in Columbus with the blinds closed. Pray for me. *
+subject: Watching in Columbus with the blinds closed. Pray for me*
 
 === post
 reply_to: op
 handle: blue71
 time: 2019-11-30 09:00
-subject: Jersey on in Arizona. Seven in a row. Let it end. nm
+subject: Jersey on in Arizona. Seven in a row. Let it end*

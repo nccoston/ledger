@@ -2,47 +2,43 @@
 label: op
 handle: HooverSt
 time: 2020-10-31 15:50
-subject: 27-24. Final. To State. In an empty building.
----
-Postgame here. 452 yards and ten penalties and we lose to an unranked State team at home with 615 people watching. I don't know what else to say. I'm tired. Be decent.
+subject: 27-24. To State. 452 yards and ten penalties and we lose to an unranked State team at home with 615 people watching. I'm tired. Postgame in here, be decent*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2020-10-31 15:53
-subject: 615. i looked it up. smallest crowd in the history of that building. and i lost to them in it. *
+subject: 615. i looked it up. smallest crowd in the history of that building and i lost to them in it*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2020-10-31 16:05
-subject: The numbers
----
-452 to 449. We had 28 first downs to their 20. Ten penalties for 86. They threw for 323. Zero turnovers either way. We outgained them and lost by three because we couldn't stop a quarterback nobody had heard of in August.
+subject: 452 to 449. 28 first downs to their 20. Ten penalties for 86. They threw for 323. Zero turnovers either way. We outgained them and lost by three because we couldn't stop a quarterback nobody had heard of in August*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2020-10-31 16:10
-subject: Ten penalties. Ten. I've said it every November since 2017 and now I'm saying it in October. *
+subject: Ten penalties. Ten. I've said it every November since 2017 and now I'm saying it in October*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2020-10-31 16:15
-subject: it's one game. ONE GAME. we were 49-24 a week ago. *
+subject: it's one game. we were 49-24 a week ago. one game*
 
 === post
 reply_to: op
 handle: BigHouseBill
 time: 2020-10-31 16:30
-subject: 615. In that building. I'd have been 616 if they'd let me. *
+subject: 615. In that building. I'd have been 616 if they'd let me*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2020-10-31 16:45
-subject: I yelled at the TV like it was section 23. The neighbors heard. Next week!! *
+subject: Yelled at the TV like it was section 23. The neighbors heard. Next week*
 
 === post
 reply_to: op
@@ -58,16 +54,16 @@ Go Blue, be well.
 reply_to: op
 handle: DieHardDan68
 time: 2020-10-31 18:00
-subject: I've lost to them in front of 110,000 and now in front of 615. The second is worse. There's no one to share it with. *
+subject: I've lost to them in front of 110,000 and now in front of 615. The second is worse. There's no one to share it with*
 
 === post
 reply_to: op
 handle: blue71
 time: 2020-10-31 18:30
-subject: Halloween. Empty stadium. Lost to State. This year is a horror movie and I'm in it. nm
+subject: Halloween. Empty stadium. Lost to State. This year is a horror movie and I'm in it*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2020-11-01 03:20
-subject: Watched the last quarter on my phone in the break room. Four patients heard me. Sorry. Not sorry. *
+subject: Watched the last quarter on my phone in the break room. Four patients heard me. Sorry. Not sorry*

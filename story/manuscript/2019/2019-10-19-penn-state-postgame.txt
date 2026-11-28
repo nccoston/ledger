@@ -2,35 +2,33 @@
 label: op
 handle: HooverSt
 time: 2019-10-19 23:10
-subject: 28-21. Final. In the dark.
----
-Postgame here. Down 21-0 and came all the way back to a touchdown. Didn't get it. Notre Dame next week, also at night, at home. Go to bed.
+subject: 28-21. Down 21-0 and came all the way back to a touchdown. Didn't get it. Notre Dame next week, also at night, at home. Postgame in here, then bed*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2019-10-19 23:12
-subject: down 21-0 at penn state at night. fire everyone. same post for five years. *
+subject: down 21-0 at penn state at night. fire everyone. same post for five years*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2019-10-19 23:25
-subject: 417 yards and 37 minutes of possession and we lost. One pick. That's the whole game. *
+subject: 417 yards and 37 minutes of possession and we lost. One pick. That's the game*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2019-10-19 23:30
-subject: Spotting a team 21 on the road. I said it last year. I'll say it next year. *
+subject: Spotting a team 21 on the road. I said it last year. I'll say it next year*
 
 === post
 reply_to: op
 handle: FaceValue
 time: 2019-10-19 23:45
-subject: Second half was the team we thought we had
+subject: The second half was the team we thought we had
 ---
-If they play Notre Dame the way they played the last thirty minutes tonight, I like our chances under the lights. I'll take the pick'em hit. Night, all.
+If they play Notre Dame the way they played the last thirty minutes tonight, I like it under the lights. I'll take the pick'em hit.
 
 Go Blue, be well.
 
@@ -38,4 +36,4 @@ Go Blue, be well.
 reply_to: op
 handle: blue71
 time: 2019-10-20 00:05
-subject: Came back from 21 down and I still feel like we lost by 30. Night. nm
+subject: Came back from 21 down and I still feel like we lost by 30*

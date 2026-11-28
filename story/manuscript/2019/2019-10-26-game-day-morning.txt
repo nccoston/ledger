@@ -2,30 +2,28 @@
 label: op
 handle: BigHouseBill
 time: 2019-10-26 07:30
-subject: Game day. Night kick. Long day ahead. Lot at 2.
----
-Thirty years of these and the night games still feel like Christmas Eve. Peg, the other gloves.
+subject: Game day. Night kick, long day. Lot at 2. Thirty years of these and the night ones still feel like Christmas Eve. Peg, the other gloves*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2019-10-26 07:45
-subject: Both pairs!! GO BLUE!! *
+subject: Both pairs*
 
 === post
 reply_to: op
 handle: TailgateTom
 time: 2019-10-26 08:30
-subject: The dentist is awake and has been told about layers. Twice. *
+subject: The dentist is awake and has been told about layers. Twice*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2019-10-26 09:00
-subject: watching from lansing. basement. it's my night game spot now. *
+subject: watching from lansing. basement. it's my night game spot now*
 
 === post
 reply_to: op
 handle: blue71
 time: 2019-10-26 09:30
-subject: Up early in Arizona for a 4:30 kick my time. Jersey on. Beat the Irish. nm
+subject: Up early in Arizona for a 4:30 kick my time. Jersey on*

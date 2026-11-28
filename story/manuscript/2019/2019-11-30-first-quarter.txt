@@ -2,42 +2,42 @@
 label: op
 handle: GoBlueGary
 time: 2019-11-30 12:40
-subject: Dobbins. 7-6 them. nm
+subject: Dobbins. 7-6 them. GBG*
 
 === post
 label: olave
 reply_to: op
 handle: Sparty_Hater
 time: 2019-11-30 12:58
-subject: 57 yards to olave. 14-6. fuck. here it comes. *
+subject: 57 yards to olave. 14-6. here it comes*
 
 === post
 label: dpj
 reply_to: op
 handle: Commish
 time: 2019-11-30 13:06
-subject: DPJ. 25 YARDS. 14-13. WE ARE IN THIS *
+subject: dpj from 25. 14-13. we are in this*
 
 === post
 reply_to: dpj
 handle: HarbaughHeir
 time: 2019-11-30 13:07
-subject: 14-13!!!! ONE POINT!!!! BELIEVE!!!! *
+subject: one point game with number one. believe. i'm trying to believe*
 
 === post
 reply_to: dpj
 handle: TampaWolverine
 time: 2019-11-30 13:08
-subject: One point game against number one. I flew 1,200 miles for this. Worth it already. *
+subject: One point game against number one. I flew 1,200 miles for this. Worth it already*
 
 === post
 reply_to: dpj
 handle: CoachKnowsBetter
 time: 2019-11-30 13:10
-subject: That missed PAT is the difference right now. I said it. Well, he said it. *
+subject: That missed PAT is the difference right now. He said it*
 
 === post
 reply_to: dpj
 handle: WolverineInOhio
 time: 2019-11-30 13:12
-subject: Opened the blinds. One point. *
+subject: Opened the blinds. One point*
