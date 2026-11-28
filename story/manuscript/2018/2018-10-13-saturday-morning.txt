@@ -2,30 +2,28 @@
 label: op
 handle: LongHaulBlue
 time: 2018-10-13 08:10
-subject: Woke up in Ann Arbor. Eggs. The eggs are real.
----
-I slept nine hours in a real bed and a man I met through a message board made me eggs. Denise wants a picture of the eggs. I'm sending Denise a picture of the eggs.
+subject: Woke up in Ann Arbor. Nine hours in a real bed and a man I met on a message board made me eggs. Denise wants a picture of the eggs. Sending Denise a picture of the eggs*
 
 === post
 reply_to: op
 handle: Commish
 time: 2018-10-13 08:20
-subject: EGGS *
+subject: eggs*
 
 === post
 reply_to: op
 handle: TailgateTom
 time: 2018-10-13 08:25
-subject: Told you. *
+subject: Told you*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2018-10-13 08:40
-subject: He takes care of his people!! Enjoy every minute Mike!! *
+subject: He takes care of his people. Enjoy every minute, Mike*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2018-10-13 09:00
-subject: Radio brother ate eggs in Ann Arbor. I'm having gas station coffee in Traverse City. The system works. *
+subject: Radio brother ate eggs in Ann Arbor. I'm having gas station coffee in Traverse City. The system works*

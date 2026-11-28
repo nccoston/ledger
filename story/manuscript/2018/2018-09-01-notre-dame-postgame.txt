@@ -2,48 +2,46 @@
 label: op
 handle: HooverSt
 time: 2018-09-01 23:05
-subject: 24-17. Final. Opener.
----
-Postgame here. Down 21-3 and made it a game. Didn't finish it. Go to bed.
+subject: 24-17. Down 21-3 and made it a game. Didn't finish it. Postgame in here, then go to bed*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2018-09-01 23:08
-subject: ranked 14th. lose the opener. fire everyone. every year. *
+subject: ranked 14th, lose the opener. fire everyone. every year*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2018-09-01 23:12
-subject: THE 99 YARD KICK RETURN WAS THE ONLY GOOD THING AND I'LL WATCH IT 50 TIMES!!!! *
+subject: the 99 yard kick return was the only good thing and i'm going to watch it 50 times*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2018-09-01 23:25
-subject: 58 yards rushing. That's the stat. 307 total, 58 on the ground. *
+subject: 58 yards rushing. That's the stat. 307 total, 58 on the ground*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2018-09-01 23:30
-subject: Down 14 in the first quarter. You can't do that on the road. I'll be saying this in November. *
+subject: Down 14 in the first quarter on the road. You can't*
 
 === post
 reply_to: op
 handle: LongHaulBlue
 time: 2018-09-01 23:50
-subject: Caught the second half at a Love's in Indiana. Should have kept driving. *
+subject: Caught the second half at a Love's in Indiana. Should have kept driving*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-09-02 00:10
-subject: 9pm here and I'm going to bed angry. Eleven more. nm
+subject: 9pm here and I'm going to bed angry. Eleven more*
 
 === post
 reply_to: op
 handle: WestCoastWolverine
 time: 2018-09-02 01:30
-subject: Night games are supposed to be my thing. Not like this. *
+subject: Night games are supposed to be my thing. Not like this*

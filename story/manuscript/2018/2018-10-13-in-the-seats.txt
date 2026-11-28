@@ -2,38 +2,34 @@
 label: op
 handle: BigHouseBill
 time: 2018-10-13 18:50
-subject: In the seats. Dark already. Place is filling.
----
-Night game in the Big House. Nothing like it. Peg's two rows up and already yelling at nobody in particular.
+subject: In the seats. Dark already. Peg's two rows up and already yelling at nobody in particular*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2018-10-13 18:55
-subject: I'm yelling at WISCONSIN Bill!! *
+subject: I'm yelling at Wisconsin, Bill*
 
 === post
 reply_to: op
 handle: LongHaulBlue
 time: 2018-10-13 19:05
-subject: Section 12. FV's extra seat. The man has good seats.
----
-I have listened to this building on the radio for three years. It's louder than the radio. Denise is getting a picture of everything.
+subject: Section 12. FV's extra seat. The man has good seats. Three years of this building on the radio and it's louder than the radio*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-10-13 19:15
-subject: ABC is on in Arizona. Mike, you're in there for all of us. nm
+subject: ABC is on in Arizona. Mike, you're in there for all of us*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2018-10-13 19:20
-subject: Kickoff in ten. A few threads. I know. *
+subject: Kickoff in ten. A few threads. I know*
 
 === post
 reply_to: op
 handle: Commish
 time: 2018-10-13 19:21
-subject: lol *
+subject: lol*

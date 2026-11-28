@@ -2,52 +2,48 @@
 label: op
 handle: HooverSt
 time: 2018-10-13 23:04
-subject: 38-13. Final. Night game.
----
-Postgame here. 12 beats 15 in our building. Five straight. Drive home safe, a lot of you on the roads late.
+subject: 38-13. 12 beats 15 in our building, five straight. Postgame in here. Drive safe, a lot of you on the roads late*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2018-10-13 23:15
-subject: The numbers
+subject: 444 total, 320 on the ground, 37 minutes of possession. They were 2 for 11 on third down and threw two picks. One penalty for us all night (m)
 ---
-444 total, 320 on the ground. 37 minutes of possession. They were 2 for 11 on third down and threw two picks. One penalty for us all night. One. I don't have a lot of box scores that look like that against a team like that.
+I don't have a lot of box scores like that against a team like that.
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2018-10-13 23:20
-subject: We ran it. We won. I've said this since 1998. *
+subject: We ran it. We won. 1998*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2018-10-13 23:40
-subject: On a night game
----
-I have been to a great many of these and the ones under the lights stay with you. The cold, the noise, the walk back through town with a hundred thousand people in a good mood. Mike, I hope you took it all in. There is nothing else like it and I am glad you finally saw it.
+subject: The ones under the lights stay with you. The cold, the noise, the walk back through town with a hundred thousand people in a good mood. Mike, I hope you took it all in*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2018-10-13 23:45
-subject: 12 and 15 and next week it's them. in their house. i have to go to work monday. *
+subject: 12 and 15 and next week it's them in their house and i have to go to work monday*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-10-13 23:55
-subject: Watched every minute from Arizona and felt like I was there. Thanks for the posts, Mike. nm
+subject: Watched every minute from Arizona and felt like I was there. Thanks for the posts, Mike*
 
 === post
 reply_to: op
 handle: WestCoastWolverine
 time: 2018-10-14 00:30
-subject: A night game that ended before my bedtime. Good night, everybody. *
+subject: A night game that ended before my bedtime. Night, everybody*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2018-10-14 03:00
-subject: Slow night. Read the whole game in here on my break. Felt like I was in section 12. *
+subject: Slow night. Read the whole game in here on my break. Felt like section 12*

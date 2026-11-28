@@ -12,23 +12,23 @@ Go Blue, be well.
 reply_to: op
 handle: Section23Peg
 time: 2018-10-14 14:15
-subject: You're a good egg FV!! *
+subject: Good egg*
 
 === post
 label: tom
 reply_to: op
 handle: TailgateTom
 time: 2018-10-14 14:30
-subject: Eggs again this morning? *
+subject: Eggs again this morning*
 
 === post
 reply_to: tom
 handle: Commish
 time: 2018-10-14 14:35
-subject: EGGS *
+subject: eggs*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2018-10-14 16:00
-subject: This board at its best. A stranger comes to town and leaves with friends. *
+subject: This board at its best. A stranger comes to town and leaves with friends*

@@ -2,7 +2,7 @@
 label: op
 handle: HooverSt
 time: 2018-01-01 09:30
-subject: We're back. Two years are gone.
+subject: We're back. Two years are gone. Read this one (m)
 ---
 Short version. The old host died in the middle of the move in December. The backups they swore they had were garbage. Everything from January 2016 to about ten days ago is gone and it is not coming back. I have spent two weeks on the phone and I am done spending.
 
@@ -15,9 +15,9 @@ label: fv
 reply_to: op
 handle: FaceValue
 time: 2018-01-01 09:50
-subject: Happy to help. Hoov did the hard part.
+subject: Hoov did the hard part
 ---
-I just carried boxes, so to speak. Glad to have everybody back. Bowl game at noon, let's talk about football.
+I carried boxes, so to speak. Glad to have everybody back. Bowl game at noon.
 
 Go Blue, be well.
 
@@ -25,34 +25,32 @@ Go Blue, be well.
 reply_to: op
 handle: Commish
 time: 2018-01-01 10:05
-subject: two years of pick'em gone. i have it all on paper. don't panic. *
+subject: two years of pick'em gone. i have it on paper. don't panic*
 
 === post
 reply_to: op
 handle: TicketStubTim
 time: 2018-01-01 10:12
-subject: The stubs survived. The board didn't. There's a lesson there. *
+subject: The stubs survived. The board didn't. There's a lesson there*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2018-01-01 10:20
-subject: two years of my posts. gone. probably for the best. *
+subject: two years of my posts gone. probably for the best*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2018-01-01 10:45
-subject: On what was lost
----
-I wrote a good deal in those two years that I was proud of and some I was not. I find I don't mind. The people are still here, and that was always the point. Thank you, Hoov, and thank you FaceValue. You two kept the lights on.
+subject: I wrote a good deal in those two years I was proud of and some I wasn't. I find I don't mind. The people are still here, which was the point*
 
 === post
 label: peg
 reply_to: op
 handle: Section23Peg
 time: 2018-01-01 11:00
-subject: Happy New Year everyone!! Does anyone still hear from southquad04? I think about him every State game!! *
+subject: Happy New Year. Does anyone still hear from southquad04? I think about him every State game*
 
 === post
 reply_to: peg
@@ -68,28 +66,28 @@ Go Blue, be well.
 reply_to: peg
 handle: Commish
 time: 2018-01-01 11:25
-subject: tell him his pick'em sheet from 2015 survived. he was 19th. *
+subject: tell him his 2015 pick'em sheet survived. he was 19th*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2018-01-01 11:30
-subject: two years gone and the first thing back is a bowl game we're going to lose. fitting *
+subject: two years gone and the first thing back is a bowl game we're going to lose. fitting*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-01-01 11:40
-subject: Missed this place more than I expected to. Good to be home. nm
+subject: Missed this place more than I expected to*
 
 === post
 reply_to: op
 handle: WestCoastWolverine
 time: 2018-01-01 12:30
-subject: 9:30 here. Woke up to a working board. Best New Year's present I've had in years. *
+subject: 9:30 here. Woke up to a working board. Best New Year's present in years*
 
 === post
 reply_to: op
 handle: LurkerLou
 time: 2018-01-02 19:00
-subject: Long time reader. Glad you're back. That's all. *
+subject: Long time reader. Glad you're back. That's all*

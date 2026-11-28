@@ -2,34 +2,34 @@
 label: op
 handle: Commish
 time: 2018-10-13 21:40
-subject: PATTERSON KEEPS IT. AND THE TWO. 21-7 *
+subject: patterson keeps it, and then goes for two and gets it. 21-7. somebody check on harbaugh*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2018-10-13 21:41
-subject: WENT FOR TWO AND GOT IT!!!! 21-7!!!! *
+subject: went for two up 13-7 and got it. i love this man*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2018-10-13 21:41
-subject: 21-7 nm
+subject: 21-7. GBG*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2018-10-13 21:43
-subject: Going for two there is the first smart thing I've seen all night. I'll allow it. *
+subject: Going for two there is the first smart thing I've seen all night. I'll allow it*
 
 === post
 reply_to: op
 handle: LongHaulBlue
 time: 2018-10-13 21:45
-subject: I lost my voice on the two point play. Gone. Denise will be thrilled. *
+subject: Lost my voice on the two point play. Gone. Denise will be thrilled*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-10-13 21:47
-subject: Two scores. Breathe. nm
+subject: Two scores. Breathe*

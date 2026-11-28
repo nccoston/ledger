@@ -2,43 +2,39 @@
 label: op
 handle: HooverSt
 time: 2018-11-03 19:25
-subject: 42-7. Final. Eight straight.
----
-Postgame here. 5 beats 14 by 35. The last three weeks the defense has given up 27 points total. I checked twice.
+subject: 42-7. 5 beats 14 by 35, eight straight. The last three weeks the defense has given up 27 points total, I checked twice. Postgame in here*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2018-11-03 19:27
-subject: 42-7!!!! EIGHT STRAIGHT!!!! NOBODY CAN STOP US!!!! *
+subject: eight straight and nobody can stop us. i'll say it. nobody*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2018-11-03 19:40
-subject: The numbers
----
-403 to 186. 259 on the ground. Three takeaways including a 62 yard pick six. They were 2 for 11 on third down. Shutout until two minutes left. I keep saying I don't have box scores like this and I keep getting them.
+subject: 403 to 186, 259 on the ground, three takeaways including a 62 yard pick six, they were 2 for 11 on third down. A shutout until two minutes left*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2018-11-03 19:45
-subject: Nine penalties for 80. Again. Fix that or Columbus fixes it for us. *
+subject: Nine penalties for 80. Again. Fix that or Columbus fixes it for us*
 
 === post
 reply_to: op
 handle: BigHouseBill
 time: 2018-11-03 20:00
-subject: Cold one in the seats. Peg wore the other gloves. Place was loud until the last whistle. *
+subject: Cold one. Peg wore the other gloves. Loud until the last whistle*
 
 === post
 reply_to: op
 handle: FaceValue
 time: 2018-11-03 20:30
-subject: Great day in the lot
+subject: Big crowd at the tent, a lot of new faces, Mel ran out of chili for the first time in three years
 ---
-Big crowd at the tent, lot of new faces, Mel ran out of chili for the first time in three years. Eight straight. Tom, I'll pay for the propane next week.
+Eight straight. Tom, I'll pay for the propane next week.
 
 Go Blue, be well.
 
@@ -47,7 +43,7 @@ label: comm
 reply_to: op
 handle: Commish
 time: 2018-11-03 21:00
-subject: pick'em: LongHaulBlue hasn't picked in three weeks. mike you ok? probably driving. *
+subject: pick'em: LongHaulBlue hasn't picked in three weeks. mike you ok. probably driving*
 
 === post
 reply_to: comm
@@ -63,10 +59,10 @@ Go Blue, be well.
 reply_to: comm
 handle: UpNorthBlue
 time: 2018-11-03 21:30
-subject: Radio brother's been quiet. Long run. He'll check in. *
+subject: Radio brother's been quiet. Long run. He'll check in*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-11-03 22:00
-subject: Eight straight and Ohio State in three weeks. I'm scared to say it out loud. nm
+subject: Eight straight and Ohio State in three weeks. Scared to say it out loud*

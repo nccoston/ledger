@@ -2,33 +2,31 @@
 label: op
 handle: GoBlueGary
 time: 2018-01-03 10:00
-subject: Trying to remember what we lost. 2016 and 2017.
----
-Two whole seasons of threads. The double overtime game in Columbus. All of it. If anybody saved anything, speak up. GBG.
+subject: Trying to remember what we lost. Two seasons of threads. The double overtime game in Columbus. If anybody saved anything, speak up. GBG*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2018-01-03 10:20
-subject: Nobody saved anything. I asked. It's gone. Don't make me say it again. *
+subject: Nobody saved anything. I asked. It's gone. Don't make me say it again*
 
 === post
 reply_to: op
 handle: Commish
 time: 2018-01-03 10:45
-subject: the spot thread. 400 posts of the spot. gone. honestly a mercy. *
+subject: the spot thread. 400 posts about the spot. gone. honestly a mercy*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2018-01-03 11:10
-subject: I lived that game in Columbus. I don't need the thread. I need therapy. *
+subject: I lived that game in Columbus. I don't need the thread, I need therapy*
 
 === post
 reply_to: op
 handle: TheRealA2
 time: 2018-01-03 12:00
-subject: my parking rants are gone and I'll have to type them all again. you're welcome. *
+subject: my parking rants are gone and I'll have to type them all again. you're welcome*
 
 === post
 reply_to: op
@@ -36,7 +34,7 @@ handle: FaceValue
 time: 2018-01-03 14:30
 subject: It's just posts
 ---
-The people are all still here. That's the part that would have hurt. Everything else we can write again.
+The people are all still here. That's the part that would have hurt.
 
 Go Blue, be well.
 

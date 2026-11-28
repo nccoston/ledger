@@ -2,35 +2,31 @@
 label: op
 handle: Commish
 time: 2018-10-21 18:00
-subject: Pick'em after State. Steve leads. Again.
+subject: Pick'em after State. Steve leads again. Nine of you didn't pick this week. Mike gets a pass, he's in a truck (m)
 ---
-Top five.
-
 1. StatsSteve 58
 2. Section23Peg 55
 3. FaceValue 54
 4. Commish 54
 5. blue71 52
 
-Nine of you didn't pick this week. Nine. LongHaulBlue I'll give you a pass, you're in a truck.
-
 === post
 reply_to: op
 handle: StatsSteve
 time: 2018-10-21 18:15
-subject: Three years and the mean still hasn't come for me. I'm starting to worry. *
+subject: Three years and the mean still hasn't come for me. Starting to worry*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2018-10-21 18:30
-subject: Second!! I still just pick Michigan!! *
+subject: Second. I still just pick Michigan*
 
 === post
 reply_to: op
 handle: FaceValue
 time: 2018-10-21 19:00
-subject: Third by one point and I took the under in Iowa City two years ago, Commish. I want that on the record.
+subject: Third by one point and I took the under in Iowa City two years ago, Commish. I want that on the record
 ---
 Which I realize is gone with everything else. Convenient for you.
 
@@ -40,4 +36,4 @@ Go Blue, be well.
 reply_to: op
 handle: FireEveryone
 time: 2018-10-21 19:20
-subject: not in the top five. picks with my head. the head is 0-7 against this team. *
+subject: not in the top five. picks with my head. the head is 0-7 against this team*

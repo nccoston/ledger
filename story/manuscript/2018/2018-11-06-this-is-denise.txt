@@ -13,21 +13,21 @@ Denise
 reply_to: op
 handle: Section23Peg
 time: 2018-11-06 21:48
-subject: Oh Denise!! No!! Nothing here but I'm calling everyone I know!! *
+subject: Denise, no. Nothing here, and I'm calling everyone I know tonight*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-11-06 21:55
-subject: Denise, I'm so sorry. Nothing from him here since the 14th. I'm up all night in Arizona if you need someone to talk to. nm
+subject: Nothing from him here since the 14th. Denise, I'm up all night in Arizona if you need someone to talk to. I mean that*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2018-11-06 22:05
-subject: Denise, I'm the admin
+subject: Denise, I'm the admin. I've put my own email on Mike's account so you can reach me straight through the board (m)
 ---
-I've put my own email on Mike's account so you can reach me straight through the board if you need anything from this end. Everybody else: anything you know goes in this thread, where she can see it. Don't go around her.
+Everybody else: anything you know goes in this thread, where she can see it. Don't go around her.
 
 === post
 label: fv
@@ -46,47 +46,43 @@ Go Blue, be well.
 reply_to: op
 handle: StatsSteve
 time: 2018-11-06 22:40
-subject: For the police, if it helps
----
-His last post here was October 14 at 10:30 in the morning, from Ann Arbor. Nothing from his account after that until tonight. I'm sorry, Denise. I don't know how to help except with what I'm good at.
+subject: For the police, if it helps: his last post here was October 14 at 10:30 in the morning, from Ann Arbor. Nothing from his account after that until tonight. I'm sorry, Denise. It's what I'm good at*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2018-11-06 22:50
-subject: I'll put his picture up at every truck stop around Columbus tomorrow. Send me one. *
+subject: I'll put his picture up at every truck stop around Columbus tomorrow. Send me one*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2018-11-06 23:00
-subject: I'll get the word out on the CB channels up here. Drivers talk. Somebody's seen the truck. *
+subject: I'll get the word out on the CB channels up here. Drivers talk. Somebody's seen the truck*
 
 === post
 reply_to: op
 handle: BlueInTexas
 time: 2018-11-06 23:20
-subject: Dallas truck stops covered. Send the picture. *
+subject: Dallas truck stops covered. Send the picture*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2018-11-07 02:30
-subject: Denise, if you need to talk to someone at 3 in the morning, I'm awake. I mean it. *
+subject: Denise, if you need to talk to someone at 3 in the morning, I'm awake. I mean it*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2018-11-07 06:40
-subject: three weeks and the cops say "he's an adult." fucking useless. *
+subject: three weeks and the cops say "he's an adult." fucking useless*
 
 === post
 reply_to: op
 handle: Commish
 time: 2018-11-07 07:30
-subject: Denise, this is the least important thing in the world
----
-But Mike has been in the pick'em since 2015 and he never once missed a week until now. His sheet is yours whenever you want it. I'm sorry. We're all here.
+subject: Denise, this is the least important thing in the world, but Mike's been in the pick'em since 2015 and never once missed a week until now. His sheet is yours whenever you want it. We're all here*
 
 === post
 reply_to: op
@@ -122,25 +118,25 @@ Go Blue, be well.
 reply_to: den2
 handle: Section23Peg
 time: 2018-11-07 20:20
-subject: FV has been to the Ohio line and back for him already!! That's who he is!! *
+subject: FV's been to the Ohio line and back for him already. That's who he is*
 
 === post
 reply_to: den2
 handle: TailgateTom
 time: 2018-11-07 20:45
-subject: Denise, FV and I are printing flyers tonight. Every stop from Dundee to the Indiana line Saturday. *
+subject: Denise, FV and I are printing flyers tonight. Every stop from Dundee to the Indiana line Saturday*
 
 === post
 reply_to: den2
 handle: blue71
 time: 2018-11-07 21:30
-subject: Phone and wallet in the cab. That's not a man who left. I'm praying, Denise, for what it's worth from a stranger. nm
+subject: Phone and wallet in the cab. That's not a man who left. Praying, Denise, for whatever it's worth from a stranger*
 
 === post
 reply_to: den2
 handle: BlueCollarBlue
 time: 2018-11-07 22:00
-subject: voluntary my ass. find him. *
+subject: voluntary my ass. find him*
 
 === post
 label: flyers
@@ -157,19 +153,19 @@ Go Blue, be well.
 reply_to: flyers
 handle: TailgateTom
 time: 2018-11-10 19:45
-subject: He drove. I held the tape. Six hours. Would do it again tomorrow. *
+subject: He drove. I held the tape. Six hours. Would do it again tomorrow*
 
 === post
 reply_to: flyers
 handle: Section23Peg
 time: 2018-11-10 20:00
-subject: You two are saints. Denise, we're all thinking of you. *
+subject: You two. Denise, we're all thinking of you*
 
 === post
 reply_to: flyers
 handle: WolverineInOhio
 time: 2018-11-10 21:10
-subject: Columbus stops done Thursday. A driver at one said he'd watch for the truck number. *
+subject: Columbus stops done Thursday. A driver at one said he'd watch for the truck number*
 
 === post
 label: den3
@@ -199,16 +195,16 @@ Go Blue, be well.
 reply_to: den3
 handle: HooverSt
 time: 2018-11-12 21:45
-subject: Thread stays open. Nobody posts in it but Denise. That's a rule now. *
+subject: Thread stays open. Nobody posts in it but Denise. That's a rule now*
 
 === post
 reply_to: den3
 handle: Section23Peg
 time: 2018-11-12 22:00
-subject: Praying every night Denise!! Come home Mike!! *
+subject: Every night, Denise. Come home, Mike*
 
 === post
 reply_to: den3
 handle: blue71
 time: 2018-11-12 22:30
-subject: Come home, Mike. nm
+subject: Come home, Mike*

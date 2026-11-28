@@ -2,28 +2,28 @@
 label: op
 handle: Commish
 time: 2018-10-13 20:21
-subject: HIGDON. 7-0 *
+subject: higdon from the 2. 7-0. the place moved*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2018-10-13 20:22
-subject: TOUCHDOWN MICHIGAN!!!! *
+subject: we ran it in on wisconsin. on WISCONSIN*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2018-10-13 20:22
-subject: 7-0 nm
+subject: 7-0. GBG*
 
 === post
 reply_to: op
 handle: LongHaulBlue
 time: 2018-10-13 20:24
-subject: I felt that in my feet. The whole place moved. *
+subject: I felt that in my feet. The whole place moved*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2018-10-13 20:26
-subject: Radio called it a second before the TV. Still have it. *
+subject: Radio called it a second before the TV. Still have it*

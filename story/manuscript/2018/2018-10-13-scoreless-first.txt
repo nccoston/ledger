@@ -2,18 +2,16 @@
 label: op
 handle: CoachKnowsBetter
 time: 2018-10-13 20:05
-subject: Scoreless after one. Two teams that want to run. I love it and I hate it.
----
-Whoever breaks first loses. Keep running it.
+subject: Scoreless after one. Two teams that want to run it. Whoever breaks first loses. Keep running it*
 
 === post
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2018-10-13 20:08
-subject: Field position game. I said it Tuesday. *
+subject: Field position game. Said it Tuesday*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2018-10-13 20:10
-subject: we can't score on them. told you. *
+subject: we can't score on them. told you*

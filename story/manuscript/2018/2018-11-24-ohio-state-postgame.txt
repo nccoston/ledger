@@ -2,62 +2,56 @@
 label: op
 handle: HooverSt
 time: 2018-11-24 15:50
-subject: 62-39. Final.
----
-Postgame here. 62. I pulled two posts already. Be decent or be gone.
+subject: 62-39. Postgame in here. I pulled two posts already. Be decent or be gone*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2018-11-24 15:52
-subject: SIXTY TWO. fire everyone. i have never meant it more. *
+subject: sixty two. fire everyone. i have never meant it more*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2018-11-24 16:10
-subject: The numbers, God help us
----
-567 yards for them. 396 through the air. We put up 401 and 39 points and lost by 23. Twelve penalties on them for 150 and it didn't matter. The blocked punt return was the one that broke it.
+subject: 567 yards for them, 396 through the air. We put up 401 and 39 points and lost by 23. Twelve penalties on them for 150 and it didn't matter. The blocked punt return broke it*
 
 === post
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2018-11-24 16:15
-subject: The blocked punt. Three years I've been in here about special teams. Three years. *
+subject: The blocked punt. Three years I've been in here about special teams. Three years*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2018-11-24 16:20
-subject: I have to live here. I have to go to work Monday. The hat is in a drawer. *
+subject: I have to go to work Monday. The hat is in a drawer*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2018-11-24 16:30
-subject: Down 7 in the first two minutes. I said it in September. I say it every November. *
+subject: Down 7 in the first two minutes. I said it in September. I say it every November*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2018-11-24 16:45
-subject: and the spartans are laughing at us from 7-5. that's the part i can't take. *
+subject: and the spartans are laughing at us from 7-5. that's the part i can't take*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2018-11-24 17:30
-subject: On losing to them
----
-Sixty-two points. I don't have anything wise to say about it and I'm not going to pretend. Eight straight wins got us to this and it wasn't close. I'll be back next year. I always am.
+subject: Sixty-two points. I don't have anything wise to say about it and I'm not going to pretend. I'll be back next year. I always am*
 
 === post
 label: gary
 reply_to: op
 handle: GoBlueGary
 time: 2018-11-24 18:00
-subject: Nothing to do with the game. Any word on Mike? nm
+subject: Nothing to do with the game. Any word on Mike? GBG*
 
 === post
 reply_to: gary
@@ -73,28 +67,28 @@ Go Blue, be well.
 reply_to: gary
 handle: Section23Peg
 time: 2018-11-24 18:30
-subject: FV has done more than the police have. Praying Gary. *
+subject: FV has done more than the police have. Praying, Gary*
 
 === post
 reply_to: gary
 handle: UpNorthBlue
 time: 2018-11-24 19:00
-subject: Nothing on the channels up here. Drivers are watching for the truck. *
+subject: Nothing on the channels up here. Drivers are watching for the truck*
 
 === post
 reply_to: op
 handle: blue71
 time: 2018-11-24 19:30
-subject: Worst loss I can remember and it's not the thing I'm sad about tonight. nm
+subject: Worst loss I can remember and it's not the thing I'm sad about tonight*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2018-11-24 20:00
-subject: Flew in for this. Flying home tomorrow. Next year, like every year. *
+subject: Flew in for this. Flying home tomorrow. Next year, like every year*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2018-11-25 03:15
-subject: Three Buckeye fans in the ER tonight. All fine. Unfortunately. *
+subject: Three Buckeye fans in the ER tonight. All fine. Unfortunately*

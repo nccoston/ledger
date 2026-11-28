@@ -2,34 +2,32 @@
 label: op
 handle: LongHaulBlue
 time: 2018-10-12 16:20
-subject: Dropped the load. Parked the rig in Dundee. FV is pulling in now.
----
-Three years of posting with you people and I'm about to shake one of your hands. Feels strange. Good strange.
+subject: Dropped the load. Parked the rig in Dundee. FV's pulling in now. Three years of posting with you people and I'm about to shake one of your hands*
 
 === post
 reply_to: op
 handle: Commish
 time: 2018-10-12 16:30
-subject: is there a sign. tell me there's a sign *
+subject: is there a sign. tell me there's a sign*
 
 === post
 label: sign
 reply_to: op
 handle: LongHaulBlue
 time: 2018-10-12 16:45
-subject: there's a sign *
+subject: there's a sign*
 
 === post
 reply_to: sign
 handle: Section23Peg
 time: 2018-10-12 16:50
-subject: OF COURSE THERE IS!! *
+subject: Of course there is*
 
 === post
 reply_to: op
 handle: LongHaulBlue
 time: 2018-10-12 21:40
-subject: At the house. He's exactly like his posts. Room has its own bathroom. Denise is jealous. *
+subject: At the house. He's exactly like his posts. Room has its own bathroom. Denise is jealous*
 
 === post
 label: fv
@@ -38,7 +36,7 @@ handle: FaceValue
 time: 2018-10-12 22:30
 subject: He made it
 ---
-Fed him, showed him the room, listened to about four hours of trucking stories and enjoyed every one. Lot tomorrow by 3, it's a late kick. See everybody there.
+Fed him, showed him the room, listened to about four hours of trucking stories and enjoyed every one. Lot tomorrow by 3, it's a late kick.
 
 Go Blue, be well.
 
@@ -46,10 +44,10 @@ Go Blue, be well.
 reply_to: fv
 handle: TailgateTom
 time: 2018-10-12 22:40
-subject: 3? I'm there at 2. Good coffee. *
+subject: 3? I'm there at 2. Good coffee*
 
 === post
 reply_to: fv
 handle: blue71
 time: 2018-10-12 23:00
-subject: Four hours of trucking stories sounds like heaven to an old man in Arizona. nm
+subject: Four hours of trucking stories sounds like heaven to an old man in Arizona*

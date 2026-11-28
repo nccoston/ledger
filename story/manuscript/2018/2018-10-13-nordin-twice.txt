@@ -2,29 +2,29 @@
 label: op
 handle: TampaWolverine
 time: 2018-10-13 20:46
-subject: Nordin from 42. 10-7 *
+subject: Nordin from 42. 10-7. Three's three*
 
 === post
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2018-10-13 20:48
-subject: Points are points. *
+subject: Points are points*
 
 === post
 label: again
 reply_to: op
 handle: Commish
 time: 2018-10-13 20:52
-subject: Nordin again. 33 yards. 13-7 *
+subject: nordin again from 33. 13-7. sevens, please. sevens*
 
 === post
 reply_to: again
 handle: CoachKnowsBetter
 time: 2018-10-13 20:54
-subject: Two field goals is how you lose this game. Sevens. SEVENS. *
+subject: Two field goals is how you lose this game*
 
 === post
 reply_to: again
 handle: HarbaughHeir
 time: 2018-10-13 20:55
-subject: 13-7 WHO CARES HOW!!!! *
+subject: 13-7 and you two are complaining. six points. who cares how*
