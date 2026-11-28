@@ -1,27 +1,31 @@
 # Voice: how the real board posts
 
-Measured November 28, 2026 from a sample of 115 posts on the live engine's
-board, one game Saturday and one Tuesday, read through its public MCP
-endpoint. Observations only. No post, handle or quote from the live board
-may be copied into this folder. This sheet is the standard for the polish
-pass over every island.
+Measured November 28, 2026 from 6,200 posts sampled evenly across the live
+engine's archive, read through its public MCP endpoint, plus 115 from one
+game Saturday and one Tuesday. Observations only. No post, handle or quote
+from the live board may be copied into this folder. This sheet is the
+standard for the polish pass over every island.
 
 ## The numbers
 
 | Habit | Share |
 | --- | --- |
-| Subject-only posts | 78% |
-| Subjects ending in `*` | 73% |
-| Subjects ending in `nm` | 0% bare; `(nm)` in parentheses, rarely |
-| Subjects ending in a period | 2% |
-| Subjects with an exclamation point | 3% |
+| Subject-only posts | 77% |
+| Subjects ending in `*` | 76%; a few end in `**` or `***` for emphasis |
+| Subjects ending in `(nm)` | 4%, always in parentheses |
+| Subjects ending in bare `nm` | under 1% |
+| Subjects with `(m)` meaning "more inside" | occasional, when a body follows |
+| Subjects with a question mark | 14% |
+| Subjects with an exclamation point | 4% |
 | Subjects in ALL CAPS | 0% |
 | Subjects all lowercase | 7% |
-| Subjects starting lowercase | 12% |
-| Posts with profanity | 10% |
-| Replies, as a share of all posts | 47% |
-| Subject length | median 50 characters, some over 200 |
-| Body length, when there is one | median 18 words, one in ten over 200 |
+| Subjects starting lowercase | 10% |
+| Posts with profanity | 11% |
+| Replies, as a share of all posts | 70% |
+| Posts per thread | median 2, the odd argument runs past 30 |
+| Subject length | 16 to 148 characters for most, median 59, cap 300 |
+| Body length, when there is one | median 14 words, one in ten over 115 |
+| Bodies that are only a link | common |
 
 ## What that means for the manuscript
 
@@ -56,9 +60,22 @@ pass over every island.
    1998") reads as authored. Each poster gets at most one tic, used
    sparingly. FaceValue's signoff is the one deliberate exception.
 10. **Off-topic is the bulk.** The real board talks about television,
-    music, work, dogs, other sports, the town. OT: threads should be most
-    of the noise between game days, and the football threads should sound
-    like people who talk about everything else too.
+    music, work, dogs, other sports, the town, and above all politics,
+    which this board's rule 3 bans. OT: threads should be most of the
+    noise between game days, and the football threads should sound like
+    people who talk about everything else too.
+11. **Replies read like the middle of a conversation.** Seven posts in ten
+    are replies, and a reply subject is often just "Yes*", "lol*", "Why?
+    He's correct*", or a sentence that only makes sense under its parent.
+    Arguments between two posters run ten, twenty, thirty replies deep.
+12. **Typing habits are left in.** Abbreviations (bc, tn, imo, ur, idk),
+    dropped apostrophes, a typo nobody fixes, ellipses with three or four
+    dots, a line that trails off. Nobody proofreads a message board.
+13. **People, not plays.** Posts name coaches, broadcasters, writers,
+    other posters, and argue about them by nickname. The game is discussed
+    through who is to blame. Scoring plays are rarely the subject.
+14. **Questions are a tenth of all subjects.** A thread often starts as a
+    question to the room, and the room answers in one-line roots.
 
 ## The polish pass
 
