@@ -1,0 +1,42 @@
+=== post
+label: op
+handle: HarbaughHeir
+time: 2021-11-27 14:01
+subject: HASKINS!!!! 21-13!!!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2021-11-27 14:03
+subject: 21-13. haskins. the student section is shaking. i'm shaking. *
+
+=== post
+label: four
+reply_to: op
+handle: Sparty_Hater
+time: 2021-11-27 14:16
+subject: HASKINS AGAIN. 28-13. IT'S HAPPENING. IT'S ACTUALLY HAPPENING. *
+
+=== post
+reply_to: four
+handle: Commish
+time: 2021-11-27 14:17
+subject: 28-13. HASKINS. I'M SCREAMING. SNOW. I CAN'T FEEL MY FACE. I DON'T WANT TO. *
+
+=== post
+reply_to: four
+handle: WolverineInOhio
+time: 2021-11-27 14:20
+subject: Opened the blinds. Opened the window. Let Columbus hear it. *
+
+=== post
+reply_to: four
+handle: BigHouseBill
+time: 2021-11-27 14:22
+subject: Nobody in section 23 is sitting. Peg hasn't sat since kickoff. 28-13. *
+
+=== post
+reply_to: four
+handle: CoachKnowsBetter
+time: 2021-11-27 14:25
+subject: Four touchdowns on the ground. Against them. In snow. I have never been this right. *

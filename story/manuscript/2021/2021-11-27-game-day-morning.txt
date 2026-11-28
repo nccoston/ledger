@@ -1,0 +1,43 @@
+=== post
+label: op
+handle: BigHouseBill
+time: 2021-11-27 06:20
+subject: The Game. Snowing. Lot at 7. Everything you own.
+---
+Light snow at the house and more coming. 32 years and I've never wanted one more. Peg, every glove you have.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-11-27 06:35
+subject: FOUR pairs!! BEAT OHIO!! IT'S SNOWING!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2021-11-27 07:10
+subject: eggs. i got the eggs. six years. they're perfect. it's snowing. BEAT OHIO STATE. *
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2021-11-27 07:15
+subject: Lot. Tent's up. Shoveled. Coffee's on. The chair at the end has snow on it. Leaving it. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2021-11-27 07:40
+subject: driving in from lansing in a blizzard. if we win i'm never leaving. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2021-11-27 08:00
+subject: 6am in Arizona. Jersey on. Eight straight. End it. nm
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2021-11-27 08:30
+subject: Columbus. Blinds closed. Beer at 8am. I'm not proud. *

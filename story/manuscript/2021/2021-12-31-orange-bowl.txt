@@ -1,0 +1,51 @@
+=== post
+label: op
+handle: FaceValue
+time: 2021-12-31 23:10
+subject: 34-11. Final. Season's over.
+---
+Postgame here. Georgia was the better team by a lot. 12-2, Big Ten champions, beat Ohio State in the snow. I'll take the year. Happy New Year, everybody.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2021-12-31 23:20
+subject: Pick'em final posted. StatsSteve first, Section23Peg second, FaceValue third. Commish's sheet is in the binder. He'd have hated the formatting. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2021-12-31 23:25
+subject: 12-2!!!! WE BEAT OHIO STATE!!!! NOTHING ELSE MATTERS!!!! HAPPY NEW YEAR!!!! *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-12-31 23:35
+subject: Best year since 1997!! Happy New Year!! Commish come back!! *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2021-12-31 23:45
+subject: we beat ohio state. georgia can have the rest. happy new year from lansing. in the jersey. *
+
+=== post
+reply_to: op
+handle: A2transplant
+time: 2021-12-31 23:50
+subject: First season as a Michigan fan. I picked a good one. Happy New Year, everybody. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2022-01-01 00:15
+subject: Happy New Year from Arizona. What a year. What a board. nm
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2022-01-01 09:00
+subject: 12-2 and I saw the one that mattered in person. I'm 75. That's enough for one year. *

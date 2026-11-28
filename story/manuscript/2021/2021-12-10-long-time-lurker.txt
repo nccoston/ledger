@@ -1,0 +1,75 @@
+=== post
+label: op
+handle: A2transplant
+time: 2021-12-10 20:15
+subject: Long time lurker, first post. The banner on the blue tent.
+---
+Long time lurker, first post. Moved to Ann Arbor in the spring for work, went to my first game at the Ohio State one, which I understand was not a normal first game. Walked past a blue tent in the lot with a banner that had this board's name on it and a list of names underneath. A man at the tent gave me a bowl of chili and this address. I've been reading since. He vouched for me so here I am.
+
+The names on the banner. Some of them I recognize from reading back. southquad04, LongHaulBlue, TampaWolverine. Who are they? They don't post anymore.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-12-10 20:30
+subject: Welcome!! Peg approved you!! FV vouched and that's good enough for anybody!! *
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2021-12-10 20:45
+subject: That was FV's tent and FV's chili. The banner's his too. Welcome. *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2021-12-10 21:00
+subject: Those are people who sat at the tent and can't anymore
+---
+Southquad flew in for the State game in 2015 and stepped away from the board after. Mike, LongHaulBlue, was a trucker who came up for Wisconsin in 2018 and went missing on a run out west that fall. Tampa flew in every November for Ohio State and passed away in 2019, his heart. Peg's nephew and a few others are on there too, just people who sat with us. The banner's so nobody forgets who was in the chairs. Welcome to the board. Glad the chili took.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: Section23Peg
+time: 2021-12-10 21:10
+subject: He made that banner himself!! Every name by hand!! *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2021-12-10 21:30
+subject: Welcome. I'm the one who's never been to the tent. Someday. nm
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2021-12-10 21:45
+subject: Welcome. Fair warning, we argue about the running game. Pick a side. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2021-12-10 22:00
+subject: Welcome, young man. Your first game was the best one in a decade. It's downhill from here. *
+
+=== post
+label: a2two
+reply_to: fv
+handle: A2transplant
+time: 2021-12-11 09:30
+subject: Thank you. I'm sorry for your losses.
+---
+I didn't know. I'll stop by the tent next fall and say thanks properly. Glad to be here.
+
+=== post
+reply_to: a2two
+handle: FaceValue
+time: 2021-12-11 10:00
+subject: Chair's waiting
+---
+Next fall. We'll find you one.
+
+Go Blue, be well.

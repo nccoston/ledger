@@ -1,0 +1,55 @@
+=== post
+label: op
+handle: Sparty_Hater
+time: 2021-11-27 14:36
+subject: 28-20. henderson. fifteen minutes. don't. don't do this. *
+
+=== post
+label: five
+reply_to: op
+handle: HarbaughHeir
+time: 2021-11-27 14:51
+subject: HASKINS!!!! FIVE!!!! 35-20!!!! *
+
+=== post
+reply_to: five
+handle: GoBlueGary
+time: 2021-11-27 14:52
+subject: 35-20 nm
+
+=== post
+reply_to: five
+handle: StatsSteve
+time: 2021-11-27 14:55
+subject: Five rushing touchdowns for one man against Ohio State. I don't have a stat for that because it's never happened to me. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2021-11-27 15:06
+subject: 35-27. four minutes. i'm going to be sick in a good way. maybe. *
+
+=== post
+label: six
+reply_to: op
+handle: HarbaughHeir
+time: 2021-11-27 15:16
+subject: HASKINS. 42-27. 2:17. IT'S OVER. IT'S OVER. IT'S OVER. *
+
+=== post
+reply_to: six
+handle: blue71
+time: 2021-11-27 15:17
+subject: 42-27. Two minutes. I'm crying in Arizona and I don't care who knows. nm
+
+=== post
+reply_to: six
+handle: WolverineInOhio
+time: 2021-11-27 15:18
+subject: Window open. Jersey on. Standing in the front yard. Columbus can come say something. *
+
+=== post
+reply_to: six
+handle: BigHouseBill
+time: 2021-11-27 15:20
+subject: Students are at the wall. The whole wall. They're going over. *

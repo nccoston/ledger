@@ -1,0 +1,55 @@
+=== post
+label: op
+handle: HarbaughHeir
+time: 2021-11-27 12:21
+subject: HENNING!!!! 7-0!!!! IN THE SNOW!!!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2021-11-27 12:23
+subject: 7-0. section 12. snow in my eyes. the sound. THE SOUND. *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2021-11-27 12:41
+subject: 7-3. Field goal. nm
+
+=== post
+label: wilson
+reply_to: op
+handle: Sparty_Hater
+time: 2021-11-27 13:06
+subject: 10-7 them. wilson. here it comes. i know this movie. *
+
+=== post
+label: hask
+reply_to: op
+handle: Commish
+time: 2021-11-27 13:22
+subject: HASKINS. 14-10. RUN IT. RUN IT ALL DAY. *
+
+=== post
+reply_to: hask
+handle: CoachKnowsBetter
+time: 2021-11-27 13:24
+subject: RUN IT. Twenty-three years I've typed that. RUN IT. *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2021-11-27 13:32
+subject: 14-13 at the half. Field goal at the gun. nm
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2021-11-27 13:36
+subject: Half. 14-13. We're running it and they're throwing it. In snow. Advantage us. I think. I hope. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2021-11-27 13:40
+subject: One point lead at the half against number two. I'm standing in my living room. nm

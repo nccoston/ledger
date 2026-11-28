@@ -1,0 +1,35 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2021-12-07 19:00
+subject: Pick'em: Commish hasn't updated since before The Game. I have his sheet from October. I'll finish the season.
+---
+He emailed me the standings in October when the move got busy, in case. I'll run the bowl picks and post the final. He'll kill me for the formatting. 21 entries this year. He'd want me to say where everybody went.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-12-07 19:15
+subject: Thank you Steve!! Commish would approve!! Mostly!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2021-12-07 19:30
+subject: He texted me again, said finish it, Steve
+---
+Work's got him buried through the holidays. He'll be back for the bowl.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2021-12-07 19:45
+subject: First year since 2015 somebody besides Commish ran it. Picked anyway. GBG *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2021-12-07 20:00
+subject: Finish it, Steve. He's earned a break. He saw it in person. nm

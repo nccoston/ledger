@@ -1,0 +1,51 @@
+=== post
+label: op
+handle: FaceValue
+time: 2021-09-04 15:40
+subject: 47-14. Final. With people in the building.
+---
+Postgame here. 335 on the ground. 109,000 of us. Tent's still up, the chair's still at the end of the row, come by.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2021-09-04 15:42
+subject: 47!!!! 335 RUSHING!!!! THE CROWD!!!! I CRIED AT THE BAND!!!! *
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2021-09-04 15:55
+subject: 551 total, 335 rushing, zero turnovers. 76 yards to Bell, 74 to Henning, 69 to Baldwin. Big plays all day. First game. Don't read into it. *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2021-09-04 16:10
+subject: Sat in my seat for the first time in 22 months. Didn't watch the first quarter. Watched the people. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-09-04 16:30
+subject: I'm fine now!! Bill sat with me!! 47-14!! Don't talk about this morning!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2021-09-04 16:45
+subject: from denver: good. good. november. that chair. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2021-09-04 17:30
+subject: I was in my seat. My daughter drove me. I am 75 and I wept at the kickoff and I'm not ashamed. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2021-09-05 03:00
+subject: Off tonight. Went to the game. Sat in the sun with 109,000 people. I don't have words. *

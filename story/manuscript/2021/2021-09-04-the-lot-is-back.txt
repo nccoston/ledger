@@ -1,0 +1,104 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2021-09-04 08:30
+subject: The lot is back. Tent's up. Grill's lit. Tampa's chair is at the end of the row.
+---
+First tailgate since November 2019. FV had the tent up before I got here, which has never once happened. Mel's chili at 10 for a noon kick. The chair stays empty. Nobody sits in it. That's the rule.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-09-04 08:45
+subject: BACK IN SECTION 23 TODAY!! Both gloves even though it's September!! Habit!! *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2021-09-04 09:00
+subject: In the lot. 31 years and one gap. Starting a new streak today. *
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2021-09-04 10:05
+subject: Chili is on. Two pots. First bowl goes on the empty chair. Then everybody else. *
+
+=== post
+label: comm
+reply_to: op
+handle: Commish
+time: 2021-09-04 10:30
+subject: watching from denver. the move's done. the basement is bigger here and emptier. save the chair next to tampa's for november. *
+
+=== post
+reply_to: comm
+handle: FaceValue
+time: 2021-09-04 10:50
+subject: It's yours in November. Face, as always.
+---
+Lot's full for the first time in two years and I don't have the words for it. Blue tent, light pole, the chair at the end with a bowl on it. Come find us.
+
+Go Blue, be well.
+
+=== post
+label: ghost
+reply_to: op
+handle: TampaWolverine
+time: 2021-09-04 11:02
+subject: (removed)
+state: deleted
+clue: TampaWolverine died in December 2019. His account posts once, here, and Commish pulls it within minutes. Peg quoted it first. The text survives only in her reply.
+
+=== post
+label: peg
+reply_to: ghost
+handle: Section23Peg
+time: 2021-09-04 11:06
+subject: Tampa?? Is this a joke?? Who has his password??
+---
+His account just posted this, I'm copying it before somebody pulls it:
+
+"Keep the chair warm. Back in November. Be well."
+
+That is not funny. Whoever did this, that is NOT funny. He is GONE.
+
+=== post
+reply_to: peg
+handle: Commish
+time: 2021-09-04 11:10
+subject: pulled it. somebody got into his account. password's changed. not funny. not even a little. *
+
+=== post
+reply_to: peg
+handle: FaceValue
+time: 2021-09-04 11:15
+subject: Sick
+---
+Whoever did that knows who they are. Peg, don't let it ruin the day. He'd hate that more than the joke.
+
+Go Blue, be well.
+
+=== post
+reply_to: peg
+handle: TailgateTom
+time: 2021-09-04 11:20
+subject: Christ. Peg, I'm sorry you saw it first. Come to the tent. *
+
+=== post
+reply_to: peg
+handle: blue71
+time: 2021-09-04 11:30
+subject: Some people have nothing better to do. I'm sorry, Peg. nm
+
+=== post
+reply_to: peg
+handle: StatsSteve
+time: 2021-09-04 11:40
+subject: Shared passwords. Happens on every board. Commish did right. Let's watch the game. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2021-09-04 11:50
+subject: FANS!!!! NOON!!!! FOOTBALL!!!! LET'S GO!!!! *

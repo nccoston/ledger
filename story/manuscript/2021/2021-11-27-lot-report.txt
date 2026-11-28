@@ -1,0 +1,41 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2021-11-27 09:30
+subject: Lot report. Snow. Grill's going. Commish sat in Tampa's chair and nobody stopped him.
+---
+He asked first. He said Tampa would want it used for this one. Then he sat down and nobody said anything for about a minute. Mel's chili at 10. FV's handing out hand warmers to strangers.
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2021-11-27 10:05
+subject: Chili at 10. Two pots. First bowl to the chair, and the man in it. *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2021-11-27 10:40
+subject: in tampa's chair. mel's chili. snow. fv knows every single person in this lot. this is the best morning of my life and we haven't kicked off *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-11-27 10:50
+subject: Walking over!! Save Peg a chair!! Not THAT one!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2021-11-27 11:15
+subject: Lot is full. Heading in.
+---
+Blue tent, light pole, back here after. Win or lose there's a fire. Mostly win.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2021-11-27 11:30
+subject: Not making a thread. Not running anything. Just here. Beat them. *

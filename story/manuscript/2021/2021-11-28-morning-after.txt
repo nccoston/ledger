@@ -1,0 +1,52 @@
+=== post
+label: op
+handle: Section23Peg
+time: 2021-11-28 08:00
+subject: Still 42-27!! I checked!! Commish, POST!! *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2021-11-28 08:20
+subject: woke up in lansing. still 42-27. going to meijer in the jersey. staying all day. *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2021-11-28 08:40
+subject: Hat's on. Going to church in it. God's a Michigan fan today. *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2021-11-28 09:30
+subject: Flew him out this morning
+---
+Six o'clock flight to Denver, so we were up at four. He was still hoarse, could barely talk, hugged me at the curb for about a minute. Said he'd post when he could feel his hands and his voice came back. Best weekend this house has had.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: Section23Peg
+time: 2021-11-28 09:40
+subject: You're a good egg FV!! Did he get the eggs again?? *
+
+=== post
+reply_to: fv
+handle: TailgateTom
+time: 2021-11-28 09:50
+subject: He got the eggs. I saw the plate. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2021-11-28 10:00
+subject: Woke up, checked the score, went back to sleep smiling. Repeat. nm
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2021-11-28 11:00
+subject: Indianapolis next. Iowa. I didn't think I'd see a championship game. I didn't think I'd see yesterday. *
