@@ -1,0 +1,23 @@
+=== post
+label: op
+handle: PortaJohnPaul
+time: 2019-07-09 21:15
+subject: OT: the porta johns at the fair have a flush now. A FLUSH. I stood in there and watched it go around twice. It's the future and I'm in it*
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2019-07-09 21:30
+subject: It's July, Paul. Go outside. You're outside. Go somewhere else*
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2019-07-09 21:45
+subject: He's going to want them at the lot now. He's going to write a letter*
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2019-07-09 22:10
+subject: a man who gets this excited about a toilet in july is the only honest poster on this board*

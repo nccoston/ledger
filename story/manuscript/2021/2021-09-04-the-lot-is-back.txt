@@ -101,3 +101,9 @@ reply_to: op
 handle: HarbaughHeir
 time: 2021-09-04 11:50
 subject: people in the building. noon. football. i've missed this more than i missed anything*
+
+=== post
+reply_to: op
+handle: PortaJohnPaul
+time: 2021-09-04 12:00
+subject: The porta johns are back. I stood in one and nearly cried. Don't make it weird*

@@ -1,0 +1,59 @@
+# The news story is invented. The man, the paper and the details are fiction.
+
+=== post
+label: op
+handle: TailgateTom
+time: 2022-11-01 18:30
+subject: The story's up. Pasting it since half of you can't get past the paywall (m)
+---
+Man killed by train near Ann Arbor station identified
+
+ANN ARBOR, MI - A 47-year-old Milan man struck and killed by a train early Sunday along the tracks east of the Ann Arbor Amtrak station has been identified as Paul Veenstra, police said Monday.
+
+Police said Veenstra was walking along the tracks between the station and the Huron River shortly after midnight when he was struck. The train's crew reported the strike at 12:19 a.m. Remains were recovered along roughly a quarter mile of track, and Veenstra was identified Monday through personal effects and dental records, police said.
+
+Rail traffic through Ann Arbor was halted until midafternoon Sunday.
+
+Police said alcohol is believed to have been a factor and the death is being investigated as accidental. Veenstra had attended the Michigan-Michigan State game earlier Saturday and was walking to his car, a friend said.
+
+A service is planned for Saturday in Milan.
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2022-11-01 18:45
+subject: "Personal effects." The jersey. 23 on the back, he bought it for the section joke. That's how they knew it was him*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2022-11-01 19:00
+subject: A quarter mile. I did the math on that and I'm going to stop doing math for a while*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2022-11-01 19:20
+subject: "a friend said." that's FV. he talked to the paper so the sister wouldn't have to. of course he did*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2022-11-01 19:47
+subject: That was me
+---
+The reporter called the house. I gave them the game and nothing else. Service is Saturday at eleven in Milan, closed casket. I'll drive anyone who needs it. His sister asked that nobody bring anything, so Mel, that means you.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2022-11-01 20:00
+subject: I'm bringing chili. He'd want the joke made and nobody else is going to make it*
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2022-11-01 21:30
+subject: Driving up from Columbus for it. Seven years of standing next to the man at the tent. I never knew his last name until tonight*

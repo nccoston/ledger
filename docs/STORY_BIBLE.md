@@ -68,7 +68,7 @@ Six real dates anchor the story. Every figure in the middle column was checked a
 | Fall 2020 | Six games, all in conference, 2-4. The Oct 31 home loss to Michigan State has an official attendance of 615, the smallest crowd in Michigan Stadium history. Games against Maryland (Dec 5), Ohio State (Dec 12) and Iowa (Dec 19) are canceled. Michigan wins no home games for the first time in program history. | No fly-ins, no tailgate, and nobody disappears. HooverSt burns out. FaceValue takes over the hosting bill. |
 | 2021 | | TampaWolverine's account posts once, ending "be well." Deleted in minutes, preserved in a quote. |
 | Nov 27, 2021 | Michigan 42, Ohio State 27 at Michigan Stadium in light snow. First win over Ohio State since 2011, ending an eight-game losing streak. Attendance 111,156. Fans cover the field. | Commish flies in. About six people post in the game thread. He is not in the victory thread. A2transplant registers soon after. |
-| 2022 to 2023 | | A2transplant asks about the banner names and stops at nine posts. Section23Peg dies. |
+| 2022 to 2023 | Oct 29, 2022: Michigan 29, Michigan State 7, a 7:30 night game at Michigan Stadium. | A2transplant asks about the banner names and stops at nine posts. PortaJohnPaul, the board's bathroom humorist, is struck by a train walking to his car after the State night game; FaceValue was the last call on his phone. Section23Peg dies. |
 | Jan 8, 2024 | Michigan 34, Washington 13 in Houston. Michigan finishes 15-0 with its first national title since 1997. | blue71 posts. FaceValue replies with the invitation. |
 | Jan 24, 2024 | The Chargers announce Harbaugh as head coach. | Nothing. The biggest Michigan news in years gets no thread. |
 

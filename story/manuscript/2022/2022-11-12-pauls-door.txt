@@ -1,0 +1,35 @@
+# First home game after the service. Nebraska, 3:30.
+
+=== post
+label: op
+handle: TailgateTom
+time: 2022-11-12 12:50
+subject: Paul's not going on the banner. He never sat in a chair in seven years, said chairs were for people who trusted their stomachs, and the banner's for the chairs. So I wrote his name inside the door of the porta john nearest the tent. Sharpie, eye level from the seat. Every home game from now on. Don't argue with me*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2022-11-12 13:00
+subject: I'm not arguing. I'm crying in a parking lot. Again*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2022-11-12 13:17
+subject: Eye level from the seat. He'd have checked
+---
+Hat's still in the tent. I'm leaving it there.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2022-11-12 13:30
+subject: finally a reason to go in one of those. i'll say hi*
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2022-11-12 14:00
+subject: best memorial on the lot. not close*

@@ -39,3 +39,9 @@ reply_to: op
 handle: BigHouseBill
 time: 2015-10-10 22:30
 subject: 51 at kickoff with a wind. Next week's colder. Plan for it*
+
+=== post
+reply_to: op
+handle: PortaJohnPaul
+time: 2015-10-10 22:45
+subject: Two pots. Eight porta johns by the light pole. Do the math, Mel. The math is bad*

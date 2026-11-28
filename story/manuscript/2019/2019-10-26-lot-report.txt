@@ -31,3 +31,9 @@ reply_to: op
 handle: HooverSt
 time: 2019-10-26 18:00
 subject: I can read, Peg. Thank you. Kickoff in 90. A few threads*
+
+=== post
+reply_to: op
+handle: PortaJohnPaul
+time: 2019-10-26 18:15
+subject: Porta john report. Eight units, one already tipped by the time the Notre Dame buses came through. Don't ask how I know. Cake for Hoov, I'll stand*

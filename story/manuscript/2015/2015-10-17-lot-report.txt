@@ -44,3 +44,9 @@ subject: Lot is full
 Anyone still looking for us, row by the light pole, blue tent. We'll be here after too, win or lose.
 
 Go Blue, be well.
+
+=== post
+reply_to: op
+handle: PortaJohnPaul
+time: 2015-10-17 14:10
+subject: Porta john report. Eight units by the light pole, all eight operational at 1:40, a miracle. By halftime it'll be a war crime*

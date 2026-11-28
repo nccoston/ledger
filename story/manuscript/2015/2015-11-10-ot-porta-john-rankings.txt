@@ -1,0 +1,31 @@
+=== post
+label: op
+handle: PortaJohnPaul
+time: 2015-11-10 19:20
+subject: OT: ranked every porta john in the lot this season. Yes, a spreadsheet. Columns for lighting, latch, paper, smell on a scale, and whether the door opened into the wind. StatsSteve I need a consult (m)
+---
+The one on the end by the light pole is the champion and it's not close. Second place had no paper three games running and still placed because of the latch. Full sheet on request. Don't request it.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2015-11-10 19:35
+subject: Send it. God help me, send it*
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2015-11-10 19:50
+subject: This is why we have OT in the subject line. Carry on*
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2015-11-10 20:10
+subject: Nothing I cook is ever going in your spreadsheet again, Paul*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-11-10 20:30
+subject: A whole season of standing next to my chair and this is what he was doing with his hands*

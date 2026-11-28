@@ -1,0 +1,85 @@
+# The morning after the Michigan State night game.
+
+=== post
+label: op
+handle: TheRealA2
+time: 2022-10-30 09:40
+subject: Trains stopped on Depot all morning. Police all along the tracks by the river, down past the bridge, tape everywhere. Anybody know what happened*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2022-10-30 10:05
+subject: Drove past on the way home from church. Tracks closed from the station to the river. Hoping it's nobody's anybody*
+
+=== post
+label: tom
+reply_to: op
+handle: TailgateTom
+time: 2022-10-30 13:20
+subject: It's Paul.
+---
+FV just called me. The police went to his house this morning because Paul's phone had him as the last call. He was walking back to his car on Depot after the lot, the way he always did. That's all I know. I'm going over to FV's.
+
+=== post
+reply_to: tom
+handle: Section23Peg
+time: 2022-10-30 13:30
+subject: No. No. He stood next to my chair for seven years*
+
+=== post
+reply_to: tom
+handle: maizeandblue_mel
+time: 2022-10-30 13:45
+subject: He had two bowls last night. He made the joke. The same joke as always. I laughed*
+
+=== post
+reply_to: tom
+handle: BlueCollarBlue
+time: 2022-10-30 14:00
+subject: a train. jesus christ*
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2022-10-30 15:17
+subject: Paul
+---
+I offered him the ride. I offer every time and every time he says the walk sobers him up. He left the lot at 11:40 with the last of the chili in a cup. He called me from the tracks at ten past midnight to say he'd left his hat in the tent and I said I'd bring it Saturday. That's the last anyone heard from him. The police were at the house at seven because mine was the last number on his phone.
+
+His sister is driving up from Toledo tonight. I'll do whatever she needs. Please don't post anything you've heard secondhand. Wait for the family.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: TheRealA2
+time: 2022-10-30 16:30
+subject: I walked down there before they had it covered. I'm not going to say what I saw. Don't ask me. Don't*
+
+=== post
+reply_to: fv
+handle: DieHardDan68
+time: 2022-10-30 18:00
+subject: Paul
+---
+I knew him only as a man who stood at the end of the row for seven years and would not take a chair, and who made me laugh on days I did not want to be made to laugh, about the lowest subject available to a human being, every time. I am 76 and I have been to more funerals than games. I did not expect his. I am going to miss being disgusted by him more than I can say in a post.
+
+=== post
+reply_to: fv
+handle: blue71
+time: 2022-10-30 19:10
+subject: I never met him and I can tell you every joke he made for seven years. God, Paul*
+
+=== post
+reply_to: fv
+handle: Sparty_Hater
+time: 2022-10-30 20:00
+subject: he'd have made a joke about this before any of us could. that's the part i can't get past*
+
+=== post
+reply_to: fv
+handle: nightshift_nurse
+time: 2022-10-31 03:10
+subject: They brought him to us. I wasn't on. I'm glad I wasn't on. That's all I will ever say about it*

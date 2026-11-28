@@ -43,6 +43,12 @@ subject: colorado state at noon and i drove down from lansing for it. that's whe
 
 === post
 reply_to: op
+handle: PortaJohnPaul
+time: 2022-09-03 11:35
+subject: Porta john count is down to six. Chairs down, tents down, johns down. Everything in this lot is shrinking except my need for them*
+
+=== post
+reply_to: op
 handle: FaceValue
 time: 2022-09-03 11:40
 subject: Lot's full. Smaller than it was. Still full.
