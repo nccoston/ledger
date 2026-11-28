@@ -41,10 +41,10 @@ if times != sorted(times):
     fails.append("ids do not follow timestamps")
 if len({m["created_at"][-2:] for m in messages}) < 5:
     fails.append("seconds look constant: %r" % sorted({m["created_at"][-2:] for m in messages}))
-msu = [m for m in messages if m["subject"] == "GAME THREAD: Michigan State"
-       and m["created_at"].startswith("2015-10-17")][0]
-if msu["created_at"] != "2015-10-17T18:48:%s" % msu["created_at"][-2:]:
-    fails.append("2015-10-17 14:48 Detroit should store as 18:48 UTC, got %s" % msu["created_at"])
+no = [m for m in messages if m["subject"] == "no *"
+      and m["created_at"].startswith("2015-10-17")][0]
+if no["created_at"] != "2015-10-17T23:08:%s" % no["created_at"][-2:]:
+    fails.append("2015-10-17 19:08 Detroit should store as 23:08 UTC, got %s" % no["created_at"])
 removed = [m for m in messages if m["deleted"]]
 if len(removed) != 1 or removed[0]["subject"] != "(removed)":
     fails.append("the removed post did not seed with its flag")
@@ -61,6 +61,8 @@ def copy_story(mutate=None):
     """A copy of story/ in a temp directory, with mutate(dir) applied."""
     d = TMP / ("s%d" % len(os.listdir(TMP)))
     shutil.copytree(STORY, d)
+    # a test-only thread the rules below break on purpose; never part of the story
+    shutil.copy(ROOT / "tests" / "fixtures" / "msu-game-thread.txt", d / GAME)
     if mutate:
         mutate(d)
     return d
@@ -71,7 +73,7 @@ def lint_dir(d):
     return lint(b, c, t)
 
 
-GAME = "manuscript/2015/2015-10-17-msu-game-thread.txt"
+GAME = "manuscript/2015/2015-10-17-zz-test-fixture.txt"
 BYE = "manuscript/2015/2015-10-21-southquad04-goodbye.txt"
 
 
@@ -100,15 +102,17 @@ if not late or not late[0]["created_at"].startswith("2015-12-21T15:03"):
 # id_jumps: ids skip ahead after the given date
 def jump(d):
     yaml_edit(d, "board.yaml", "id_jumps: []", "id_jumps:\n  - {after: 2015-10-18, skip: 1000}")
+_, base = plan(*load_manuscript(copy_story()))
+base_bye = min(m["id"] for m in base if m["created_at"].startswith("2015-10-21"))
 _, msgs = plan(*load_manuscript(copy_story(jump)))
 bye_ids = [m["id"] for m in msgs if m["created_at"].startswith("2015-10-21")]
-if min(bye_ids) != goodbye[0]["id"] + 1000:
+if min(bye_ids) != base_bye + 1000:
     fails.append("id_jumps did not skip: %r" % bye_ids[:2])
 
 # the scores board, from a board: scores header on the first post
 _, msgs = plan(*load_manuscript(copy_story(
     lambda d: edit(d, GAME, "label: op\n", "label: op\nboard: scores\n"))))
-if {m["board"] for m in msgs if m["thread_id"] == msu["id"]} != {"scores"}:
+if {m["board"] for m in msgs if m["subject"] == "GAME THREAD: Michigan State"} != {"scores"}:
     fails.append("board: scores did not put the thread on Scores")
 
 # every error rule fails on a broken copy
@@ -145,7 +149,7 @@ errs, _ = lint_dir(copy_story(lambda d: edit(d, GAME, "subject: no *", "subject:
 if errs:
     fails.append("a clue did not switch the voice check off: %r" % errs)
 # the fixture's own clue: without it, the goodbye breaks rule 8
-errs, _ = lint_dir(copy_story(lambda d: edit(d, BYE, "clue: First post he has ever capitalized. The voice break is intentional.\n", "")))
+errs, _ = lint_dir(copy_story(lambda d: edit(d, BYE, "clue: First post he has ever capitalized. The voice break is intentional and nobody on the board remarks on it.\n", "")))
 if 8 not in {e[0] for e in errs}:
     fails.append("the goodbye without its clue did not fire rule 8")
 
@@ -178,9 +182,9 @@ home = c.get("/").get_data(as_text=True)
 newest = max((m for m in messages if m["parent_id"] is None), key=lambda m: m["created_at"])
 if newest["subject"] not in home:
     fails.append("the front page does not show the newest seeded thread")
-msu_page = c.get("/message/%d" % msu["id"]).get_data(as_text=True)
-if "GAME THREAD: Michigan State" not in msu_page or "[removed by moderator]" not in msu_page:
-    fails.append("the game thread does not show its posts and its removed post")
+msu_page = c.get("/message/%d" % no["id"]).get_data(as_text=True)
+if "27-23 nm" not in msu_page or "[removed by moderator]" not in msu_page:
+    fails.append("the ending thread does not show its posts and its removed post")
 if "(removed)" in msu_page:
     fails.append("the removed post's subject leaked")
 page = c.get("/message/%d" % goodbye[0]["id"]).get_data(as_text=True)
