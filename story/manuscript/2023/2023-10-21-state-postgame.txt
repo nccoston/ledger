@@ -1,0 +1,39 @@
+=== post
+label: op
+handle: FaceValue
+time: 2023-10-21 23:00
+subject: 49-0. Final. In East Lansing.
+---
+Postgame here. Garage, seven of us. Tom's got the heater going already.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2023-10-21 23:02
+subject: 49-0 in their building and i am driving home to lansing with the windows down in october*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2023-10-21 23:15
+subject: A shutout in Spartan Stadium. Three in a row over them. The number keeps going up and I keep not trusting it*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2023-10-21 23:20
+subject: 8-0. i've said it since september. i'll say it in january*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-10-21 23:40
+subject: Watched from the garage with FV. First State game I've watched indoors since 1989. Felt wrong. Score felt right*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-10-22 00:10
+subject: 49-0. In Arizona it's 9 pm and I'm the only one awake on my street who cares*

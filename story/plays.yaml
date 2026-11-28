@@ -1,5 +1,5 @@
 # Scoring plays, drives and team statistics for every played game in
-# story/schedule.yaml, 2015 through 2023. Pulled November 27, 2026 from ESPN's
+# story/schedule.yaml, 2015 through the January 2024 title game. Pulled November 27, 2026 from ESPN's
 # public game summaries (site.api.espn.com). The Oct 17, 2015 game matches the
 # play-by-play in docs/STORY_BIBLE.md. Weather appears only where ESPN kept it.
 # A post may name a play, a score at a moment, or a stat only if it is here or
@@ -28351,3 +28351,525 @@ games:
       fumblesLost: '3'
       interceptions: '0'
       possessionTime: '23:28'
+- date: '2024-01-01'
+  opponent: Alabama
+  final: Michigan 27, Alabama 20
+  scoring:
+  - q: 1
+    clock: '9:41'
+    team: Alabama
+    score: 7-0
+    type: Rushing Touchdown
+    play: Jase McClellan 34 Yd Run (Will Reichard Kick)
+  - q: 1
+    clock: '4:23'
+    team: Michigan
+    score: 7-7
+    type: Passing Touchdown
+    play: Blake Corum 8 Yd pass from J.J. McCarthy (James Turner Kick)
+  - q: 2
+    clock: '3:49'
+    team: Michigan
+    score: 7-13
+    type: Passing Touchdown
+    play: Tyler Morris 38 Yd pass from J.J. McCarthy (PAT failed)
+  - q: 2
+    clock: 0:07
+    team: Alabama
+    score: 10-13
+    type: Field Goal Good
+    play: Will Reichard 50 Yd Field Goal
+  - q: 4
+    clock: '14:30'
+    team: Alabama
+    score: 17-13
+    type: Rushing Touchdown
+    play: Jase McClellan 3 Yd Run (Will Reichard Kick)
+  - q: 4
+    clock: '4:41'
+    team: Alabama
+    score: 20-13
+    type: Field Goal Good
+    play: Will Reichard 52 Yd Field Goal
+  - q: 4
+    clock: '1:34'
+    team: Michigan
+    score: 20-20
+    type: Passing Touchdown
+    play: Roman Wilson 4 Yd pass from J.J. McCarthy (James Turner Kick)
+  - q: 5
+    clock: 0:00
+    team: Michigan
+    score: 20-27
+    type: Rushing Touchdown
+    play: Blake Corum 17 Yd Run (James Turner Kick)
+  drives:
+  - team: Michigan
+    q: 1
+    start: MICH 25
+    plays: 3
+    yards: 2
+    time: '1:04'
+    result: Punt
+  - team: Alabama
+    q: 1
+    start: ALA 37
+    plays: 3
+    yards: -13
+    time: '2:04'
+    result: Punt
+  - team: Alabama
+    q: 1
+    start: MICH 44
+    plays: 4
+    yards: 44
+    time: '2:11'
+    result: Touchdown
+  - team: Michigan
+    q: 1
+    start: MICH 25
+    plays: 10
+    yards: 75
+    time: '5:18'
+    result: Touchdown
+  - team: Alabama
+    q: 1
+    start: ALA 25
+    plays: 3
+    yards: 7
+    time: '1:34'
+    result: Punt
+  - team: Michigan
+    q: 1
+    start: MICH 19
+    plays: 6
+    yards: 20
+    time: '3:36'
+    result: Punt
+  - team: Alabama
+    q: 2
+    start: ALA 24
+    plays: 3
+    yards: -1
+    time: '2:18'
+    result: Punt
+  - team: Michigan
+    q: 2
+    start: MICH 30
+    plays: 3
+    yards: 4
+    time: '1:05'
+    result: Punt
+  - team: Alabama
+    q: 2
+    start: ALA 30
+    plays: 3
+    yards: 2
+    time: '2:24'
+    result: Punt
+  - team: Michigan
+    q: 2
+    start: MICH 17
+    plays: 8
+    yards: 83
+    time: '4:37'
+    result: Touchdown
+  - team: Alabama
+    q: 2
+    start: ALA 16
+    plays: 10
+    yards: 52
+    time: '3:42'
+    result: Field Goal
+  - team: Michigan
+    q: 2
+    start: MICH 25
+    plays: 1
+    yards: -2
+    time: 0:07
+    result: End of Half
+  - team: Alabama
+    q: 3
+    start: ALA 14
+    plays: 9
+    yards: 27
+    time: '5:11'
+    result: Punt
+  - team: Michigan
+    q: 3
+    start: MICH 13
+    plays: 6
+    yards: 21
+    time: '3:51'
+    result: Punt
+  - team: Alabama
+    q: 3
+    start: ALA 21
+    plays: 3
+    yards: 6
+    time: '1:17'
+    result: Punt
+  - team: Michigan
+    q: 3
+    start: MICH 11
+    plays: 3
+    yards: 2
+    time: 0:57
+    result: Punt
+  - team: Alabama
+    q: 3
+    start: ALA 45
+    plays: 8
+    yards: 55
+    time: '4:14'
+    result: Touchdown
+  - team: Michigan
+    q: 4
+    start: MICH 25
+    plays: 3
+    yards: 1
+    time: 0:58
+    result: Punt
+  - team: Alabama
+    q: 4
+    start: ALA 33
+    plays: 2
+    yards: 13
+    time: 0:45
+    result: Fumble
+  - team: Michigan
+    q: 4
+    start: MICH 49
+    plays: 5
+    yards: 20
+    time: '2:17'
+    result: Missed FG
+  - team: Alabama
+    q: 4
+    start: ALA 31
+    plays: 9
+    yards: 35
+    time: '5:49'
+    result: Field Goal
+  - team: Michigan
+    q: 4
+    start: MICH 25
+    plays: 8
+    yards: 75
+    time: '3:07'
+    result: Touchdown
+  - team: Alabama
+    q: 4
+    start: ALA 25
+    plays: 5
+    yards: 18
+    time: 0:40
+    result: Punt
+  - team: Michigan
+    q: 4
+    start: MICH 1
+    plays: 3
+    yards: 0
+    time: 0:00
+    result: End of Game
+  - team: Michigan
+    q: 5
+    start: ALA 25
+    plays: 2
+    yards: 25
+    time: 0:00
+    result: Touchdown
+  - team: Alabama
+    q: 5
+    start: ALA 3
+    plays: 6
+    yards: 23
+    time: 0:00
+    result: DOWNS
+  team_stats:
+    Alabama:
+      firstDowns: '17'
+      thirdDownEff: 3-13
+      totalYards: '288'
+      netPassingYards: '116'
+      rushingYards: '172'
+      totalPenaltiesYards: 3-15
+      turnovers: '1'
+      fumblesLost: '1'
+      interceptions: '0'
+      possessionTime: '32:19'
+    Michigan:
+      firstDowns: '15'
+      thirdDownEff: 2-11
+      totalYards: '351'
+      netPassingYards: '221'
+      rushingYards: '130'
+      totalPenaltiesYards: 2-25
+      turnovers: '1'
+      fumblesLost: '1'
+      interceptions: '0'
+      possessionTime: '27:41'
+- date: '2024-01-08'
+  opponent: Washington
+  final: Michigan 34, Washington 13
+  scoring:
+  - q: 1
+    clock: '10:14'
+    team: Michigan
+    score: 0-7
+    type: Rushing Touchdown
+    play: Donovan Edwards 41 Yd Run (James Turner Kick)
+  - q: 1
+    clock: '3:56'
+    team: Washington
+    score: 3-7
+    type: Field Goal Good
+    play: Grady Gross 25 Yd Field Goal
+  - q: 1
+    clock: '2:23'
+    team: Michigan
+    score: 3-14
+    type: Rushing Touchdown
+    play: Donovan Edwards 46 Yd Run (James Turner Kick)
+  - q: 2
+    clock: '13:28'
+    team: Michigan
+    score: 3-17
+    type: Field Goal Good
+    play: James Turner 31 Yd Field Goal
+  - q: 2
+    clock: 0:42
+    team: Washington
+    score: 10-17
+    type: Passing Touchdown
+    play: Jalen McMillan 3 Yd pass from Michael Penix Jr. (Grady Gross Kick)
+  - q: 3
+    clock: '11:55'
+    team: Michigan
+    score: 10-20
+    type: Field Goal Good
+    play: James Turner 38 Yd Field Goal
+  - q: 3
+    clock: '8:58'
+    team: Washington
+    score: 13-20
+    type: Field Goal Good
+    play: Grady Gross 45 Yd Field Goal
+  - q: 4
+    clock: '7:09'
+    team: Michigan
+    score: 13-27
+    type: Rushing Touchdown
+    play: Blake Corum 12 Yd Run (James Turner Kick)
+  - q: 4
+    clock: '3:37'
+    team: Michigan
+    score: 13-34
+    type: Rushing Touchdown
+    play: Blake Corum 1 Yd Run (James Turner Kick)
+  drives:
+  - team: Michigan
+    q: 1
+    start: MICH 16
+    plays: 8
+    yards: 84
+    time: '4:46'
+    result: Touchdown
+  - team: Washington
+    q: 1
+    start: WASH 25
+    plays: 14
+    yards: 67
+    time: '6:18'
+    result: Field Goal
+  - team: Michigan
+    q: 1
+    start: MICH 14
+    plays: 4
+    yards: 86
+    time: '1:33'
+    result: Touchdown
+  - team: Washington
+    q: 1
+    start: WASH 25
+    plays: 3
+    yards: 7
+    time: '2:02'
+    result: Punt
+  - team: Michigan
+    q: 1
+    start: MICH 21
+    plays: 5
+    yards: 65
+    time: '1:53'
+    result: Field Goal
+  - team: Washington
+    q: 2
+    start: WASH 25
+    plays: 6
+    yards: 28
+    time: '3:01'
+    result: Downs
+  - team: Michigan
+    q: 2
+    start: MICH 47
+    plays: 3
+    yards: 0
+    time: 0:58
+    result: Punt
+  - team: Washington
+    q: 2
+    start: WASH 20
+    plays: 3
+    yards: 3
+    time: '1:44'
+    result: Punt
+  - team: Michigan
+    q: 2
+    start: MICH 33
+    plays: 6
+    yards: 29
+    time: '3:02'
+    result: Downs
+  - team: Washington
+    q: 2
+    start: WASH 38
+    plays: 11
+    yards: 61
+    time: '4:01'
+    result: Touchdown
+  - team: Michigan
+    q: 2
+    start: MICH 25
+    plays: 4
+    yards: 21
+    time: 0:39
+    result: Punt
+  - team: Washington
+    q: 2
+    start: WASH 2
+    plays: 1
+    yards: -1
+    time: 0:03
+    result: End of Half
+  - team: Washington
+    q: 3
+    start: WASH 25
+    plays: 1
+    yards: 0
+    time: 0:05
+    result: Interception
+  - team: Michigan
+    q: 3
+    start: WASH 32
+    plays: 6
+    yards: 12
+    time: '3:00'
+    result: Field Goal
+  - team: Washington
+    q: 3
+    start: WASH 25
+    plays: 7
+    yards: 47
+    time: '2:57'
+    result: Field Goal
+  - team: Michigan
+    q: 3
+    start: MICH 25
+    plays: 3
+    yards: 7
+    time: '2:00'
+    result: Punt
+  - team: Washington
+    q: 3
+    start: WASH 26
+    plays: 5
+    yards: 11
+    time: '1:47'
+    result: Punt
+  - team: Michigan
+    q: 3
+    start: MICH 7
+    plays: 7
+    yards: 41
+    time: '4:32'
+    result: Punt
+  - team: Washington
+    q: 3
+    start: WASH 11
+    plays: 5
+    yards: 18
+    time: '2:10'
+    result: Punt
+  - team: Michigan
+    q: 4
+    start: MICH 16
+    plays: 3
+    yards: 5
+    time: '1:37'
+    result: Punt
+  - team: Washington
+    q: 4
+    start: WASH 33
+    plays: 3
+    yards: 1
+    time: '2:08'
+    result: Punt
+  - team: Michigan
+    q: 4
+    start: MICH 29
+    plays: 5
+    yards: 71
+    time: '2:35'
+    result: Touchdown
+  - team: Washington
+    q: 4
+    start: WASH 25
+    plays: 6
+    yards: 45
+    time: '2:40'
+    result: Interception
+  - team: Michigan
+    q: 4
+    start: WASH 8
+    plays: 2
+    yards: 8
+    time: 0:52
+    result: Touchdown
+  - team: Washington
+    q: 4
+    start: WASH 17
+    plays: 8
+    yards: 14
+    time: '1:48'
+    result: Downs
+  - team: Michigan
+    q: 4
+    start: WASH 31
+    plays: 3
+    yards: -1
+    time: '1:49'
+    result: End of Game
+  team_stats:
+    Washington:
+      firstDowns: '17'
+      thirdDownEff: 2-14
+      totalYards: '301'
+      netPassingYards: '255'
+      rushingYards: '46'
+      totalPenaltiesYards: 5-30
+      turnovers: '2'
+      fumblesLost: '0'
+      interceptions: '2'
+      possessionTime: '30:44'
+    Michigan:
+      firstDowns: '16'
+      thirdDownEff: 1-10
+      totalYards: '443'
+      netPassingYards: '140'
+      rushingYards: '303'
+      totalPenaltiesYards: 5-45
+      turnovers: '0'
+      fumblesLost: '0'
+      interceptions: '0'
+      possessionTime: '29:16'

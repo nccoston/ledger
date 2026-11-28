@@ -1,0 +1,50 @@
+=== post
+label: op
+handle: FaceValue
+time: 2023-12-02 23:20
+subject: 26-0. Big Ten champions. Three in a row of those too.
+---
+Garage, heaters, five of us. The playoff bracket comes out tomorrow and then it's Pasadena.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2023-12-02 23:30
+subject: A shutout in a championship game. 155 yards for them. 13-0*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2023-12-02 23:35
+subject: 13-0. rose bowl. two more. i've said it all year*
+
+=== post
+label: text
+reply_to: op
+handle: TailgateTom
+time: 2023-12-02 23:50
+subject: Most of this is in the text chain now, sorry blue. FV, add him*
+
+=== post
+reply_to: text
+handle: FaceValue
+time: 2023-12-03 00:05
+subject: Blue's not a text person. He's a board person. That's fine.
+---
+Somebody has to keep the lights on in here. I'll post the way I always have.
+
+Go Blue, be well.
+
+=== post
+reply_to: text
+handle: blue71
+time: 2023-12-03 00:20
+subject: I'm 78 and I don't text. The board's enough. Always has been*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-12-03 09:00
+subject: 13-0. Two more. I'll be watching from the garage with FV. Pasadena's a long way at 68*

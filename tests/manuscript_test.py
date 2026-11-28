@@ -180,7 +180,10 @@ appmod.app.config["TESTING"] = True
 c = appmod.app.test_client()
 home = c.get("/").get_data(as_text=True)
 newest = max((m for m in messages if m["parent_id"] is None), key=lambda m: m["created_at"])
-if newest["subject"] not in home:
+def esc(t):   # what the templates do to a subject
+    return (t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+             .replace('"', "&#34;").replace("'", "&#39;"))
+if esc(newest["subject"]) not in home:
     fails.append("the front page does not show the newest seeded thread")
 msu_page = c.get("/message/%d" % no["id"]).get_data(as_text=True)
 if "27-23 nm" not in msu_page or "[removed by moderator]" not in msu_page:

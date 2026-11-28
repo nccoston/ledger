@@ -1,0 +1,62 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2023-09-02 08:50
+subject: Tent's up. Three chairs at the end of the row. Peg's name is on the banner. FV did it by hand*
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2023-09-02 09:40
+subject: One pot. First bowl to the chairs. Whoever's left eats second*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-09-02 10:00
+subject: Section 23 without her. Her nephew has the seats. He waved. It helped a little*
+
+=== post
+label: a2
+reply_to: op
+handle: A2transplant
+time: 2023-09-02 10:40
+subject: Saw Commish's name on the banner. Did something happen? I thought he just moved*
+
+=== post
+reply_to: a2
+handle: FaceValue
+time: 2023-09-02 10:55
+subject: Nothing happened. The banner's for people who sat in the chairs and don't anymore.
+---
+He hasn't been back and he doesn't answer. That's all. Peg's on there now too, and she'd have told me not to make a fuss.
+
+Go Blue, be well.
+
+=== post
+reply_to: a2
+handle: TailgateTom
+time: 2023-09-02 11:05
+subject: Four years of asking for eggs and he got them once. Hope Denver's treating him right*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2023-09-02 11:30
+subject: east carolina at noon and i'm here. the lansing to ann arbor drive is my whole personality now*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2023-09-02 11:45
+subject: Lot's full. Fewer tents than there were. Ours is up.
+---
+Come find us.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-09-02 12:00
+subject: Peacock. I had to buy a streaming service to watch Michigan play East Carolina. Peg would have had words*

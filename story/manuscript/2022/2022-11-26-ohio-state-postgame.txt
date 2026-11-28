@@ -1,0 +1,92 @@
+=== post
+label: op
+handle: FaceValue
+time: 2022-11-26 15:45
+subject: 45-23. Final. In Columbus. Two in a row.
+---
+Postgame here. Garage, heaters, eleven people, nobody sat down after the 75 yarder. I'll remember this one.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2022-11-26 15:47
+subject: I'm in the stadium. Section way up. They're leaving. They're all leaving. I'm not*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2022-11-26 15:50
+subject: edwards 75 and then 85. in their building. two in a row. i told you in september*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2022-11-26 16:00
+subject: 530 yards, 252 on the ground, two 75 yard touchdowns and an 85. Zero turnovers, two picks. Second straight year the number went up by one*
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2022-11-26 16:05
+subject: Edwards ran it. Twice. From 75 and 85. I'll be dead before I'm this right again*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2022-11-26 16:15
+subject: beat ohio state in columbus and state went 5-7. i'm going outside. in the jersey. in lansing*
+
+=== post
+label: where
+reply_to: op
+handle: GoBlueGary
+time: 2022-11-26 16:30
+subject: Commish would have had 60 posts in here by now. Anybody heard from him since last year? GBG*
+
+=== post
+reply_to: where
+handle: FaceValue
+time: 2022-11-26 16:45
+subject: Nothing since spring
+---
+Texted him in August about the ticket, same as always. Nothing. Denver's a long way and people get busy. Second year running he's missed one.
+
+Go Blue, be well.
+
+=== post
+reply_to: where
+handle: Section23Peg
+time: 2022-11-26 16:50
+subject: He moved and found a life. Good for him. I'll yell at him when he turns up*
+
+=== post
+reply_to: where
+handle: StatsSteve
+time: 2022-11-26 17:00
+subject: His pick'em sheet's in the binder. I run it now. I'll give it back the second he asks*
+
+=== post
+reply_to: op
+handle: A2transplant
+time: 2022-11-26 17:20
+subject: Second one in a row. I don't know what the bad years were like. Everyone keeps telling me*
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2022-11-26 18:00
+subject: Watched it from my chair. My daughter wouldn't let me go to Columbus at 76. She's right. I'd have run on the field*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2022-11-26 18:30
+subject: Two in a row and a lead on the whole country. I keep waiting to wake up in 2019*
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2022-11-27 03:10
+subject: Three Buckeyes in the ER tonight, all with the same look on their faces. Professional. I'm a professional*

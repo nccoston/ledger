@@ -1,0 +1,68 @@
+=== post
+label: op
+handle: FaceValue
+time: 2022-12-31 19:50
+subject: 51-45. Final. Season's over.
+---
+Postgame here. Two pick-sixes. Down 18 three times and got it to 3. Happy New Year anyway.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2022-12-31 20:00
+subject: Two pick sixes and we outgained them by 40 and lost by 6. That's the whole year in one game. 13-1*
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2022-12-31 20:05
+subject: Threw it 3 times in a row from the 5 in a playoff game. The one time all year I was right and it cost us the season*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2022-12-31 20:10
+subject: 13-1. beat ohio state. two in a row. next year we win it. that's not a prediction*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2022-12-31 20:20
+subject: lost to tcu. TCU. on new year's eve. in lansing they're setting off fireworks and it's not for the new year*
+
+=== post
+label: peg
+reply_to: op
+handle: Section23Peg
+time: 2022-12-31 21:15
+subject: Next year!! I've said it every December since 1974 and I'm not stopping now. 13-1. Happy New Year, all of you*
+
+=== post
+reply_to: peg
+handle: BigHouseBill
+time: 2022-12-31 21:30
+subject: Next year, Peg. See you in 23*
+
+=== post
+reply_to: peg
+handle: FaceValue
+time: 2022-12-31 22:00
+subject: Next year, Peg
+---
+I'll drive you to every one.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-01-01 00:05
+subject: Happy New Year from Arizona. 13-1 and I'd take it every year*
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2023-01-01 09:00
+subject: 13-1 and I saw them beat Ohio State twice in my seventies. That was never guaranteed. Happy New Year*

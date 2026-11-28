@@ -1,0 +1,45 @@
+=== post
+label: op
+handle: FaceValue
+time: 2022-09-03 15:30
+subject: 51-7. Final.
+---
+Postgame here. Tent's still up.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2022-09-03 15:40
+subject: 51 against a team we should beat by 51. Nothing to learn. Nothing to worry about either*
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2022-09-03 15:45
+subject: We ran it. Don't make me say the rest*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2022-09-03 15:50
+subject: we're going to win it all this year and i'm not even joking anymore*
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2022-09-03 16:30
+subject: 76 years old, in my seat, a 44 point win, and I still found something to complain about. The ushers are getting younger*
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2022-09-03 17:00
+subject: Drove home to GR before the fourth quarter, which I've never done, which tells you about the fourth quarter. GBG*
+
+=== post
+reply_to: op
+handle: WestCoastWolverine
+time: 2022-09-03 20:10
+subject: New job means Saturdays now. Caught the second half on the phone in a parking lot. Won't be around much this fall*

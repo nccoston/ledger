@@ -1,0 +1,116 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2023-11-25 08:10
+subject: Lot at 7. Tent's up. Three chairs. Cold. FV's handing out hand warmers to Buckeye fans, which is a choice*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-11-25 08:30
+subject: Year 34. Third straight with a chance. I was in the building for the eight. I'll be in it for this*
+
+=== post
+label: a2
+reply_to: op
+handle: A2transplant
+time: 2023-11-25 09:15
+subject: Third one of these for me. My coworkers think I'm a lifer. I don't correct them*
+
+=== post
+reply_to: a2
+handle: TailgateTom
+time: 2023-11-25 09:20
+subject: You're a lifer. Chili at 10. Sit in the chair*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2023-11-25 09:40
+subject: 3 vs 2. drove in from lansing at 6. if we win i'm quitting my job. if we lose i'm quitting my job*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2023-11-25 10:00
+subject: three in a row today and then the whole thing. i'm not even nervous. ok i'm nervous*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2023-11-25 11:20
+subject: Lot's full. Heading in. Back here after, win or lose.
+---
+Tent, light pole, three chairs, a fire.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-11-25 11:40
+subject: 9 am in Arizona. Jersey. Coffee. Three in a row. Peg's gloves are on the shelf, I bought a pair after she died, don't ask*
+
+=== post
+label: corum
+reply_to: op
+handle: HarbaughHeir
+time: 2023-11-25 12:26
+subject: corum. 7-0. fine. fine. i'm fine*
+
+=== post
+reply_to: corum
+handle: CoachKnowsBetter
+time: 2023-11-25 12:28
+subject: Ran it in. Good. Keep doing that*
+
+=== post
+label: half
+reply_to: op
+handle: StatsSteve
+time: 2023-11-25 13:35
+subject: 14-10 at the half. We're not moving it and we're winning. That's the defense. That's been the defense all year*
+
+=== post
+reply_to: half
+handle: Sparty_Hater
+time: 2023-11-25 13:38
+subject: 14-10. i don't like it. i don't like anything. the guy next to me is from dublin ohio and he's calm*
+
+=== post
+label: tie
+reply_to: op
+handle: GoBlueGary
+time: 2023-11-25 14:30
+subject: 17-17. Henderson. GBG*
+
+=== post
+reply_to: tie
+handle: HarbaughHeir
+time: 2023-11-25 14:40
+subject: corum from 22. 24-17. i can breathe. i can't breathe*
+
+=== post
+label: harr
+reply_to: op
+handle: Sparty_Hater
+time: 2023-11-25 15:08
+subject: 27-24. harrison. eight minutes. i have seen this movie and i did not like the ending*
+
+=== post
+reply_to: harr
+handle: WolverineInOhio
+time: 2023-11-25 15:10
+subject: Blinds half open. Columbus is loud again. Eight minutes*
+
+=== post
+reply_to: harr
+handle: blue71
+time: 2023-11-25 15:30
+subject: Turner from 37. 30-24. A minute left. Standing in my living room again*
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2023-11-25 15:42
+subject: Picked it off. 30-24. Final. Three in a row. GBG*

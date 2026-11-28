@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: FaceValue
+time: 2024-01-01 21:20
+subject: 27-20. Overtime. Rose Bowl. One more.
+---
+Corum from 17 in overtime and then the stop. Garage, four of us, nobody sat down for the last ten minutes. Houston Monday.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2024-01-01 21:30
+subject: Tied it with 90 seconds left and won it in overtime and I'm 78 and alone and I screamed. The neighbors came over. They thought something was wrong*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2024-01-01 21:45
+subject: Outgained them and it still took overtime. One more. 14-0*
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2024-01-01 22:00
+subject: one more. i've said it since september. one more*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2024-01-01 22:30
+subject: 14-0. One more. Peg. Tampa. Mike. One more for all of them*

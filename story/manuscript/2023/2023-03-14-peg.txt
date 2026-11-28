@@ -1,0 +1,116 @@
+=== post
+label: op
+handle: FaceValue
+time: 2023-03-14 09:20
+subject: Peg passed away Sunday night
+---
+Her nephew called me this morning. In her sleep, at home, 75. He said she'd been to the doctor in February and they'd found the heart thing and she told nobody because she didn't want a fuss. Service is Saturday at eleven in Dexter. I'll drive anyone who needs a ride. She'd have hated this thread and read every word of it.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-03-14 09:35
+subject: Two rows up from me since 1991. I don't know who I'm going to wave at*
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2023-03-14 09:50
+subject: She brought a cake to every game for eight years and nobody ever found out what for*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-03-14 10:00
+subject: She told me to come to the tent every single year. I never did. I'm sorry, Peg*
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2023-03-14 10:15
+subject: First bowl of chili went to her every year after Tampa. I don't know where it goes now*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2023-03-14 10:30
+subject: Second in the pick'em three years running and she never once looked at a spread. She just picked Michigan. It worked*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2023-03-14 10:45
+subject: she vouched for me to hoov in 2015 when i said i lived in lansing. nobody else would have*
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2023-03-14 11:30
+subject: Peg
+---
+She was the first person to answer the first post I ever made here, in January of 2015, and she was kind about it, which nobody has been since. I'm 77. I've buried most of my friends and I didn't expect to bury one from a message board. I'll be at the service if my daughter can get me there.
+
+=== post
+reply_to: op
+handle: A2transplant
+time: 2023-03-14 12:00
+subject: I only met her twice. She hugged me both times. I'm sorry, everyone*
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2023-03-14 12:30
+subject: She told me once I was right about the running game and wrong about everything else. Fair*
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2023-03-14 13:00
+subject: She was the only one who ever replied to my score posts with a full sentence. GBG. For Peg*
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2023-03-15 03:00
+subject: In her sleep at 75 after telling nobody. That's how she'd have wanted it. Doesn't help. I'm sorry, all*
+
+=== post
+label: obit
+reply_to: op
+handle: TailgateTom
+time: 2023-03-15 19:40
+subject: Pasting the obituary since the funeral home site wants a login (m)
+---
+Margaret Ann "Peg" Sobczak, 75, of Dexter, died peacefully at home on Sunday, March 12, 2023.
+
+Peg was born in Ann Arbor on April 2, 1947, the daughter of Walter and Irene Sobczak. She graduated from Ann Arbor High School in 1965 and from Eastern Michigan University in 1969, and taught fourth grade in the Dexter schools for thirty-four years until her retirement in 2003. Her students remember the Friday spelling bees and the Monday morning football reports.
+
+She held Michigan football season tickets from 1974 until her death and, by her own count, missed four home games in forty-nine years. She sat in Section 23. She baked for every tailgate, kept every ticket stub, and never once bet against Michigan. She said this was not a strategy.
+
+Peg was preceded in death by her parents and by her husband, Edward Kowalczyk, in 2009. She is survived by her nephew Daniel Sobczak of Grand Rapids, her niece Karen (Mark) Hale of Saline, four great-nieces and great-nephews, and a great many friends from the lot.
+
+A funeral mass will be held Saturday, March 18, at 11:00 a.m. at St. Joseph Catholic Church in Dexter, with burial to follow at Forest Lawn Cemetery. In lieu of flowers, the family asks that you take someone to a football game.
+
+=== post
+reply_to: obit
+handle: FaceValue
+time: 2023-03-15 20:00
+subject: Four home games in forty-nine years. She counted.
+---
+Take someone to a football game. That's the whole woman.
+
+Go Blue, be well.
+
+=== post
+reply_to: obit
+handle: blue71
+time: 2023-03-15 20:30
+subject: Never once bet against Michigan. She said this was not a strategy. I'm laughing and crying in Arizona*
+
+=== post
+reply_to: obit
+handle: BigHouseBill
+time: 2023-03-15 21:00
+subject: Four. I'd have said two. She was honest to the end*

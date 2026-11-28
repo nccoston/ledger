@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2023-03-19 10:30
+subject: The service. Full church. Nine of us from the board in the back two pews. FV drove four of them*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-03-19 10:45
+subject: The nephew wore a block M under the suit. She'd have made him take it off*
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2023-03-19 11:00
+subject: My daughter got me there. I sat. I'm glad I went. That's all I have*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2023-03-19 11:30
+subject: Her name goes on the banner this fall
+---
+I'll do it by hand like the others. The chair at the end of the row has company now.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-03-19 12:00
+subject: Thank you for being there for those of us who couldn't. Three on the banner now that I never met*

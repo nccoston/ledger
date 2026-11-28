@@ -1,0 +1,58 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2022-09-03 08:40
+subject: Tent's up. Two empty chairs at the end of the row now. Nobody say anything about it*
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2022-09-03 09:30
+subject: Chili at 10. One pot this year, the crowd's smaller and I'm older*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2022-09-03 09:45
+subject: Year 33. The streak restarted last year so I'm calling it year 2 of the new one, which is sad*
+
+=== post
+label: a2
+reply_to: op
+handle: A2transplant
+time: 2022-09-03 10:50
+subject: Sat in a chair at the tent. FV found me one. Said it was somebody's and didn't say whose*
+
+=== post
+reply_to: a2
+handle: TailgateTom
+time: 2022-09-03 11:00
+subject: It was Commish's. He'd want it used. Sit*
+
+=== post
+reply_to: a2
+handle: Section23Peg
+time: 2022-09-03 11:10
+subject: Welcome to the lot, young man. Twenty years from now you'll be the one finding chairs*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2022-09-03 11:30
+subject: colorado state at noon and i drove down from lansing for it. that's where i am as a person*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2022-09-03 11:40
+subject: Lot's full. Smaller than it was. Still full.
+---
+Blue tent, light pole, back here after.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2022-09-03 11:55
+subject: Noon on ABC in Arizona means 9 am and I've been up since 5 anyway*

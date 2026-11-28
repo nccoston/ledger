@@ -1,0 +1,50 @@
+=== post
+label: op
+handle: FaceValue
+time: 2022-10-29 23:05
+subject: 29-7. Final. Night game.
+---
+Postgame here. They had 7 points and about as many first downs.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2022-10-29 23:07
+subject: 29-7 and they're 3-5 and i have to go to work monday in lansing and smile at people. the smile is the problem*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2022-10-29 23:20
+subject: They threw for under a hundred. The scoreboard flattered them*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2022-10-29 23:30
+subject: Cold one. Peg wore the other gloves and left at the start of the fourth, first time I can remember*
+
+=== post
+label: peg
+reply_to: op
+handle: Section23Peg
+time: 2022-10-29 23:45
+subject: I'm fine Bill. 75 year old knees and a night game is all. Two in a row over State!!*
+
+=== post
+reply_to: peg
+handle: FaceValue
+time: 2022-10-29 23:55
+subject: I'll drive you next time, Peg. No arguing.
+---
+Lot's closer to the car than the car is to the house.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: A2transplant
+time: 2022-10-30 00:10
+subject: My second State game. I'm told I'm spoiled. I'm told that about most things on this board*

@@ -1,0 +1,88 @@
+=== post
+label: op
+handle: FaceValue
+time: 2023-11-25 16:00
+subject: 30-24. Three in a row.
+---
+Final. Field's covered again. Tent's up, fire's going, come by when you can get out.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2023-11-25 16:02
+subject: three in a row. 12-0. i've said it since september and i'm saying it in january*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2023-11-25 16:15
+subject: 338 yards, 3 for 12 on third down, zero turnovers, two picks. We won it on defense and a kicker. The number is 3 and I still don't trust it*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2023-11-25 16:20
+subject: on the field. third time. the dublin ohio guy shook my hand and left. i'm not leaving*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-11-25 16:30
+subject: Went over the wall at 68. Peg's nephew went with me. She'd have made it before either of us*
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2023-11-25 17:00
+subject: Three
+---
+I said in 2021 I didn't intend to wait through another streak and I haven't had to. Three in a row at 77 from my seat with my daughter. I don't ask for much anymore. This was it.
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2023-11-25 17:10
+subject: Three straight and the running game was the difference in all three. I'll die right. Soon, probably*
+
+=== post
+label: a2
+reply_to: op
+handle: A2transplant
+time: 2023-11-25 17:40
+subject: Third one in a row. Going to the tent after. FV says there's a chair*
+
+=== post
+reply_to: a2
+handle: TailgateTom
+time: 2023-11-25 17:50
+subject: There's a chair. There's always a chair*
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2023-11-25 18:00
+subject: Three. Nobody knocked this time. Columbus has given up on me*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2023-11-25 18:30
+subject: Three in a row from a couch in Arizona. I'd give a lot to have been in that lot once*
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2023-11-26 03:00
+subject: Off tonight. On the field. Third time. Still cry every time. Not sorry*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2023-11-25 23:50
+subject: House is quiet now
+---
+Good people, good night, eight of us. Everybody got home.
+
+Go Blue, be well.
