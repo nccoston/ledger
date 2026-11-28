@@ -1,0 +1,47 @@
+=== post
+label: op
+handle: HooverSt
+time: 2020-11-14 23:00
+subject: 49-11. Final.
+---
+Postgame. Down 28-0 at the half. 341 rushing yards for them. 605 people saw it in person and I envy none of them. I'm going to bed.
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2020-11-14 23:05
+subject: 341 on the ground against us. Somebody on this staff should be fired and for once it isn't me saying it. It's everybody. *
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2020-11-14 23:15
+subject: 219 total yards. 10 first downs. 19 minutes of possession. One penalty for them all night. I'm done with numbers this year. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2020-11-14 23:20
+subject: 1-3. and state is better than us. i can't go to meijer. *
+
+=== post
+reply_to: op
+handle: WestCoastWolverine
+time: 2020-11-14 23:50
+subject: Turned it off at 28-0. First time I've ever turned one off. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2020-11-15 08:30
+subject: I have seen worse teams. I have not seen a worse year. Those are different things and both are true. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2020-11-15 09:00
+subject: Driveway was down to two of us by the third quarter
+---
+Tom went home at the half. Can't blame him. Rutgers next, on the road, at night. We'll have it on.
+
+Go Blue, be well.

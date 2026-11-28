@@ -1,0 +1,90 @@
+=== post
+label: op
+handle: HooverSt
+time: 2020-12-20 10:00
+subject: Iowa's off too. The season's over. So am I, running this. Read this one.
+---
+Six years. Every registration by hand, every pulled post, every game thread, two servers, one dead host, two lost years. I'm tired in a way I didn't know a message board could make a person tired. This year finished it. I'm not going to run the board anymore.
+
+Here's what happens. The board stays up. FaceValue offered to take over the hosting bill starting in January and I said yes. He asked for nothing. He said he wanted it to stay up as it is, for the people who aren't here anymore as much as the ones who are. So it will. Peg and Commish will handle registrations and the pulled posts. I'll keep the keys and I'll be around, I just won't be here.
+
+Thank you. It was a good board. It still is.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2020-12-20 10:15
+subject: Oh Hoov. Six years. Thank you for every one of them. We'll keep it the way you left it!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2020-12-20 10:20
+subject: registrations and pulled posts. ok. i'll be terrible at it. thank you hoov. for all of it. *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2020-12-20 10:40
+subject: It's the least I could do
+---
+Hoov built this place and kept it alive through everything. The bill is nothing. The board stays exactly as it is, that's the only thing I asked and the only thing I'll ever ask. Rest, Hoov. You earned it.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: TailgateTom
+time: 2020-12-20 10:50
+subject: Of course it's him. Of course it is. Thanks FV. *
+
+=== post
+reply_to: fv
+handle: Section23Peg
+time: 2020-12-20 10:55
+subject: Who else would it be!! *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2020-12-20 11:30
+subject: On Hoov
+---
+I have been on message boards since there were message boards and I have never seen one run with more care or less thanks. You made a room where forty strangers became something else. Go sit down. We'll be here, and so will you, in every thread you ever made.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2020-12-20 12:00
+subject: Thank you, Hoov. And thank you, FV, for keeping the lights on. This place is my whole week. nm
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2020-12-20 12:30
+subject: Six years, 2,000-some threads by my count, and the only pulled posts were the ones that deserved it. Thank you. *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2020-12-20 13:00
+subject: Thanks Hoov. See you in the seats next fall, if they let us. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2020-12-20 13:30
+subject: you let me stay through five years of posting from lansing. that's grace. thank you. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2020-12-21 03:15
+subject: Rest, Hoov. Nurse's orders. The real kind this time. *
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2020-12-21 09:00
+subject: Thank you all. Happy Christmas. Go Blue. *

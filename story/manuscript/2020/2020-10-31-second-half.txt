@@ -1,0 +1,57 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2020-10-31 14:20
+subject: 17-10 them after the field goal. We have the yards. We don't have the points.
+---
+We're moving it. Ten penalties are killing every drive. That's the game so far.
+
+=== post
+label: tied
+reply_to: op
+handle: Commish
+time: 2020-10-31 14:30
+subject: CORUM AGAIN. 17-17. *
+
+=== post
+reply_to: tied
+handle: HarbaughHeir
+time: 2020-10-31 14:31
+subject: TIED!!!! HALLOWEEN COMEBACK!!!! *
+
+=== post
+reply_to: tied
+handle: Sparty_Hater
+time: 2020-10-31 14:35
+subject: 51 yard field goal. 20-17 them. of course. of course. *
+
+=== post
+label: hey2
+reply_to: op
+handle: GoBlueGary
+time: 2020-10-31 15:15
+subject: Heyward again. 27-17. nm
+
+=== post
+reply_to: hey2
+handle: BlueCollarBlue
+time: 2020-10-31 15:17
+subject: fuck. to state. with nobody there. *
+
+=== post
+reply_to: hey2
+handle: WolverineInOhio
+time: 2020-10-31 15:20
+subject: Columbus will enjoy this one more than we will. They always do. *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2020-10-31 15:38
+subject: haskins. 27-24. 37 seconds. onside. please. *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2020-10-31 15:42
+subject: Didn't get it. 27-24. Final. nm

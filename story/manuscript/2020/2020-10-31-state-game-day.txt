@@ -1,0 +1,41 @@
+=== post
+label: op
+handle: Commish
+time: 2020-10-31 08:30
+subject: State. Noon. Halloween. Nobody in the building. BEAT STATE anyway.
+---
+13 versus unranked. Two straight over them. I'm watching alone in a basement because that's what this year is. Beat State.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2020-10-31 08:45
+subject: lansing is quiet. for once it's not because of us. beat state. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2020-10-31 09:00
+subject: Couch!! Gloves anyway!! Habit!! *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2020-10-31 09:30
+subject: First State game in 31 years I'm not in section 23. I set the alarm anyway. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2020-10-31 10:00
+subject: Drove past the stadium this morning
+---
+Empty lot. Not a tent, not a grill, not a car. Twenty years of Saturdays in that lot and I've never seen it like that. Came home, set up the driveway. Beat State.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2020-10-31 10:20
+subject: no parking signs on my street. first time since i moved here. i miss the tourists. *

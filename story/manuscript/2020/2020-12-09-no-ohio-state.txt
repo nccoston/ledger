@@ -1,0 +1,43 @@
+=== post
+label: op
+handle: Commish
+time: 2020-12-09 18:30
+subject: So that's that. No Ohio State.
+---
+Canceled. I looked up how long it's been since we didn't play them and I wish I hadn't. I'm 42 years old and I've hated that school every single day of my life and this year I don't even get to lose to them.
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2020-12-09 18:45
+subject: Columbus is furious. They wanted to beat us by 50. I'd have taken the 50 over this. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2020-12-09 19:00
+subject: a year with no ohio state game is a year that didn't happen. i'm pretending it didn't. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2020-12-09 19:10
+subject: no game. no streak. it stays at 8. that's the only good thing i've got. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2020-12-09 19:40
+subject: I have seen every one of those games since I was a boy, in person or on a screen. I'll see the next one. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2020-12-09 20:00
+subject: The Game is the only Saturday I plan my whole year around. I don't know what to do with it. nm
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2020-12-09 21:30
+subject: No thread to make. First time in six years. I'll be honest, I don't mind. *

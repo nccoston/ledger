@@ -1,0 +1,47 @@
+=== post
+label: op
+handle: HooverSt
+time: 2020-12-05 11:00
+subject: Maryland's off. No game today.
+---
+Canceled. Nothing to make a thread for. First Saturday in December with nothing on in I don't know how long. OT: thread's open if you need to talk to somebody.
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2020-12-05 11:10
+subject: So that's it. No home wins this year. Never happened before. Never. *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2020-12-05 11:15
+subject: pick'em is a week of nothing. i'll count it as a push. for all 19 of you. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2020-12-05 11:30
+subject: I'll bake anyway!! Somebody come get a cake from the porch!! Six feet!! *
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2020-12-05 11:45
+subject: On my way for the cake. Porch. Six feet. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2020-12-05 12:30
+subject: Garage is closed for the first Saturday since October
+---
+Strange to have nothing to set up. Ohio State next week, if there is a next week.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2020-12-05 14:00
+subject: A Saturday in December with no Michigan. I cleaned the garage. The garage didn't need it. nm
