@@ -373,11 +373,13 @@ def search():
     results = []
     if q:
         like = f"%{q}%"
-        results = get_db().execute(
-            "SELECT * FROM messages WHERE deleted = 0 AND"
+        # The index was never purged when a post was pulled: a removed post
+        # still matches on what it said, and shows up with its words gone.
+        results = [shown(r) for r in get_db().execute(
+            "SELECT * FROM messages WHERE"
             " (subject LIKE ? OR body LIKE ? OR author_name LIKE ?)"
             " ORDER BY created_at DESC LIMIT 200",
-            (like, like, like)).fetchall()
+            (like, like, like)).fetchall()]
     return render_template("search.html", q=q, results=results)
 
 

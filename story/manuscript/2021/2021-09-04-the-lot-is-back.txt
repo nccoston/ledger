@@ -44,9 +44,10 @@ label: ghost
 reply_to: op
 handle: TampaWolverine
 time: 2021-09-04 11:02
-subject: (removed)
+subject: Keep the chair warm. Back in November. Be well.
 state: deleted
-clue: TampaWolverine died in December 2019. His account posts once, here, and Commish pulls it within minutes. Peg quoted it first. The text survives only in her reply.
+sloppy: true
+clue: TampaWolverine died in December 2019. His account posts once, here, and Commish pulls it within minutes. Peg quoted it first. The words are never shown, but the search index was never purged, so a search for "be well" still finds this post.
 
 === post
 label: peg

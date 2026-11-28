@@ -20,9 +20,9 @@ subject: I don't understand what I just watched*
 reply_to: op
 handle: FireEveryone
 time: 2015-10-17 19:09
-subject: (removed)
+subject: cut him. tonight. i don't care that he's 20, i hope he never sleeps again*
 state: deleted
-note: FireEveryone named the punter and said something unforgivable. HooverSt pulled it within the minute.
+note: FireEveryone said this about the punter and HooverSt pulled it within the minute. The words are never shown. Search can still find it.
 
 === post
 reply_to: op

@@ -21,6 +21,7 @@ real gunicorn for the headers.
 | **Favicon** | None. Browsers get the board's 404. Decide whether the board had one (see below). |
 | **Page titles** | `Subject - BOARD NAME`, `Search - BOARD NAME`, and so on. |
 | **Meta tags** | `charset` and `viewport` only. |
+| **Search and removed posts** | The 2015 engine never purged its search index when a post was pulled. A search still matches the words of a removed post and lists it as `[removed by moderator]` with its author and time; opening it shows the thread with the words gone. The words themselves never render anywhere. This is deliberate: it is the reader's noclip. |
 | **Cookies** | A `session` cookie, only when a flash message is pending. No analytics, no third-party requests of any kind. |
 
 ## Beyond the app's reach

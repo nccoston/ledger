@@ -46,7 +46,7 @@ no = [m for m in messages if m["subject"].rstrip("* ") == "no"
 if no["created_at"] != "2015-10-17T23:08:%s" % no["created_at"][-2:]:
     fails.append("2015-10-17 19:08 Detroit should store as 23:08 UTC, got %s" % no["created_at"])
 removed = [m for m in messages if m["deleted"]]
-if not removed or any(m["subject"] != "(removed)" for m in removed):
+if not removed or not all(m["deleted"] == 1 for m in removed):
     fails.append("the removed posts did not seed with their flag")
 if any(m["parent_id"] and m["parent_id"] >= m["id"] for m in messages):
     fails.append("a reply has an id below its parent")
