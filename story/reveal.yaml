@@ -1,0 +1,39 @@
+# The restore clock for a live premiere. A DRAFT: every date here is a
+# proposal for Nick to move. The file does nothing until the service has
+# REVEAL_SCHEDULE pointing at it (see docs/DEPLOY.md). Check any plan with
+#
+#     python3 tools/reveal_check.py                     # the whole schedule, knot by knot
+#     python3 tools/reveal_check.py --at 2027-10-13T20:00Z
+#
+# real: a UTC instant. fiction: where the board's clock stands at that
+# instant, board local. Between knots the fiction clock runs at a constant
+# rate. Before the first knot the board is empty. After the last it holds.
+#
+# This draft runs fifteen weeks, Saturday to Saturday, fall 2027. The
+# founding day lands in one batch, the 2015 State game and the goodbye get
+# a week to themselves, the lost years take one week (the orphans surface
+# one at a time and sixty thousand numbers go missing), and Denise's
+# thread arrives in mid-October. The invitation is the last post restored.
+
+knots:
+  - {real: 2027-09-04T16:00Z, fiction: 2015-01-10 23:59}
+  - {real: 2027-09-11T16:00Z, fiction: 2015-10-10 00:00}
+  - {real: 2027-09-18T16:00Z, fiction: 2015-10-26 00:00}
+  - {real: 2027-09-25T16:00Z, fiction: 2016-01-01 00:00}
+  - {real: 2027-10-02T16:00Z, fiction: 2018-01-01 00:00}
+  - {real: 2027-10-09T16:00Z, fiction: 2018-11-01 00:00}
+  - {real: 2027-10-16T16:00Z, fiction: 2019-01-01 00:00}
+  - {real: 2027-10-23T16:00Z, fiction: 2019-11-15 00:00}
+  - {real: 2027-10-30T16:00Z, fiction: 2020-01-01 00:00}
+  - {real: 2027-11-06T16:00Z, fiction: 2021-01-01 00:00}
+  - {real: 2027-11-13T16:00Z, fiction: 2021-11-26 00:00}
+  - {real: 2027-11-20T16:00Z, fiction: 2022-01-01 00:00}
+  - {real: 2027-11-27T16:00Z, fiction: 2023-01-01 00:00}
+  - {real: 2027-12-04T16:00Z, fiction: 2023-12-31 00:00}
+  - {real: 2027-12-11T16:00Z, fiction: 2024-01-10 00:00}
+
+# The header note while the restore runs. Nick writes this. It replaces
+# board.yaml's moved_note for the duration, and notice_after replaces it
+# once the last knot has passed. Blank shows no note.
+notice: ""
+notice_after: ""

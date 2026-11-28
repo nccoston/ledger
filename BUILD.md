@@ -152,9 +152,14 @@ Stop and report.
 
 Do not push. Tell Nick what is ready and wait.
 
-## Phase 7: Reveal clock (only if Nick asks)
+## Phase 7: Reveal clock (built November 28, 2026, at Nick's request)
 
-For a live premiere, one filter under an environment variable hides posts whose time has not yet passed. It must apply everywhere a post can surface: the front page, thread views, search, post counts and any per-handle listing. With the variable unset, everything shows. Do not build this until asked.
+For a live premiere, one filter under an environment variable hides posts whose time has not yet passed. It applies everywhere a post can surface: the front page and its page count, thread views, the message page itself (a hidden post is a 404), and search. With the variable unset, everything shows.
+
+- `REVEAL_SCHEDULE` names a YAML file of knots, each a real UTC instant and the board's clock at that instant. `app/reveal.py` reads it; between knots the fiction clock runs at a constant rate, before the first knot the board is empty, after the last it holds. `story/reveal.yaml` is the draft schedule and documents the format.
+- `notice` in the schedule replaces the header note while the restore runs, `notice_after` once it is done. Nick writes both.
+- `python3 tools/reveal_check.py` prints what the board shows at every knot and in between; `--at` checks one instant. `tests/reveal_test.py` covers the filter.
+- The tells audit's "nothing computed from today" rule bends only here, and only while the variable is set.
 
 ---
 

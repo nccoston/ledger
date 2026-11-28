@@ -30,6 +30,7 @@ from werkzeug.exceptions import HTTPException
 from werkzeug.middleware.proxy_fix import ProxyFix
 
 
+import reveal
 from postmarkup import render_post
 from story import load_board
 
@@ -146,6 +147,18 @@ def get_setting(key):
     return row["value"] if row else DEFAULT_SETTINGS.get(key, "")
 
 
+def visible():
+    """The restore clock's filter for this request: (sql, params). The sql
+    is empty with no schedule, otherwise an AND clause on created_at. It
+    goes on every query that can surface a post."""
+    if "reveal" not in g:
+        g.reveal = reveal.state()
+    cutoff, _ = g.reveal
+    if cutoff is None:
+        return "", ()
+    return " AND created_at <= ?", (cutoff,)
+
+
 # --------------------------------------------------------------- auth utils
 
 def current_user():
@@ -210,10 +223,13 @@ def rendertext(text):
 
 @app.context_processor
 def inject_globals():
+    visible()
+    _, notice = g.reveal
+    board = BOARD if notice is None else dict(BOARD, moved_note=notice)
     return {
         "user": current_user(),
         "site_title": BOARD["name"],
-        "board": BOARD,
+        "board": board,
     }
 
 
@@ -250,21 +266,22 @@ def shown(row):
 def index(board_name):
     page = max(1, request.args.get("page", 1, type=int))
     db = get_db()
+    vis, vp = visible()
     total_roots = db.execute(
-        "SELECT COUNT(*) c FROM messages WHERE parent_id IS NULL AND board = ?",
-        (board_name,)).fetchone()["c"]
+        "SELECT COUNT(*) c FROM messages WHERE parent_id IS NULL AND board = ?" + vis,
+        (board_name,) + vp).fetchone()["c"]
     pages = max(1, -(-total_roots // THREADS_PER_PAGE))
     offset = (page - 1) * THREADS_PER_PAGE
     root_ids = [r["id"] for r in db.execute(
-        "SELECT id FROM messages WHERE parent_id IS NULL AND board = ? "
-        "ORDER BY created_at DESC LIMIT ? OFFSET ?",
-        (board_name, THREADS_PER_PAGE, offset))]
+        "SELECT id FROM messages WHERE parent_id IS NULL AND board = ?" + vis +
+        " ORDER BY created_at DESC LIMIT ? OFFSET ?",
+        (board_name,) + vp + (THREADS_PER_PAGE, offset))]
     threads = []
     if root_ids:
         marks = ",".join("?" * len(root_ids))
         rows = db.execute(
             f"SELECT id, thread_id, parent_id, subject, author_name, created_at, deleted"
-            f" FROM messages WHERE thread_id IN ({marks})", root_ids).fetchall()
+            f" FROM messages WHERE thread_id IN ({marks})" + vis, tuple(root_ids) + vp).fetchall()
         by_thread = {root["id"]: root for root in build_tree([shown(r) for r in rows])}
         threads = [by_thread[rid] for rid in root_ids if rid in by_thread]
     return render_template("index.html", threads=threads, page=page, pages=pages,
@@ -274,13 +291,14 @@ def index(board_name):
 @app.route("/message/<int:message_id>")
 def message(message_id):
     db = get_db()
-    row = db.execute("SELECT * FROM messages WHERE id = ?", (message_id,)).fetchone()
+    vis, vp = visible()
+    row = db.execute("SELECT * FROM messages WHERE id = ?" + vis, (message_id,) + vp).fetchone()
     if row is None:
         abort(404)
     msg = shown(row)
     thread_rows = db.execute(
         "SELECT id, thread_id, parent_id, subject, author_name, created_at, deleted"
-        " FROM messages WHERE thread_id = ?", (msg["thread_id"],)).fetchall()
+        " FROM messages WHERE thread_id = ?" + vis, (msg["thread_id"],) + vp).fetchall()
     roots = build_tree([shown(r) for r in thread_rows])
     thread = roots[0] if roots else None
     reply_subject = msg["subject"]
@@ -373,13 +391,14 @@ def search():
     results = []
     if q:
         like = f"%{q}%"
+        vis, vp = visible()
         # The index was never purged when a post was pulled: a removed post
         # still matches on what it said, and shows up with its words gone.
         results = [shown(r) for r in get_db().execute(
             "SELECT * FROM messages WHERE"
-            " (subject LIKE ? OR body LIKE ? OR author_name LIKE ?)"
+            " (subject LIKE ? OR body LIKE ? OR author_name LIKE ?)" + vis +
             " ORDER BY created_at DESC LIMIT 200",
-            (like, like, like)).fetchall()]
+            (like, like, like) + vp).fetchall()]
     return render_template("search.html", q=q, results=results)
 
 

@@ -14,7 +14,8 @@ real gunicorn for the headers.
 | **Error pages** | 403, 404, 405, 413 and 500 render `templates/error.html` in the board's style. Every unknown URL, including the real board's old routes, gets the same 404 body. |
 | **Redirects** | Bodiless. The framework's default "Redirecting..." page was replaced. |
 | **Footer** | `footer` in `board.yaml`, fixed text, blank by default. Nothing computed. |
-| **No "now"** | No relative times, no current date, no live counts, no visitor counter. Two requests a second apart return identical bytes. |
+| **No "now"** | No relative times, no current date, no live counts, no visitor counter. Two requests a second apart return identical bytes. The one exception is the restore clock below, and only while it is switched on. |
+| **Restore clock** | With `REVEAL_SCHEDULE` set, the engine serves only posts whose time has passed on a fiction clock that runs against the real one (`app/reveal.py`, schedule in `story/reveal.yaml`). Hidden posts are 404s, off the front page and out of search, so the page count and the number bar move as the restore advances. The header note follows the schedule. Unset, nothing is consulted and the board is whole. |
 | **Reachability** | `story/`, `docs/`, `BUILD.md`, `CLAUDE.md`, `tools/`, `.git`, `app.py`, `schema.sql`, `gunicorn.conf.py`, `requirements.txt`, `Dockerfile`, `templates/`, the database and `.env` all answer 404, by plain path and by `..` and `%2e%2e` through `/static/`. Only `/static/style.css` is served as a file. |
 | **Staging** | With `STAGING_PASSWORD` set: every URL answers 401 with a Basic challenge (realm "Private") until the password is given, every response carries `X-Robots-Tag: noindex, nofollow`, and `robots.txt` disallows everything. Unset: none of this. |
 | **Images** | `python3 tools/lint.py --images` lists every image URL in the manuscript with its post. The fixtures carry none. |

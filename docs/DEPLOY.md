@@ -44,6 +44,7 @@ board's repository or service.
 | `DATA_DIR` | the blueprint, `/srv/data` | where the seed writes the database inside the container |
 | `STAGING_PASSWORD` | you, in the dashboard | password on the whole site plus noindex; unset for launch |
 | `STORY_DIR` | not needed | the app and tools find `story/` beside `app/`; set only to point elsewhere |
+| `REVEAL_SCHEDULE` | you, in the dashboard, for the live premiere only | path to the restore schedule inside the container, `/srv/story/reveal.yaml`; the board then shows only posts whose time has passed on that clock. Unset for the archive. Check a plan first with `python3 tools/reveal_check.py`. |
 
 Every push to `main` deploys. The branch deploys on push, so nothing is
 pushed without a go-ahead.
