@@ -1,0 +1,25 @@
+=== post
+label: op
+handle: nightshift_nurse
+time: 2015-10-15 03:20
+subject: Anyone else up? State week insomnia or just me.
+---
+Slow night. Two patients asked me about Saturday. One of them is a Spartan. I'm still giving him his meds. Probably.
+
+=== post
+reply_to: op
+handle: WestCoastWolverine
+time: 2015-10-15 03:35
+subject: Up. Midnight here. Working on slides for a meeting I don't want to go to. *
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2015-10-15 04:10
+subject: Up. Pennsylvania Turnpike. Say hi to the Spartan for me. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-15 06:50
+subject: Up now. 4am in Arizona is when the old man wakes up anyway. Good morning, all. nm

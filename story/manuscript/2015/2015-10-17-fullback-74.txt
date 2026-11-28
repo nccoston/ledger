@@ -1,0 +1,36 @@
+=== post
+label: op
+handle: FireEveryone
+time: 2015-10-17 18:44
+subject: 74 yards to the FULLBACK. are you kidding me *
+
+=== post
+label: tw
+reply_to: op
+handle: TampaWolverine
+time: 2015-10-17 18:46
+subject: 23-21 nm
+
+=== post
+reply_to: tw
+handle: Sparty_Hater
+time: 2015-10-17 18:47
+subject: scott again. 23-21. i'm going to be sick. the guy is screaming again *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2015-10-17 18:50
+subject: Eight minutes. Hold on. Hold on. *
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2015-10-17 18:52
+subject: One play. 74 yards. To a fullback. Whoever had him I hope you're happy. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-17 18:55
+subject: Hands are shaking in Arizona. nm

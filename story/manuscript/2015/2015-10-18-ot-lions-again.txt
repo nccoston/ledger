@@ -1,0 +1,19 @@
+=== post
+label: op
+handle: DetroitDavey
+time: 2015-10-18 13:00
+subject: OT: Lions at 1. I need a win from somebody this weekend.
+---
+I'm not asking for much. One team I care about, one weekend, one win. Please.
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2015-10-18 13:20
+subject: Cowboys are on later. Join me in disappointment. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2015-10-18 13:45
+subject: Sleeping. Wake me if anybody wins anything. *

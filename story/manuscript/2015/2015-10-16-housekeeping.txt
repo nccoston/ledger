@@ -1,0 +1,26 @@
+=== post
+label: op
+handle: HooverSt
+time: 2015-10-16 08:00
+subject: Friday. Housekeeping.
+---
+Pick'em closes at noon. Tomorrow is going to be busy in here. Keep it to football and keep it to a few threads, not forty. I'll lock what I have to. New registrations are on hold until Monday, I don't have time to vet anybody this weekend.
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-16 08:12
+subject: a few threads. lol. good luck with that. *
+
+=== post
+label: fire
+reply_to: op
+handle: FireEveryone
+time: 2015-10-16 08:30
+subject: censorship *
+
+=== post
+reply_to: fire
+handle: HooverSt
+time: 2015-10-16 08:33
+subject: yes *

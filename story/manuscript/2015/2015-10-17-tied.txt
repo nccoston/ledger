@@ -1,0 +1,23 @@
+=== post
+label: op
+handle: FireEveryone
+time: 2015-10-17 16:41
+subject: and it's tied. soft. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2015-10-17 16:42
+subject: scott walked in. fuck. 7-7. the guy next to me is screaming in my ear *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-17 16:44
+subject: 7-7. defense woke up please *
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2015-10-17 16:47
+subject: 11 yards untouched. Somebody had that gap. *

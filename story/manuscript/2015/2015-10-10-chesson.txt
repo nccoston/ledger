@@ -1,0 +1,38 @@
+=== post
+label: op
+handle: HarbaughHeir
+time: 2015-10-10 15:34
+subject: CHESSON!!!! 96 YARDS!!!! 14 SECONDS IN!!!! *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2015-10-10 15:35
+subject: 7-0 nm
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2015-10-10 15:36
+subject: holy shit *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-10 15:38
+subject: The whole section is still on its feet!! *
+
+=== post
+label: dan
+reply_to: op
+handle: DieHardDan68
+time: 2015-10-10 15:49
+subject: That is how you start a football game
+---
+In my day the kickoff return was the most exciting play in the sport and nobody has ever convinced me otherwise. Ninety-six yards and the other team hasn't touched the ball. Bo would have smiled, and then he would have yelled at somebody for celebrating.
+
+=== post
+reply_to: dan
+handle: Commish
+time: 2015-10-10 15:51
+subject: dan it has been 15 minutes let the man breathe *

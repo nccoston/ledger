@@ -1,0 +1,25 @@
+=== post
+label: op
+handle: CoachKnowsBetter
+time: 2015-10-17 15:58
+subject: Scoreless after one. Both defenses. I said run it.
+---
+We're not running it. That's all I'm going to say until we do.
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2015-10-17 16:02
+subject: Field position battle. I love it. Nobody else does. *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 16:05
+subject: we can't move the ball. i told you. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2015-10-17 16:10
+subject: A scoreless first quarter between two good defenses is not a problem. It is football. *

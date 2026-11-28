@@ -1,0 +1,31 @@
+=== post
+label: op
+handle: BigHouseBill
+time: 2015-10-24 12:00
+subject: First Saturday without a game. Don't know what to do with my hands.
+---
+Raked the leaves. Checked the board. Raked the leaves again.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2015-10-24 12:20
+subject: watching anything that isn't green. golf. i'm watching golf. *
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2015-10-24 13:00
+subject: Come to Texas. There's a game on every channel and none of them matter. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-24 14:30
+subject: Watching whatever's on and missing you all. nm
+
+=== post
+reply_to: op
+handle: WestCoastWolverine
+time: 2015-10-24 22:15
+subject: A Saturday off. Forgot what that felt like. Didn't like it. *

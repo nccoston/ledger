@@ -1,0 +1,32 @@
+=== post
+label: op
+handle: Commish
+time: 2015-10-16 12:05
+subject: Pick'em locked. 31 entries. 24 took Michigan.
+---
+Seven of you took State. I see you. I will remember you.
+
+=== post
+label: sh
+reply_to: op
+handle: Sparty_Hater
+time: 2015-10-16 12:15
+subject: who took state. names. *
+
+=== post
+reply_to: sh
+handle: Commish
+time: 2015-10-16 12:18
+subject: FireEveryone, for starters *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-16 12:30
+subject: i pick with my head not my heart *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-16 13:00
+subject: I took Michigan by 3. Hope I'm wrong by a lot. nm

@@ -1,0 +1,35 @@
+=== post
+label: op
+handle: Commish
+time: 2015-10-10 16:56
+subject: LEWIS. PICK SIX. 28-0. GOOD FUCKING NIGHT *
+
+=== post
+reply_to: op
+handle: southquad04
+time: 2015-10-10 16:57
+subject: lmao they're done. whole bar just lost its mind *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-10 16:59
+subject: Watching from Arizona. This defense is something special. nm
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2015-10-10 17:02
+subject: 28-0 on a top 15 team. somebody pinch me *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2015-10-10 17:10
+subject: my neighbor just closed his garage door *
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2015-10-10 17:15
+subject: Radio cut out right as he caught it. Had to hear it from the truck next to me. *

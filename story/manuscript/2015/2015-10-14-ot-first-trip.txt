@@ -1,0 +1,41 @@
+=== post
+label: op
+handle: southquad04
+time: 2015-10-14 20:30
+subject: ot: first football trip since the divorce
+---
+gonna be weird not having anyone to text from the stadium. that's it that's the post. sorry. state week makes me sentimental.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-14 20:38
+subject: You text US!! That's what we're for!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2015-10-14 20:50
+subject: You'll have a whole section to text
+---
+And a whole lot of us after. Nobody sits alone at a Michigan game, not on my watch.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2015-10-14 21:12
+subject: divorce is cheaper than season tickets. barely. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2015-10-15 03:00
+subject: Been there. The first one is the hardest and then it's just football again. *
+
+=== post
+reply_to: op
+handle: southquad04
+time: 2015-10-15 07:30
+subject: lol thanks guys. for real. ok back to football *

@@ -1,0 +1,102 @@
+=== post
+label: op
+handle: southquad04
+time: 2015-10-17 19:08
+subject: no *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 19:08
+subject: WHAT *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-17 19:09
+subject: I don't understand what I just watched nm
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 19:09
+subject: (removed)
+state: deleted
+note: FireEveryone named the punter and said something unforgivable. HooverSt pulled it within the minute.
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2015-10-17 19:10
+subject: NO NO NO NO NO NO NO *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2015-10-17 19:10
+subject: i have to live here. i have to live here for a year. *
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2015-10-17 19:11
+subject: fuck *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2015-10-17 19:12
+subject: 27-23 nm
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2015-10-17 19:13
+subject: A fumbled punt snap. With ten seconds. I don't have the words. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-17 19:15
+subject: I'm sitting down. Nobody is leaving. Nobody is talking. *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2015-10-17 19:16
+subject: the garage door is opening *
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2015-10-17 19:20
+subject: That is the most Lions thing that has ever happened and it happened to Michigan *
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2015-10-17 19:22
+subject: The radio guys went quiet. Just quiet. Then the Spartan call came through from another station. *
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2015-10-17 19:30
+subject: Pulled over outside Toledo. Still sitting here. *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2015-10-17 19:31
+subject: Hang back until the lots clear
+---
+No sense sitting on Stadium Boulevard for an hour. We are still set up. Come eat something.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: southquad04
+time: 2015-10-17 19:36
+subject: ok. walking over *

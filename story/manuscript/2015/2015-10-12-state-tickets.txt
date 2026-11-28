@@ -1,0 +1,69 @@
+=== post
+label: op
+handle: TicketStubTim
+time: 2015-10-12 08:45
+subject: State tickets. What are people seeing?
+---
+Lower bowl going for stupid money on the usual sites this morning. Upper deck not much better. If you've got one, hold onto your stub after, this one's a keeper either way.
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2015-10-12 09:10
+subject: Told you. $60 parking signs went up on my street Sunday night. *
+
+=== post
+label: sq
+reply_to: op
+handle: southquad04
+time: 2015-10-12 09:30
+subject: so if i fly in i need a ticket and a couch. asking for me *
+
+=== post
+label: fv
+reply_to: sq
+handle: FaceValue
+time: 2015-10-12 12:15
+subject: I have one at face
+---
+I always seem to end up with one extra. It's yours if you make the trip, at what I paid and not a dollar more. Couch too, or better than a couch. Say the word.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: TicketStubTim
+time: 2015-10-12 12:40
+subject: At face. For State. You're a better man than I am. *
+
+=== post
+label: fire
+reply_to: fv
+handle: FireEveryone
+time: 2015-10-12 13:05
+subject: nobody sells state at face. what's the catch *
+
+=== post
+label: peg
+reply_to: fire
+handle: Section23Peg
+time: 2015-10-12 13:20
+subject: The catch is that some people are decent!! FV has sold me seats at face for years!! *
+
+=== post
+reply_to: peg
+handle: FireEveryone
+time: 2015-10-12 13:25
+subject: ok peg *
+
+=== post
+reply_to: fv
+handle: southquad04
+time: 2015-10-12 13:50
+subject: word. booking the flight tonight. you're the man *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2015-10-12 18:10
+subject: Haven't paid over face since 1989 and I'm not starting now *

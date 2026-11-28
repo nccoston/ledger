@@ -1,0 +1,44 @@
+=== post
+label: op
+handle: Sparty_Hater
+time: 2015-10-11 09:30
+subject: It's State week. I live among them. Pray for me.
+---
+Every cashier in Lansing is already wearing green. I wore the block M to Meijer this morning and I'm not sorry. A guy in the parking lot said "good luck Saturday" and I said "you too" and I hated it. I fucking hated it.
+
+=== post
+label: comm
+reply_to: op
+handle: Commish
+time: 2015-10-11 09:50
+subject: 7 vs 12 in the Big House. This is the week we find out what we are *
+
+=== post
+reply_to: comm
+handle: WolverineInOhio
+time: 2015-10-11 10:12
+subject: Lansing is nothing. Try Columbus in November. *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-11 10:40
+subject: Pick'em for State opens tonight. Deadline Friday noon. No exceptions. I mean you Gary. *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2015-10-11 11:02
+subject: I was in Florida ONE time *
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2015-10-11 11:30
+subject: Every house on my street has a parking sign out already. $60 this week, bet on it. *
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2015-10-11 12:15
+subject: Nobody in Dallas knows what a Spartan is. Bliss. *

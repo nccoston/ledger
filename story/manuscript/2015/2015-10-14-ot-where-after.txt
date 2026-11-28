@@ -1,0 +1,63 @@
+=== post
+label: op
+handle: TheRealA2
+time: 2015-10-14 10:00
+subject: OT: where everybody's going after. A townie's guide.
+---
+If you're from out of town: don't. Everything on Main is going to be a line out the door. The places I'd actually go I'm not putting on a message board.
+
+=== post
+label: sq
+reply_to: op
+handle: southquad04
+time: 2015-10-14 10:20
+subject: i've been gone 4 years not 40. i know where to go *
+
+=== post
+label: a2
+reply_to: sq
+handle: TheRealA2
+time: 2015-10-14 10:25
+subject: they closed your place *
+
+=== post
+label: no
+reply_to: a2
+handle: southquad04
+time: 2015-10-14 10:26
+subject: no *
+
+=== post
+reply_to: no
+handle: TheRealA2
+time: 2015-10-14 10:27
+subject: yes *
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2015-10-14 12:40
+subject: Fuck it, I'll drive. Forty minutes from the D. Davey's coming. *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2015-10-14 19:40
+subject: We'll be at the house after
+---
+Easier than fighting the lines. Anyone from the board is welcome, win or lose. Twenty minutes from the stadium. Email me for directions if you want them.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: TailgateTom
+time: 2015-10-14 19:55
+subject: You said that last year and three of us showed up and ate all your food *
+
+=== post
+reply_to: fv
+handle: Section23Peg
+time: 2015-10-14 20:30
+subject: FV's place is lovely!! Go!! *

@@ -1,0 +1,19 @@
+=== post
+label: op
+handle: RecruitingRandy
+time: 2015-10-21 11:00
+subject: Visit weekend went well despite the ending, from what I hear
+---
+Kids see a full building and a team that was winning for 59 minutes and 50 seconds. They don't see what we see. That's the one good thing I've got this week.
+
+=== post
+reply_to: op
+handle: OldSchoolMichigan
+time: 2015-10-21 11:20
+subject: They saw the last ten seconds like everybody else. *
+
+=== post
+reply_to: op
+handle: FreshmanDad
+time: 2015-10-21 19:00
+subject: Kid says campus was somber Monday and normal by Tuesday. College. *

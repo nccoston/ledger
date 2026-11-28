@@ -1,0 +1,17 @@
+=== post
+label: op
+handle: TampaWolverine
+time: 2015-10-17 16:52
+subject: Allen from 38. 10-7 *
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2015-10-17 16:54
+subject: Points are points. Kicker's been money. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2015-10-17 16:55
+subject: 10-7!!!! *

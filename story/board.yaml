@@ -17,7 +17,8 @@ id_start: 1                        # PLACEHOLDER
 id_jumps: []                       # e.g. - {after: 2015-12-31, skip: 40000}
 
 # Identity text shown on the page. All PLACEHOLDER.
-header: "HEADER TEXT"
+header: |
+  <p>Michigan football talk since January 2015. Forty of us left a bigger board and started this one. Sit down, say who sent you, and Go Blue.</p>
 rules: |
   <p><b>Board rules.</b> Read them once.</p>
   <ol>
@@ -30,14 +31,15 @@ rules: |
   <li>Registration is by hand. Email the admin, say who sent you, and wait.</li>
   <li>Mods can edit or delete anything. If you don't like it, there's a bigger board down the road.</li>
   </ol>
-staff_block: "STAFF BLOCK"
+staff_block: |
+  <p>Admin: HooverSt. Moderators: Section23Peg and Commish. Questions about registration go to the admin.</p>
 link_bar: []
 announcement: ""
 
 # The header note explaining why the board is at this address.
 # The domain's registration date is public, so this date should match the real one.
 moved_on: "PLACEHOLDER"
-moved_note: "PLACEHOLDER"
+moved_note: ""                     # blank until the domain exists; Nick writes it
 
 # Shown on the registration page. Whether this address exists is an open decision.
 registration_contact: "PLACEHOLDER"

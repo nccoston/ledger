@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: southquad04
+time: 2015-10-17 15:02
+subject: in the building. section 12 *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-17 15:05
+subject: Welcome back to Ann Arbor! nm
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2015-10-17 15:10
+subject: Glad you made it in
+---
+Main Street was a mess this morning. Find us at the tent after. The grill will be going win or lose.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-17 15:25
+subject: ESPN is on in Arizona. Here we go. nm

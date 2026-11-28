@@ -1,0 +1,19 @@
+=== post
+label: op
+handle: FreshmanDad
+time: 2015-10-17 12:15
+subject: Kid texted a photo from the student section. It's noon.
+---
+Half full at noon for a 3:30 game. I was told this would happen and I didn't believe it. She looks very cold and very happy.
+
+=== post
+reply_to: op
+handle: fortwhispers
+time: 2015-10-17 12:22
+subject: told you *
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2015-10-17 12:30
+subject: fine. your guy was right. once. *

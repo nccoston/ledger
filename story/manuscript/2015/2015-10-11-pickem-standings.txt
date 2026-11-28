@@ -1,0 +1,46 @@
+=== post
+label: op
+handle: Commish
+time: 2015-10-11 18:30
+subject: Pick'em standings after six weeks
+---
+Top five. Full sheet in the usual place.
+
+1. StatsSteve 41
+2. Commish 40
+3. Section23Peg 39
+4. blue71 38
+5. FaceValue 37
+
+Eleven people picked Northwestern to cover. Eleven. You know who you are and so do I.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-11 18:40
+subject: Fourth! From Arizona! nm
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2015-10-11 18:52
+subject: Regression to the mean is coming for me. Enjoy it while it lasts. *
+
+=== post
+label: fire
+reply_to: op
+handle: FireEveryone
+time: 2015-10-11 19:05
+subject: pick'em is a scam when the guy running it is in second *
+
+=== post
+reply_to: fire
+handle: Commish
+time: 2015-10-11 19:07
+subject: take it up with the commissioner. oh wait. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-11 20:15
+subject: Third!! And I don't even look at the spread, I just pick Michigan!! *

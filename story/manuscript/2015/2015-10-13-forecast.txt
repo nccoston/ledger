@@ -1,0 +1,31 @@
+=== post
+label: op
+handle: BigHouseBill
+time: 2015-10-13 12:00
+subject: Saturday forecast: 40s and clouds. Dress for it.
+---
+Early look says mid 40s, gray, maybe some wind. That is a hat and gloves game, Peg. I've sat through worse but not by much in October.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-13 12:20
+subject: Bringing the OTHER gloves this time!! *
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2015-10-13 12:45
+subject: 40s is shorts weather up here *
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2015-10-13 13:30
+subject: It was 94 here Sunday. I don't want to hear it. *
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2015-10-13 17:10
+subject: Good. Chili weather. Two pots confirmed. *

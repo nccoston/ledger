@@ -1,0 +1,43 @@
+=== post
+label: op
+handle: GoBlueGary
+time: 2015-10-11 13:05
+subject: AP has us 12th. nm
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2015-10-11 13:09
+subject: TOP 12 BABY!!!! FROM UNRANKED IN AUGUST!!!! *
+
+=== post
+label: fire
+reply_to: op
+handle: FireEveryone
+time: 2015-10-11 13:15
+subject: three shutouts and 12th. fuck the voters *
+
+=== post
+reply_to: fire
+handle: Sparty_Hater
+time: 2015-10-11 13:22
+subject: State is 7th. Beat them and the voters can't ignore it. *
+
+=== post
+reply_to: op
+handle: OldSchoolMichigan
+time: 2015-10-11 14:01
+subject: Rankings in October mean nothing. Any of us who sat through the bad years knows that. *
+
+=== post
+reply_to: op
+handle: ProfEmeritus
+time: 2015-10-11 14:30
+subject: Twelfth, Gary. The Associated Press is not a text message.
+sloppy: true
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-11 16:45
+subject: 12th feels about right. Let's earn the rest. nm

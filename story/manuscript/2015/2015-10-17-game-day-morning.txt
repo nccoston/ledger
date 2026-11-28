@@ -1,0 +1,25 @@
+=== post
+label: op
+handle: BigHouseBill
+time: 2015-10-17 06:30
+subject: Game day. 44 and gray at the house. Lot at 9.
+---
+Low clouds, no rain in it that I can see. Mid 40s all afternoon is the word. Hat, gloves, the heavy coat. See you in 23, Peg.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-17 06:55
+subject: Up since 5!! Couldn't sleep!! GO BLUE!! *
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2015-10-17 07:05
+subject: 38 up here. You'll live. *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2015-10-17 07:40
+subject: Leaving GR at 10. GBG nm

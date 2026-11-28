@@ -1,0 +1,25 @@
+=== post
+label: op
+handle: Commish
+time: 2015-10-18 18:00
+subject: Pick'em: the seven who took State
+---
+FireEveryone, and six people I'm not naming because they asked me not to. Cowards. Standings updated. I'm fourth now. I don't care anymore.
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-18 18:10
+subject: head not heart *
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2015-10-18 18:25
+subject: Still first. Still don't want to be. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-18 19:30
+subject: Fifth. Fine. nm

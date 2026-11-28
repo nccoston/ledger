@@ -1,0 +1,36 @@
+=== post
+label: op
+handle: southquad04
+time: 2015-10-15 21:15
+subject: packing. what did i forget
+---
+jersey, hat, gloves, charger, the flask. what else.
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2015-10-15 21:25
+subject: Layers. And a bowl for the chili, I'm not providing dishes. *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2015-10-15 21:40
+subject: Hand warmers. Two pairs of socks. Doing this since 1989. *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2015-10-15 22:00
+subject: Nothing. The house has everything else.
+---
+Towels, extra blankets, a spare charger if yours dies. You just get yourself here.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: southquad04
+time: 2015-10-15 22:10
+subject: fv you're too good to me. see you tomorrow night *

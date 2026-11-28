@@ -1,0 +1,24 @@
+=== post
+label: op
+handle: GoBlueGary
+time: 2015-10-10 16:11
+subject: Rudock keeps it. 21-0 nm
+
+=== post
+label: fire
+reply_to: op
+handle: FireEveryone
+time: 2015-10-10 16:13
+subject: they're ranked 13th and we're up 21 in the first quarter. the polls are a fucking joke *
+
+=== post
+reply_to: fire
+handle: Sparty_Hater
+time: 2015-10-10 16:14
+subject: complaining while up 21. never change *
+
+=== post
+reply_to: fire
+handle: TampaWolverine
+time: 2015-10-10 16:18
+subject: Or we're good. Consider it. *

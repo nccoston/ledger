@@ -1,0 +1,34 @@
+=== post
+label: op
+handle: Commish
+time: 2015-10-15 09:00
+subject: Pick'em closes tomorrow at noon. 19 of you still haven't picked.
+---
+Nineteen. For State. I don't understand any of you.
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2015-10-15 09:30
+subject: Picked Sunday. For once. GBG *
+
+=== post
+label: lou
+reply_to: op
+handle: LurkerLou
+time: 2015-10-15 14:00
+subject: Long time reader. Is the pick'em open to lurkers?
+---
+Long time reader. I've only posted once before this. Do I need to have been posting to get in the pick'em, or can I just send Commish a note?
+
+=== post
+reply_to: lou
+handle: Commish
+time: 2015-10-15 14:10
+subject: post your picks in the thread like everybody else lou. welcome to the party *
+
+=== post
+reply_to: lou
+handle: HooverSt
+time: 2015-10-15 14:30
+subject: Lou's been registered since January and this is his second post. Pick'em is open to anyone who can type. *

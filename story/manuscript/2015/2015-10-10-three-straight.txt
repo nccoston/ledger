@@ -1,0 +1,97 @@
+=== post
+label: op
+handle: HooverSt
+time: 2015-10-10 19:04
+subject: 38-0. Three straight shutouts.
+---
+Postgame goes here. Northwestern was a top 15 team this morning. Enjoy it tonight. Don't start on State yet, you have all week for that.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2015-10-10 19:12
+subject: The numbers
+---
+380 total yards to 168. 201 on the ground. 37:05 of possession. They went 2 for 13 on third down. One turnover for them, zero for us. I have been doing this a long time and I don't have a lot of box scores that look like that.
+
+=== post
+label: coach
+reply_to: op
+handle: CoachKnowsBetter
+time: 2015-10-10 19:20
+subject: I'll say it: the second half was conservative
+---
+Up 28-0 at the break and we scored 10 after that. Ten. I know, I know, it's a shutout, we won by 38. But State is going to watch that second half tape and see a team that took its foot off the gas. I said this last week about Maryland too.
+
+=== post
+reply_to: coach
+handle: BlueCollarBlue
+time: 2015-10-10 19:22
+subject: shut up *
+
+=== post
+reply_to: coach
+handle: ThirdAndLongBlue
+time: 2015-10-10 19:31
+subject: Up 28 you run the clock. That's not conservative, that's football. *
+
+=== post
+reply_to: op
+handle: OldSchoolMichigan
+time: 2015-10-10 19:40
+subject: Enjoy it. We had shutouts in the good years too and look where we ended up. *
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2015-10-10 19:45
+subject: The Lions couldn't shut out a high school team. This is nice. nm
+
+=== post
+reply_to: op
+handle: FreshmanDad
+time: 2015-10-10 20:30
+subject: Kid says the student section stayed to the end
+---
+First game she has texted me during. Three texts. I think she's hooked. Thank you all for the parking advice last week, by the way, it worked.
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2015-10-10 21:15
+subject: Caught the fourth quarter at a truck stop outside Gary
+---
+Three shutouts. Mike is a happy man tonight. Drive safe everybody, lot of you on the roads.
+
+=== post
+label: peg
+reply_to: op
+handle: Section23Peg
+time: 2015-10-10 21:40
+subject: Peg is home safe. What a day!!
+---
+Cold hands and a warm heart. Three in a row!! Bill, you were right about the wind, I should have brought the other gloves. See you all next week for the big one!!
+
+=== post
+reply_to: peg
+handle: FaceValue
+time: 2015-10-10 22:05
+subject: Glad you got home all right
+---
+The lot cleared out fast tonight. Everybody in a good mood for once. I suppose State week starts tomorrow whether we like it or not.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: WestCoastWolverine
+time: 2015-10-10 23:58
+subject: Got home from work and watched the DVR
+---
+Don't tell me anything. Okay I already saw the score on my phone. 38-0. God damn. Nine o'clock here and I'm not sleeping.
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2015-10-11 03:12
+subject: 3am on the floor and still smiling about it *

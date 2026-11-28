@@ -1,0 +1,83 @@
+=== post
+label: op
+handle: HooverSt
+time: 2015-10-17 19:14
+subject: 27-23. Final.
+---
+Postgame here. I pulled one post already and I'll pull more. Be decent to each other tonight. That's an order, not a request.
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-17 19:25
+subject: i don't have anything. i've got nothing. 10 seconds. *
+
+=== post
+reply_to: op
+handle: OldSchoolMichigan
+time: 2015-10-17 19:40
+subject: I've seen a lot of ways to lose to that school. That's a new one. *
+
+=== post
+label: coach
+reply_to: op
+handle: CoachKnowsBetter
+time: 2015-10-17 19:45
+subject: I'm not going to say it.
+---
+I'm not. Not tonight. Everybody knows what I'd say.
+
+=== post
+reply_to: coach
+handle: BlueCollarBlue
+time: 2015-10-17 19:48
+subject: say it and i'll drive to your house *
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2015-10-17 19:55
+subject: I talked about the punting all week. I'm going to go lie down. *
+
+=== post
+label: steve
+reply_to: op
+handle: StatsSteve
+time: 2015-10-17 20:30
+subject: The numbers, for whatever they're worth
+---
+They outgained us 386 to 230. 328 of theirs through the air. We ran for 62. Ten first downs to their twenty. Eight penalties for 70. One turnover in the game, and you know which one.
+
+We led for most of the last three quarters and lost on the only turnover. I don't have a stat for that.
+
+=== post
+reply_to: steve
+handle: FireEveryone
+time: 2015-10-17 20:35
+subject: outgained by 156 and everybody was celebrating at 4th and 19. i said it all week. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2015-10-17 21:00
+subject: I have seen a lot of football
+---
+Sixty years of it, give or take. I have never seen a game end like that. I don't expect I will again. The young man who dropped it will carry it longer than any of us and I hope he has people around him tonight. I hope all of you do too.
+
+=== post
+reply_to: op
+handle: FreshmanDad
+time: 2015-10-17 22:30
+subject: Kid is OK. Says the students stayed and sang. She's crying. I'm crying. *
+
+=== post
+reply_to: op
+handle: WestCoastWolverine
+time: 2015-10-17 23:30
+subject: Watched it live for once. Wish I hadn't. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2015-10-18 02:40
+subject: Spartan patient is awake and very happy. I am a professional. I am a professional. *

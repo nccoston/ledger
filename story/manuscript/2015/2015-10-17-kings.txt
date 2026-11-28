@@ -1,0 +1,23 @@
+=== post
+label: op
+handle: fortwhispers
+time: 2015-10-17 18:05
+subject: 17-14. Kings in the corner from 30 *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-10-17 18:06
+subject: told you. cook is going to carve us up all day *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2015-10-17 18:07
+subject: fuck fuck fuck. they're back. the screaming is back. *
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2015-10-17 18:10
+subject: Three point game. Fourth quarter is going to be field position. Watch. *

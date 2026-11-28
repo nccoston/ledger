@@ -1,0 +1,42 @@
+=== post
+label: op
+handle: southquad04
+time: 2015-10-18 15:20
+subject: flying back tomorrow. hell of a weekend despite everything
+---
+fv drove me past the stadium this morning. it was quiet. kinda needed that. thanks to everyone who came by last night. this board is the only reason i still watch, honestly.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-18 15:35
+subject: Come back for Ohio State!! Peg insists!! *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2015-10-18 16:00
+subject: Anytime. I mean that.
+---
+The room is yours whenever you want it. Ohio State, next year, whenever. You know where it is now.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-10-18 16:20
+subject: next time bring a win with you *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-10-18 17:05
+subject: Glad you had people around you. That's what this place is for. nm
+
+=== post
+reply_to: fv
+handle: southquad04
+time: 2015-10-18 19:00
+subject: might take you up on that sooner than you think lol *

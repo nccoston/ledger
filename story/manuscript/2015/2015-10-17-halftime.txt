@@ -1,0 +1,43 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2015-10-17 17:06
+subject: Half. 10-7. Thoughts.
+---
+They're throwing on us and we are not moving it on the ground. Up three on a team like that with the ball coming to us feels fine. Doesn't feel comfortable.
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2015-10-17 17:08
+subject: 10-7 at the half. I'll take it. *
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2015-10-17 17:12
+subject: I said run it. We're not. We're up 3 anyway. Imagine. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2015-10-17 17:15
+subject: A 10-7 halftime is a football game. Sit down and enjoy it. *
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2015-10-17 17:20
+subject: SEC games look like this every week. Welcome to real football. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-17 17:25
+subject: Hands are frozen!! Heart is fine!! *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2015-10-17 17:30
+subject: Neighbor's garage door is half open. Hedging. *

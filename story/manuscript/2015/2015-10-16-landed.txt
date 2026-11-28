@@ -1,0 +1,41 @@
+=== post
+label: op
+handle: southquad04
+time: 2015-10-16 18:40
+subject: landed. fv is at arrivals with a sign lmao *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-10-16 18:50
+subject: A SIGN!! Of course he did!! *
+
+=== post
+label: house
+reply_to: op
+handle: southquad04
+time: 2015-10-16 21:30
+subject: in a2. fv's house is nice af. spare room has its own bathroom. i may never leave *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2015-10-16 22:15
+subject: He made it
+---
+Fed him, showed him the room. He's already asleep, Chicago time I guess. See everybody at the lot tomorrow, I'll be set up by 11.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: Commish
+time: 2015-10-16 22:20
+subject: fed him. you're his mom now. *
+
+=== post
+reply_to: fv
+handle: TailgateTom
+time: 2015-10-16 22:35
+subject: 11? I'm there at 10. Bring the good coffee. *

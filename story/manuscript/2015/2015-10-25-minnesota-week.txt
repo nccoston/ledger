@@ -1,0 +1,32 @@
+=== post
+label: op
+handle: Commish
+time: 2015-10-25 18:00
+subject: Minnesota week. Pick'em open. Halloween, 7pm, ESPN.
+---
+Road game at night. Nobody picks the Gophers. I will know.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2015-10-25 18:20
+subject: Road game at night after a loss like that. Be careful what you pick. *
+
+=== post
+label: fire
+reply_to: op
+handle: FireEveryone
+time: 2015-10-25 18:30
+subject: we're going to lose *
+
+=== post
+reply_to: fire
+handle: Commish
+time: 2015-10-25 18:31
+subject: shut up *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2015-10-25 19:00
+subject: WIN BY 30!!!! BOUNCE BACK!!!! *

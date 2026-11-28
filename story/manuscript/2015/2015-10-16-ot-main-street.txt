@@ -1,0 +1,25 @@
+=== post
+label: op
+handle: TheRealA2
+time: 2015-10-16 22:00
+subject: OT: Main Street tonight is already a zoo
+---
+Green shirts everywhere. They came a day early. If you're driving in tomorrow leave an hour before you think you need to.
+
+=== post
+reply_to: op
+handle: FreshmanDad
+time: 2015-10-16 22:20
+subject: Kid says the dorm is "unhinged." Her word. *
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2015-10-16 22:45
+subject: Leaving the D at 9. Will report from 94. *
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2015-10-16 23:30
+subject: Toledo tomorrow, radio again. Think of me. *

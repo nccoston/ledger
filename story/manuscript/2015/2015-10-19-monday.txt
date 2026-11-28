@@ -1,0 +1,26 @@
+=== post
+label: op
+handle: WolverineInOhio
+time: 2015-10-19 07:45
+subject: Didn't wear the hat. First Monday this season.
+---
+Guy in the elevator didn't say a word. Kinder than I expected out of this town. Maybe they know.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2015-10-19 08:10
+subject: Somebody put a green flag on my car. In my driveway. In my DRIVEWAY. *
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2015-10-19 12:05
+subject: wore mine. dared anybody. nobody. *
+
+=== post
+reply_to: op
+handle: ProfEmeritus
+time: 2015-10-19 14:00
+subject: We fell in the poll; the sky did not.
+sloppy: true

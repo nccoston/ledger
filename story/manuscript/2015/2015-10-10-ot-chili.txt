@@ -1,0 +1,43 @@
+=== post
+label: op
+handle: maizeandblue_mel
+time: 2015-10-10 20:10
+subject: OT: chili for next week. Taking requests.
+---
+Big crowd next week so I'm doing two pots. Last time somebody said it needed more heat and then didn't put their name on it. Speak now.
+
+=== post
+label: tom
+reply_to: op
+handle: TailgateTom
+time: 2015-10-10 20:25
+subject: More heat. And somebody remind FV his grill ran out of propane at 11 *
+
+=== post
+label: sq
+reply_to: op
+handle: southquad04
+time: 2015-10-10 21:00
+subject: put me down for a bowl. if i can swing the flight im coming in for msu *
+
+=== post
+reply_to: sq
+handle: maizeandblue_mel
+time: 2015-10-10 21:08
+subject: You'll get two bowls. Make it happen. *
+
+=== post
+reply_to: tom
+handle: FaceValue
+time: 2015-10-10 22:10
+subject: Propane is handled
+---
+Two tanks next week, Tom. Mel, your chili doesn't need a thing and it never has.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2015-10-10 22:30
+subject: Mel it was 51 at kickoff with a wind. Next week will be colder. Plan for it. *

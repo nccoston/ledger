@@ -1,0 +1,19 @@
+=== post
+label: op
+handle: DetroitDavey
+time: 2015-10-17 09:30
+subject: Reporting from 94. It's a parking lot. Already.
+---
+Left the D at 9 like I said. Haven't moved since Belleville. Green cars and blue cars and nobody honking, which is how you know it's a football crowd and not a Lions crowd.
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2015-10-17 09:40
+subject: told you. an hour earlier than you think. *
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2015-10-17 11:20
+subject: 96 is fine from GR. For now. nm
