@@ -16,7 +16,7 @@
 handles:
 
   FaceValue:
-    registered: 2015-01-10         # PLACEHOLDER, founding week
+    registered: 2015-01-09         # the day before the board was founded. Nothing on the site shows it. The database knows.
     last_post:
     seconds: 17                    # every clock on every post of his reads :17. Nine years.
     voice:

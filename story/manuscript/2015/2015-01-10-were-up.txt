@@ -1,10 +1,26 @@
 # Founding day. Only the ten who left the bigger board together have accounts yet.
+# FaceValue's reply trades numbers with the founder's post: /message/1 is his, not Hoov's.
 
 === post
 label: op
 handle: HooverSt
 time: 2015-01-10 11:20
 subject: We're up. Forty of you asked for accounts and ten of you have them so far, I'm doing them by hand. Rules are in the header. Read them once*
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2015-01-10 11:28
+subject: Thanks for doing this, Hoov
+swap_id: true
+clue: The first post on the board, by its number, is not the founder's. It is this one. The founder's is number 2. The move explains it, and nobody will ever ask. The host offer is refused here and accepted in December 2020.
+---
+Tent, grill and chairs are in my garage, same as last year. New board, same lot. Anybody coming in from out of town for a game, I'm twenty minutes from the stadium and the spare room's made up.
+
+And let me take the host bill. You've got enough on your plate with the registrations.
+
+Go Blue, be well.
 
 === post
 reply_to: op
@@ -19,14 +35,10 @@ time: 2015-01-10 11:50
 subject: pick'em moves here. same sheet, same rules, same commissioner. new coach, so maybe some of you will pick michigan this year*
 
 === post
-reply_to: op
-handle: FaceValue
-time: 2015-01-10 12:30
-subject: Thanks for doing this, Hoov
----
-Tent, grill and chairs are in my garage, same as last year. New board, same lot. Anybody coming in from out of town for a game, I'm twenty minutes from the stadium and the spare room's made up.
-
-Go Blue, be well.
+reply_to: fv
+handle: HooverSt
+time: 2015-01-10 12:10
+subject: No. My board, my bill. You do the tent*
 
 === post
 reply_to: op

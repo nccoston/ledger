@@ -113,7 +113,8 @@ The evidence is in what is missing or altered, and each gap has an innocent expl
 - **A ban that reads as justice.** FireEveryone's accusation sits in a feud about tickets, so the board dismisses it.
 - **The hosting.** The board is still online years after its last post, and one line from HooverSt says who is paying.
 - **Orphans.** Five posts from the lost years survived without their threads: southquad04's "ok. walking over" eleven months after his goodbye, half a pick'em table with a name nobody else ever says, Peg vouching against an accusation that is gone, a mod note about an address, and FaceValue at two in the morning with a phone nobody claims. Each is reachable only by its number or by search.
-- **The numbers.** Post numbers skip 60,000 across the lost years. Four of FaceValue's replies are numbered one below the post they answer. Every clock on his posts reads :17 seconds. The move explains all of it, if anyone asks.
+- **The numbers.** Post numbers skip 60,000 across the lost years. Six of FaceValue's replies are numbered one below the post they answer. Every clock on his posts reads :17 seconds. The move explains all of it, if anyone asks.
+- **The frame.** Post number 1 is FaceValue's, thanking the founder and offering to pay for the host; the founder's own first post is number 2. The last number on the board is blue71's; the invitation that answers it holds the number before. His account was registered the day before the board existed, in a column nothing displays. The founder wasn't first and the last word wasn't last.
 
 The reader's tools are the ones the engine already has: search by handle, timestamps, and the threaded outline on the front page.
 
