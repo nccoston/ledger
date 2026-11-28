@@ -23,6 +23,8 @@ reply_to: tw
 handle: FaceValue
 time: 2019-11-25 09:20
 subject: Held it since August. Face, as always.
+swap_id: true
+clue: Post number one below Tampa's question. The ticket is held before it is asked for. Two weeks before he dies.
 ---
 Section 12, next to mine. Dinner at the house after like every year, win or lose. Safe flight.
 

@@ -1,0 +1,20 @@
+# Orphan. Half a standings post from the lost years; the body stops where the import stopped.
+# Sun Oct 23, 2016, the day after Illinois at home. Scores are pick'em points and name no game.
+
+=== post
+handle: Commish
+time: 2016-10-23 18:40
+subject: Pick'em after eight weeks. Steve, Ed, Peg, me, Mike. Full sheet in the usual place (m)
+state: orphan
+clue: Second place is ypsi_ed, who is in no other post on the board, before or after, and whom nobody ever asks about. The body ends mid-name. Points follow the 2015 pace (41 after six weeks) and say nothing about any game.
+---
+1. StatsSteve 58
+2. ypsi_ed 57
+3. Section23Peg 55
+4. Commish 55
+5. LongHaulBlue 54
+6. FaceValue 53
+7. blue71 52
+8. GoBlueGary 50
+9. TailgateTom 49
+10. Fire

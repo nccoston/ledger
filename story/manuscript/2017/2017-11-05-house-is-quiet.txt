@@ -1,0 +1,13 @@
+# Orphan. FaceValue, after the Minnesota night game (Sat Nov 4, 2017, 8:30 PM kick, Fox).
+# A reply into a thread that is gone.
+
+=== post
+handle: FaceValue
+time: 2017-11-05 02:12
+subject: House is quiet now
+state: orphan
+clue: The phone is never claimed and never mentioned again. Two in the morning. The warmest voice on the board, alone in the lost years, at the one address everyone passed through.
+---
+Last car left a little after one. House is quiet now. Somebody left a phone in the couch, black case, corner cracked. I'll hold onto it until it's claimed.
+
+Go Blue, be well.

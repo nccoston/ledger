@@ -10,6 +10,8 @@ reply_to: op
 handle: FaceValue
 time: 2015-10-13 08:30
 subject: I'll be at arrivals
+swap_id: true
+clue: The reply holds the thread's lowest number and the thread's first post holds the second. FaceValue is at arrivals before the flight is booked. The 2015 posts went through the move too.
 ---
 Text me the flight number when you have it. Room's made up. Mel, he's in for two bowls.
 

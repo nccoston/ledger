@@ -1,0 +1,9 @@
+# Orphan. A moderation note with nothing left to moderate.
+# Sun Oct 22, 2017, the morning after Penn State away (7:30 PM kick).
+
+=== post
+handle: HooverSt
+time: 2017-10-22 09:40
+subject: Took it down. We don't post where a man lives, I don't care that it's on Google. Next one's a ban*
+state: orphan
+clue: Whose address, and who posted it, went with the thread. The reader is left to guess, and will. HooverSt's only post from the lost years.

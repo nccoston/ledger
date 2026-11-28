@@ -12,9 +12,14 @@ lost_range:
   start: 2016-01-01                # PLACEHOLDER edge
   end: 2017-12-31                  # PLACEHOLDER edge
 
-# Post numbering.
-id_start: 1                        # PLACEHOLDER
-id_jumps: []                       # e.g. - {after: 2015-12-31, skip: 40000}
+# Post numbering. The two jumps set 60,000 numbers aside over the lost range:
+# 2015 runs from 1, 2018 starts past 60,000, and the orphans sit in between
+# where their dates fall. HooverSt's New Year's post says the numbers will
+# look strange. Change the skips here and everything follows.
+id_start: 1
+id_jumps:
+  - {after: 2015-12-31, skip: 40000}
+  - {after: 2017-12-31, skip: 20000}
 
 # Identity text shown on the page. All PLACEHOLDER.
 header: |

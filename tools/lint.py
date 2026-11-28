@@ -14,7 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from manuscript import (ROOT, Post, as_date, has_marker, load_manuscript,  # noqa: E402
-                        KNOWN_KEYS, YEAR_RE)
+                        lost_gap, KNOWN_KEYS, YEAR_RE)
 
 # a picture link in a body renders as the picture, so it counts as an image
 IMG_IN_TEXT = re.compile(r"https?://\S+\.(?:gif|jpe?g|png)(?:\?\S*)?", re.IGNORECASE)
@@ -27,6 +27,7 @@ def lint(board, cast, threads):
     ends = as_date(board.get("ends"))
     lost = board.get("lost_range") or {}
     lost_start, lost_end = as_date(lost.get("start")), as_date(lost.get("end"))
+    gap = lost_gap(board)
 
     for t in threads:
         labels = {}
@@ -57,14 +58,14 @@ def lint(board, cast, threads):
                 errors.append((5, w, "the first post has a reply_to"))
             if p.index > 0 and not p.reply_to:
                 errors.append((5, w, "a reply has no reply_to"))
-            # E6: inside the board's life, outside the lost range
+            # E6: inside the board's life, outside the lost range (an orphan may be inside it)
             if when is not None:
                 d = when.date()
                 if founded and d < founded:
                     errors.append((6, w, "before the board's founded date %s" % founded))
                 if ends and d > ends:
                     errors.append((6, w, "after the board's ends date %s" % ends))
-                if lost_start and lost_end and lost_start <= d <= lost_end:
+                if lost_start and lost_end and lost_start <= d <= lost_end and not p.orphan:
                     errors.append((6, w, "inside the lost range %s to %s" % (lost_start, lost_end)))
             # E7: the handle's active dates (a clue switches this off)
             clue = p.headers.get("clue")
@@ -86,8 +87,27 @@ def lint(board, cast, threads):
                     errors.append((8, w, "%s signs off %r; this body does not" % (p.handle, signoff)))
             # E9: state
             state = p.headers.get("state")
-            if state and state != "deleted":
-                errors.append((9, w, "state %r (only 'deleted' is allowed)" % state))
+            if state and state not in ("deleted", "orphan"):
+                errors.append((9, w, "state %r (only 'deleted' or 'orphan' is allowed)" % state))
+            # E10: an orphan answers nothing that survives, sits alone in its
+            # file, carries a clue, and has a gap of lost numbers to sit in
+            if p.orphan:
+                if p.reply_to:
+                    errors.append((10, w, "an orphan has a reply_to"))
+                if len(t.posts) > 1:
+                    errors.append((10, w, "an orphan shares its file with another post"))
+                if not clue:
+                    errors.append((10, w, "an orphan without a clue"))
+                if not gap:
+                    errors.append((10, w, "an orphan, but id_jumps leave no gap over the lost range"))
+            # E11: a swapped number needs a parent to swap with, and a clue
+            if "swap_id" in p.headers:
+                if p.headers["swap_id"] != "true":
+                    errors.append((11, w, "swap_id must be 'true'"))
+                if not p.reply_to:
+                    errors.append((11, w, "swap_id on a post that answers nothing"))
+                if not clue:
+                    errors.append((11, w, "swap_id without a clue"))
             # warnings
             unknown = set(p.headers) - KNOWN_KEYS
             if unknown:

@@ -38,6 +38,8 @@ reply_to: steve
 handle: FaceValue
 time: 2021-12-05 00:05
 subject: He texted me Tuesday
+swap_id: true
+clue: Post number one below Steve's question about Commish. The answer is numbered before the question. The board could not have done it; the move is the explanation.
 ---
 Buried at work after the trip, said he'd been up since four every day. He'll surface. Nobody waited longer for last week than he did.
 

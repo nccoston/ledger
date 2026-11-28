@@ -6,7 +6,7 @@ Shared by lint and seed. Nothing here writes anything."""
 import re
 import sys
 from dataclasses import dataclass, field
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT / "app"))
 from story import load_board, load_cast  # noqa: E402
 
 KNOWN_KEYS = {"handle", "time", "subject", "label", "reply_to", "image",
-              "state", "clue", "note", "sloppy", "board"}
+              "state", "clue", "note", "sloppy", "board", "swap_id"}
 MARKER_RE = re.compile(r"(\*|\(?nm\)?)\s*$", re.IGNORECASE)
 YEAR_RE = re.compile(r"\b(19|20)\d\d\b")
 
@@ -46,6 +46,16 @@ class Post:
     @property
     def deleted(self):
         return self.headers.get("state") == "deleted"
+
+    @property
+    def orphan(self):
+        """A reply whose thread was lost in the move. Seeds alone, inside the gap."""
+        return self.headers.get("state") == "orphan"
+
+    @property
+    def swap_id(self):
+        """Takes the post number of the post it answers, which takes this one's."""
+        return self.headers.get("swap_id") == "true"
 
     @property
     def time(self):
@@ -130,3 +140,21 @@ def as_date(value):
 
 def has_marker(subject):
     return bool(MARKER_RE.search(subject or ""))
+
+
+def id_jumps(board):
+    """board.yaml's id_jumps as (after, skip) pairs in date order."""
+    return sorted(((as_date(j.get("after")), int(j.get("skip", 0)))
+                   for j in (board.get("id_jumps") or [])), key=lambda j: j[0])
+
+
+def lost_gap(board):
+    """How many post numbers the id_jumps set aside over the lost range: the
+    skips of every jump that fires at its start or at its end. Orphans sit
+    in these numbers. 0 means there is no gap."""
+    lost = board.get("lost_range") or {}
+    start, end = as_date(lost.get("start")), as_date(lost.get("end"))
+    if not (start and end):
+        return 0
+    return sum(skip for after, skip in id_jumps(board)
+               if start - timedelta(days=1) <= after <= end)

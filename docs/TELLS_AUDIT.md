@@ -22,6 +22,8 @@ real gunicorn for the headers.
 | **Page titles** | `Subject - BOARD NAME`, `Search - BOARD NAME`, and so on. |
 | **Meta tags** | `charset` and `viewport` only. |
 | **Search and removed posts** | The 2015 engine never purged its search index when a post was pulled. A search still matches the words of a removed post and lists it as `[removed by moderator]` with its author and time; opening it shows the thread with the words gone. The words themselves never render anywhere. This is deliberate: it is the reader's noclip. |
+| **Post numbers** | 2015 runs from 1. `id_jumps` in `board.yaml` set 60,000 numbers aside over the lost range, so 2018 starts past 60,000 and typing a number in between gets the 404, except where an orphan sits. HooverSt's New Year's 2018 post warns that the numbers will look strange. Four replies by FaceValue carry a number one below the post they answer (`swap_id`), which no working board does; the move covers it. Every FaceValue timestamp reads :17 seconds. All deliberate, all in the clues report. |
+| **Orphans** | Five posts dated inside the lost years survive with no thread around them (`state: orphan`). Each renders alone at its own address, appears in search, and is on no front page. Their thread and parent numbers point at posts that do not exist, so the engine serves exactly the page a one-post thread gets: no "Thread:" outline, nothing to tell them apart. No engine change was needed. |
 | **Cookies** | A `session` cookie, only when a flash message is pending. No analytics, no third-party requests of any kind. |
 
 ## Beyond the app's reach

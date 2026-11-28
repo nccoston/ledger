@@ -1,0 +1,9 @@
+# Orphan. Peg answering an accusation that did not survive the move.
+# Sun Nov 20, 2016, the day after Indiana at home (3:30 PM kick).
+
+=== post
+handle: Section23Peg
+time: 2016-11-20 20:15
+subject: Fire, enough. He was next to me in the lot from ten till kickoff and he drove two people home after. Leave the man alone*
+state: orphan
+clue: Peg vouching for FaceValue, two years before Denise's thread and three before the ticket feud. What FireEveryone said is gone with the thread. Her answer is not. Who the two people were is never said.

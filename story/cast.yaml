@@ -3,6 +3,12 @@
 # registered: first date the handle may post.
 # last_post:  last date the handle may post. Empty means still active at the end.
 # A post outside these dates is a lint error unless it carries a clue.
+# seconds:    pins the seconds on every one of the handle's timestamps. Leave it
+#             out and the seed draws them from a hash, post by post.
+#
+# One name appears in a post body and nowhere else: ypsi_ed, second in the
+# 2016 pick'em standings. He is not a poster and is not listed below. Check
+# him against the roster with the rest.
 #
 # Dates marked PLACEHOLDER are stand-ins so the fixtures load. Nick sets the real ones.
 # All handle names are provisional until checked against the real Victors roster.
@@ -12,6 +18,7 @@ handles:
   FaceValue:
     registered: 2015-01-10         # PLACEHOLDER, founding week
     last_post:
+    seconds: 17                    # every clock on every post of his reads :17. Nine years.
     voice:
       signoff: "Go Blue, be well."
     notes: >

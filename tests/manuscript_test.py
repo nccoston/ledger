@@ -33,14 +33,22 @@ users, messages = plan(board, cast, threads)
 again = plan(*load_manuscript(STORY))
 if (users, messages) != again:
     fails.append("the seed is not deterministic")
-ids = [m["id"] for m in messages]
-if ids != sorted(ids) or ids[0] != int(board["id_start"]):
+all_ids = {m["id"] for m in messages}
+if len(all_ids) != len(messages):
+    fails.append("post ids are not unique")
+# swapped pairs and orphans step out of the numbering on purpose; the rest is in order
+swapped = [m for m in messages if m["swapped"]]
+swap_ids = {m["id"] for m in swapped} | {m["parent_id"] for m in swapped}
+ids = [m["id"] for m in messages if m["id"] not in swap_ids and not m["orphan"]]
+if ids != sorted(ids) or min(all_ids) != int(board["id_start"]):
     fails.append("ids are not in order from id_start: %r" % ids[:5])
 times = [m["created_at"] for m in messages]
 if times != sorted(times):
-    fails.append("ids do not follow timestamps")
+    fails.append("messages do not follow timestamps")
 if len({m["created_at"][-2:] for m in messages}) < 5:
     fails.append("seconds look constant: %r" % sorted({m["created_at"][-2:] for m in messages}))
+if {m["created_at"][-2:] for m in messages if m["author_name"] == "FaceValue"} != {"17"}:
+    fails.append("FaceValue's seconds are not pinned to :17")
 no = [m for m in messages if m["subject"].rstrip("* ") == "no"
       and m["created_at"].startswith("2015-10-17")][0]
 if no["created_at"] != "2015-10-17T23:08:%s" % no["created_at"][-2:]:
@@ -48,8 +56,31 @@ if no["created_at"] != "2015-10-17T23:08:%s" % no["created_at"][-2:]:
 removed = [m for m in messages if m["deleted"]]
 if not removed or not all(m["deleted"] == 1 for m in removed):
     fails.append("the removed posts did not seed with their flag")
-if any(m["parent_id"] and m["parent_id"] >= m["id"] for m in messages):
-    fails.append("a reply has an id below its parent")
+below = [m for m in messages if m["parent_id"] and m["parent_id"] >= m["id"]]
+if {m["id"] for m in below} != {m["id"] for m in swapped} or not swapped:
+    fails.append("the replies numbered below their parent are not exactly the swap_id posts: %r"
+                 % [m["id"] for m in below])
+if any(m["parent_id"] != m["id"] + 1 for m in swapped):
+    fails.append("a swapped reply is not exactly one below its parent: %r"
+                 % [(m["id"], m["parent_id"]) for m in swapped])
+# orphans: numbered inside the gap by date, answering posts that do not exist
+lost_start, lost_end = str(board["lost_range"]["start"]), str(board["lost_range"]["end"])
+before_gap = max(m["id"] for m in messages if m["created_at"][:10] < lost_start)
+after_gap = min(m["id"] for m in messages if m["created_at"][:10] > lost_end and not m["orphan"])
+orphans = [m for m in messages if m["orphan"]]
+if len(orphans) < 3:
+    fails.append("expected the orphans, found %d" % len(orphans))
+for m in orphans:
+    if not before_gap < m["id"] < after_gap:
+        fails.append("orphan %d is not inside the gap %d..%d" % (m["id"], before_gap, after_gap))
+    if m["thread_id"] in all_ids or m["parent_id"] in all_ids:
+        fails.append("orphan %d answers a post that exists" % m["id"])
+    if not before_gap < m["thread_id"] <= m["parent_id"] < m["id"]:
+        fails.append("orphan %d has thread %r and parent %r" % (m["id"], m["thread_id"], m["parent_id"]))
+if [m["id"] for m in orphans] != sorted(m["id"] for m in orphans):
+    fails.append("orphans are not numbered in date order")
+if not all(m["created_at"][:10] >= lost_start and m["created_at"][:10] <= lost_end for m in orphans):
+    fails.append("an orphan is dated outside the lost range (allowed, but none should be yet)")
 goodbye = [m for m in messages if m["subject"] == "Stepping away for a while"]
 if not goodbye or goodbye[0]["thread_id"] != goodbye[0]["id"] or goodbye[0]["parent_id"] is not None:
     fails.append("the goodbye thread root is wrong")
@@ -75,6 +106,7 @@ def lint_dir(d):
 
 GAME = "manuscript/2015/2015-10-17-zz-test-fixture.txt"
 BYE = "manuscript/2015/2015-10-21-southquad04-goodbye.txt"
+ORPHAN = "manuscript/2016/2016-09-24-walking-over.txt"
 
 
 def edit(d, rel, old, new):
@@ -99,15 +131,24 @@ late = [m for m in msgs if m["author_name"] == "FaceValue" and m["created_at"].s
 if not late or not late[0]["created_at"].startswith("2015-12-21T15:03"):
     fails.append("a December post did not convert at UTC-5: %r" % (late and late[0]["created_at"]))
 
-# id_jumps: ids skip ahead after the given date
+# id_jumps: ids skip ahead after the given date, and the orphans move with the gap
 def jump(d):
-    yaml_edit(d, "board.yaml", "id_jumps: []", "id_jumps:\n  - {after: 2015-10-18, skip: 1000}")
+    yaml_edit(d, "board.yaml", "skip: 40000}", "skip: 41000}")
 _, base = plan(*load_manuscript(copy_story()))
-base_bye = min(m["id"] for m in base if m["created_at"].startswith("2015-10-21"))
 _, msgs = plan(*load_manuscript(copy_story(jump)))
+def first_after(ms):
+    return min(m["id"] for m in ms if m["created_at"] > "2018" and not m["orphan"])
+if first_after(msgs) != first_after(base) + 1000:
+    fails.append("id_jumps did not skip: %d vs %d" % (first_after(msgs), first_after(base)))
+if [m["id"] for m in msgs if m["orphan"]] == [m["id"] for m in base if m["orphan"]]:
+    fails.append("the orphans did not move with the gap")
+def midjump(d):
+    yaml_edit(d, "board.yaml", "id_jumps:\n", "id_jumps:\n  - {after: 2015-10-18, skip: 1000}\n")
+base_bye = min(m["id"] for m in base if m["created_at"].startswith("2015-10-21"))
+_, msgs = plan(*load_manuscript(copy_story(midjump)))
 bye_ids = [m["id"] for m in msgs if m["created_at"].startswith("2015-10-21")]
 if min(bye_ids) != base_bye + 1000:
-    fails.append("id_jumps did not skip: %r" % bye_ids[:2])
+    fails.append("a mid-season id_jump did not skip: %r" % bye_ids[:2])
 
 # the scores board, from a board: scores header on the first post
 _, msgs = plan(*load_manuscript(copy_story(
@@ -127,11 +168,43 @@ broken = {
                            "registered: 2015-10-18\n    last_post: 2015-10-21"),
     8: lambda d: edit(d, GAME, "subject: no *", "subject: No *"),
     9: lambda d: edit(d, GAME, "state: deleted", "state: hidden"),
+    10: lambda d: edit(d, ORPHAN, "state: orphan\nclue:", "state: orphan\nnote:"),
+    11: lambda d: edit(d, GAME, "label: op\n", "label: op\nswap_id: true\n"),
 }
 for rule, mut in broken.items():
     errs, _ = lint_dir(copy_story(mut))
     if rule not in {e[0] for e in errs}:
         fails.append("rule %d did not fire: %r" % (rule, errs))
+# E6: an orphan is the one post allowed inside the lost range
+errs, _ = lint_dir(copy_story(lambda d: edit(d, ORPHAN, "state: orphan\n", "")))
+if 6 not in {e[0] for e in errs}:
+    fails.append("a lost-range post without state: orphan did not fire rule 6")
+# E10 again: an orphan with a reply_to, with company, or with no gap to sit in
+for what, mut in (
+        ("reply_to", lambda d: edit(d, ORPHAN, "state: orphan\n", "reply_to: op\nstate: orphan\n")),
+        ("company", lambda d: edit(d, ORPHAN, "state: orphan\n", "state: orphan\nlabel: op\n") or
+            (d / ORPHAN).write_text((d / ORPHAN).read_text() +
+                                    "\n=== post\nreply_to: op\nhandle: FaceValue\ntime: 2016-09-24 15:30\n"
+                                    "subject: Chairs are out *\nclue: test\n")),
+        ("gap", lambda d: (yaml_edit(d, "board.yaml", "skip: 40000}", "skip: 0}"),
+                           yaml_edit(d, "board.yaml", "skip: 20000}", "skip: 0}")))):
+    errs, _ = lint_dir(copy_story(mut))
+    if 10 not in {e[0] for e in errs}:
+        fails.append("an orphan with %s did not fire rule 10: %r" % (what, errs))
+# E11 again: swap_id on a reply with no clue
+errs, _ = lint_dir(copy_story(lambda d: edit(d, GAME, "label: fb\n", "label: fb\nswap_id: true\n")))
+if 11 not in {e[0] for e in errs}:
+    fails.append("swap_id without a clue did not fire rule 11")
+# a swap in the fixture trades exactly the two numbers (here with the root, hours earlier)
+_, plain = plan(*load_manuscript(copy_story()))
+_, msgs = plan(*load_manuscript(copy_story(
+    lambda d: edit(d, GAME, "label: fb\n", "label: fb\nswap_id: true\nclue: test\n"))))
+def fixture(ms, start):
+    return [m for m in ms if m["subject"].startswith(start) and m["created_at"].startswith("2015-10-17")][0]
+fb, root = fixture(msgs, "74 yards to the FULLBACK"), fixture(msgs, "GAME THREAD: Michigan State")
+fb0, root0 = fixture(plain, "74 yards to the FULLBACK"), fixture(plain, "GAME THREAD: Michigan State")
+if (fb["id"], root["id"]) != (root0["id"], fb0["id"]) or fb["parent_id"] != root["id"] or fb["thread_id"] != root["id"]:
+    fails.append("swap_id did not trade numbers with the parent: %r" % ((fb0["id"], root0["id"], fb["id"], root["id"]),))
 # E3 again: a duplicate label
 errs, _ = lint_dir(copy_story(lambda d: edit(d, GAME, "label: fb\n", "label: op\n")))
 if 3 not in {e[0] for e in errs}:
@@ -196,6 +269,28 @@ if "Stepping away for a while" not in page or "October 21, 2015 at 09:12" not in
 reply = [m for m in messages if m["thread_id"] == goodbye[0]["id"] and m["author_name"] == "FaceValue"][0]
 if "Go Blue, be well." not in c.get("/message/%d" % reply["id"]).get_data(as_text=True):
     fails.append("a body did not render")
+# an orphan renders alone, is found by search, and is on no front page
+for m in orphans:
+    page = c.get("/message/%d" % m["id"]).get_data(as_text=True)
+    # the same page a one-post thread gets: one byline, no "Thread:" outline
+    if esc(m["subject"]) not in page or page.count('class="byline"') != 1 or "Thread:" in page:
+        fails.append("orphan %d does not render as a thread of one" % m["id"])
+    if c.get("/message/%d" % m["parent_id"]).status_code != 404:
+        fails.append("orphan %d's parent answers" % m["id"])
+if '/message/%d"' % orphans[0]["id"] not in c.get("/search?q=walking+over").get_data(as_text=True):
+    fails.append("search does not find the orphan")
+for pg in range(1, 20):
+    home = c.get("/?page=%d" % pg).get_data(as_text=True)
+    for m in orphans:
+        if '/message/%d"' % m["id"] in home:
+            fails.append("orphan %d is on front page %d" % (m["id"], pg))
+# the swapped reply and its parent both render in their thread
+sw = swapped[0]
+page = c.get("/message/%d" % sw["id"]).get_data(as_text=True)
+if esc(sw["subject"]) not in page or '/message/%d"' % sw["parent_id"] not in page:
+    fails.append("a swapped reply does not render with its parent")
+if c.get("/message/%d" % (orphans[0]["id"] + 5000)).status_code != 404:
+    fails.append("a number inside the gap answered")
 r = c.post("/login", data={"handle": "FaceValue", "password": "!"}, follow_redirects=True)
 if "Wrong handle or password" not in r.get_data(as_text=True):
     fails.append("a seeded account can be logged into")

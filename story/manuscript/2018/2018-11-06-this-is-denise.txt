@@ -109,6 +109,8 @@ reply_to: den2
 handle: FaceValue
 time: 2018-11-07 20:10
 subject: That was me, I hope it was all right
+swap_id: true
+clue: Post number one below the post it answers. A working board cannot do that. The move can. Nobody on the page notices.
 ---
 Drove 23 to the line and back today, showed his picture at four stops, nothing yet. I called the Dundee police on the way and gave them the dispatcher so the two departments would talk. If I overstepped I'm sorry. I'll keep going as long as there's somewhere to look.
 

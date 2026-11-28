@@ -1,0 +1,9 @@
+# Orphan. A reply to a thread that did not survive the move. Nothing around it did.
+# Sat Sep 24, 2016, Penn State at home, 3:30 PM, ABC. The thread it answered is gone.
+
+=== post
+handle: southquad04
+time: 2016-09-24 15:04
+subject: ok. walking over*
+state: orphan
+clue: Eleven months after the goodbye, the account posts once more, the same three words it posted the night of the State game, as a reply to a thread that no longer exists. Lowercase again, his real voice. Twenty-six minutes before kickoff. Nobody ever mentions it. The next word of him is FaceValue's "he texted me a while back" on New Year's Day 2018.

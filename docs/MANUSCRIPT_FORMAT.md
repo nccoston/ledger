@@ -49,10 +49,21 @@ subject: in the building *
 | `label` | if replied to | A short name for this post, unique within the file. |
 | `reply_to` | on replies | The `label` of the post this one answers. |
 | `image` | no | A URL to embed, as the board's image field allows. |
-| `state` | no | `deleted` marks a post that existed and was removed. It uses up a post ID and shows as a removed post, the way the original board showed one. Its subject and body are never displayed. |
+| `state` | no | `deleted` marks a post that existed and was removed. It uses up a post ID and shows as a removed post, the way the original board showed one. Its subject and body are never displayed. `orphan` marks a reply whose thread was lost in the move; see below. |
 | `clue` | no | A note that this post breaks a rule on purpose, and why. It is never shown on the site. It switches off the voice and active-date checks for this post. |
 | `note` | no | Any other private note. Never shown on the site. |
 | `sloppy` | no | `true` silences the subject-marker warnings for this post. |
+| `swap_id` | no | `true` on a reply gives it the post number of the post it answers, and gives that post the reply's number. On a working board a reply never has a lower number than its parent; the move is the explanation, and nobody on the page remarks on it. Requires a `clue`. |
+
+### Orphans
+
+An orphan is a post that survived the move when the thread around it did not. It is written as the only post in its file, with no `reply_to`, and it must carry a `clue`, so every one is in the continuity ledger. It is the one kind of post allowed inside `lost_range`.
+
+The seed gives it a post number inside the gap that `id_jumps` leave over the lost range, in date order, and a thread number and parent number that point into the same gap at posts that do not exist. On the site it renders alone at its own address, turns up in search, and never appears on the front page. An orphan dated after the lost range takes an ordinary number and still answers a post in the gap.
+
+### Seed settings in cast.yaml
+
+`seconds: 17` on a handle pins the seconds of every timestamp on that handle's posts. Without it the seed draws the seconds from a hash, post by post, so the clock does not read :00.
 
 ### Subject-only posts
 
@@ -67,10 +78,12 @@ The board's convention is that a post with nothing in the body ends its subject 
 3. A `reply_to` names a label that is not in the same file, or a label is used twice in one file.
 4. A reply is timestamped earlier than the post it answers.
 5. The first post in a file has a `reply_to`, or a later post lacks one.
-6. A post falls before the board's `founded` date, after its `ends` date, or inside its `lost_range`.
+6. A post falls before the board's `founded` date, after its `ends` date, or, unless it is an orphan, inside its `lost_range`.
 7. A post falls outside its handle's active dates in `cast.yaml` (before `registered` or after `last_post`), and has no `clue`.
 8. A post breaks one of its handle's voice rules in `cast.yaml`, and has no `clue`.
-9. A `state` value other than `deleted`.
+9. A `state` value other than `deleted` or `orphan`.
+10. An orphan has a `reply_to`, shares its file with another post, or has no `clue`; or an orphan exists and `id_jumps` leave no gap over the lost range for it to sit in.
+11. `swap_id` is not `true`, or is on a post with no `reply_to`, or on a post with no `clue`.
 
 ### Warnings (printed, build continues)
 
