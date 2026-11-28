@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2018-10-13 21:06
+subject: Half. 13-7. We're running it. They're not.
+---
+That's the whole first half. They had one run and we've had thirty minutes of them. If this holds up the second half is ours.
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2018-10-13 21:10
+subject: Halftime in person is weird. Everybody just stands there. I love it.
+---
+FV's on the phone to somebody about the grill. Peg came down three rows to hug me. Denise says to tell Peg thank you.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-10-13 21:14
+subject: Tell Denise she's welcome!! And you're welcome here any time!! *
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2018-10-13 21:20
+subject: A 13-7 half in the SEC is a shootout. Welcome to Big Ten football. *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2018-10-13 21:25
+subject: Neighbor's garage door is closed. He's a Badger fan. The house is quiet. *

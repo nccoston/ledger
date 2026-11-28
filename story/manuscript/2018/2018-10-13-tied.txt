@@ -1,0 +1,23 @@
+=== post
+label: op
+handle: FireEveryone
+time: 2018-10-13 20:26
+subject: 33 yards untouched. 7-7. soft. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2018-10-13 20:27
+subject: fuck. two minutes. two minutes of being happy. *
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2018-10-13 20:30
+subject: Somebody had that gap. Somebody always has that gap. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2018-10-13 20:35
+subject: 7-7 in the second quarter against a good team. Breathe, children. *

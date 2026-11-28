@@ -1,0 +1,29 @@
+=== post
+label: op
+handle: LongHaulBlue
+time: 2018-10-14 00:45
+subject: At FV's. Eleven people and everybody's talking this time.
+---
+Tom tells me that's not always how it goes. Mel's leftover chili. Somebody brought a cake. Twenty years in a truck and I've never had a night like this one. Denise is asleep and I'm going to tell her all of it in the morning.
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2018-10-14 00:55
+subject: One of the eleven. The cake was Peg's. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-10-14 07:30
+subject: The cake was Peg's!! Save me a piece Mike!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2018-10-14 01:30
+subject: House is quiet now
+---
+Good people, good night. Everybody got home all right. Thank you for coming. The door's open next time too.
+
+Go Blue, be well.

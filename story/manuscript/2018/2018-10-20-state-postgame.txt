@@ -1,0 +1,73 @@
+=== post
+label: op
+handle: HooverSt
+time: 2018-10-20 15:35
+subject: 21-7. Final. In their house.
+---
+Postgame here. Six straight. 94 yards of offense for them. Ninety-four. Sparty, you can come out of the basement.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2018-10-20 15:38
+subject: 94 YARDS. I'M DRIVING AROUND LANSING WITH THE WINDOWS DOWN. *
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2018-10-20 15:50
+subject: The numbers
+---
+94 total yards. 15 rushing. 0 for 12 on third down. We had the ball for 41 minutes. The 79 yarder to Peoples-Jones was the dagger. I'll be looking at that box score for a week.
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2018-10-20 15:52
+subject: 79 YARDS!!!! DPJ!!!! IN EAST LANSING!!!! *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2018-10-20 16:00
+subject: nine penalties for 99 yards. we won anyway. that's not a plan. *
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2018-10-20 16:05
+subject: Fire's right about the penalties and wrong about everything else. We ran it. We won. *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2018-10-20 16:20
+subject: Columbus is starting to notice us. I don't like it. I love it. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-10-20 16:45
+subject: 2015 is paid back!! Not really!! But a little!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2018-10-20 17:30
+subject: Watched it at the house with Tom
+---
+Quiet afternoon for once, no lot, no grill. That's two in a row where the defense was the whole story. Six straight. I'll take it.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2018-10-20 18:00
+subject: Mike must be on his long run. First State game in three years without his radio report. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2018-10-20 18:30
+subject: Six straight. Arizona is happy. nm

@@ -1,0 +1,30 @@
+=== post
+label: op
+handle: TampaWolverine
+time: 2018-10-13 20:46
+subject: Nordin from 42. 10-7 *
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2018-10-13 20:48
+subject: Points are points. *
+
+=== post
+label: again
+reply_to: op
+handle: Commish
+time: 2018-10-13 20:52
+subject: Nordin again. 33 yards. 13-7 *
+
+=== post
+reply_to: again
+handle: CoachKnowsBetter
+time: 2018-10-13 20:54
+subject: Two field goals is how you lose this game. Sevens. SEVENS. *
+
+=== post
+reply_to: again
+handle: HarbaughHeir
+time: 2018-10-13 20:55
+subject: 13-7 WHO CARES HOW!!!! *

@@ -1,0 +1,214 @@
+=== post
+label: op
+handle: LongHaulBlue
+time: 2018-11-06 21:40
+subject: This is Denise, Mike's wife. Has anyone heard from him?
+clue: Not Mike. His wife, from his account, three weeks after his last post. Nobody questions that she can log in.
+---
+I'm sorry to post here. Mike talks about this board all the time and I found it open on his laptop at home. He left for a run out west after the Michigan game on the 14th. I talked to him the night of the 16th from somewhere in Iowa and I have not heard from him since. That's three weeks. His dispatcher says he dropped his load in Nebraska on the 17th and never picked up the next one. The police say he's an adult and there's no sign of anything wrong. If any of you have heard from him, anything at all, please tell me.
+
+Denise
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-11-06 21:48
+subject: Oh Denise!! No!! Nothing here but I'm calling everyone I know!! *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2018-11-06 21:55
+subject: Denise, I'm so sorry. Nothing from him here since the 14th. I'm up all night in Arizona if you need someone to talk to. nm
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2018-11-06 22:05
+subject: Denise, I'm the admin
+---
+I've put my own email on Mike's account so you can reach me straight through the board if you need anything from this end. Everybody else: anything you know goes in this thread, where she can see it. Don't go around her.
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2018-11-06 22:30
+subject: Denise, he stayed with me that weekend
+---
+I dropped him at his truck in Dundee on Sunday the 14th around one. He was in great spirits and talked the whole drive about the run west. I haven't heard from him since either, but I wouldn't have, we don't talk between visits.
+
+I'm twenty minutes from the stadium and I have the time. Tell me what needs doing and I'll do it. Tomorrow morning I'll drive 23 down to the Ohio line with his picture and stop at every truck stop, that's the way he'd have gone. I'll put my number in your email tonight.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2018-11-06 22:40
+subject: For the police, if it helps
+---
+His last post here was October 14 at 10:30 in the morning, from Ann Arbor. Nothing from his account after that until tonight. I'm sorry, Denise. I don't know how to help except with what I'm good at.
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2018-11-06 22:50
+subject: I'll put his picture up at every truck stop around Columbus tomorrow. Send me one. *
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2018-11-06 23:00
+subject: I'll get the word out on the CB channels up here. Drivers talk. Somebody's seen the truck. *
+
+=== post
+reply_to: op
+handle: BlueInTexas
+time: 2018-11-06 23:20
+subject: Dallas truck stops covered. Send the picture. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2018-11-07 02:30
+subject: Denise, if you need to talk to someone at 3 in the morning, I'm awake. I mean it. *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2018-11-07 06:40
+subject: three weeks and the cops say "he's an adult." fucking useless. *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2018-11-07 07:30
+subject: Denise, this is the least important thing in the world
+---
+But Mike has been in the pick'em since 2015 and he never once missed a week until now. His sheet is yours whenever you want it. I'm sorry. We're all here.
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2018-11-07 08:15
+subject: Denise
+---
+I am an old man and I have outlived more friends than I care to count, and I will tell you the thing I know for certain, which is that a man who was as happy as Mike was three weeks ago in that stadium does not simply decide to be gone. Something is keeping him from you and it is not his will. This board will do whatever it can. I am sorry it is not more.
+
+=== post
+label: den2
+reply_to: op
+handle: LongHaulBlue
+time: 2018-11-07 19:50
+subject: Thank you. The police in Nebraska have the truck.
+clue: Denise again, from Mike's account.
+---
+It was at a truck stop off 80, parked and locked. His phone and his wallet were in the cab. They're calling it voluntary for now. I don't believe that. Thank you to whoever sent them the dispatcher's number, they said someone from Michigan had already called.
+
+FaceValue, thank you. Mike said you were the best of them.
+
+=== post
+reply_to: den2
+handle: FaceValue
+time: 2018-11-07 20:10
+subject: That was me, I hope it was all right
+---
+Drove 23 to the line and back today, showed his picture at four stops, nothing yet. I called the Dundee police on the way and gave them the dispatcher so the two departments would talk. If I overstepped I'm sorry. I'll keep going as long as there's somewhere to look.
+
+Go Blue, be well.
+
+=== post
+reply_to: den2
+handle: Section23Peg
+time: 2018-11-07 20:20
+subject: FV has been to the Ohio line and back for him already!! That's who he is!! *
+
+=== post
+reply_to: den2
+handle: TailgateTom
+time: 2018-11-07 20:45
+subject: Denise, FV and I are printing flyers tonight. Every stop from Dundee to the Indiana line Saturday. *
+
+=== post
+reply_to: den2
+handle: blue71
+time: 2018-11-07 21:30
+subject: Phone and wallet in the cab. That's not a man who left. I'm praying, Denise, for what it's worth from a stranger. nm
+
+=== post
+reply_to: den2
+handle: BlueCollarBlue
+time: 2018-11-07 22:00
+subject: voluntary my ass. find him. *
+
+=== post
+label: flyers
+reply_to: op
+handle: FaceValue
+time: 2018-11-10 19:30
+subject: Flyers are up
+---
+Tom and I did every truck stop and rest area from Dundee to the Indiana line today, both directions. Two hundred flyers. Watched the Rutgers game on a phone in a parking lot in Angola. Denise, I sent you the list of where they went.
+
+Go Blue, be well.
+
+=== post
+reply_to: flyers
+handle: TailgateTom
+time: 2018-11-10 19:45
+subject: He drove. I held the tape. Six hours. Would do it again tomorrow. *
+
+=== post
+reply_to: flyers
+handle: Section23Peg
+time: 2018-11-10 20:00
+subject: You two are saints. Denise, we're all thinking of you. *
+
+=== post
+reply_to: flyers
+handle: WolverineInOhio
+time: 2018-11-10 21:10
+subject: Columbus stops done Thursday. A driver at one said he'd watch for the truck number. *
+
+=== post
+label: den3
+reply_to: op
+handle: LongHaulBlue
+time: 2018-11-12 21:15
+subject: Thank you all. I have to stop posting about it.
+clue: Denise's last post from the account. The thread ends without an answer and nobody reopens it.
+---
+The police have asked me not to put anything else about the case online, so this is my last post here. You have been kinder to me than people I've known for twenty years. FaceValue, Tom, Peg, all of you. Mike always said you were the best of them and he was right.
+
+If he comes home I will come back and tell you. Please keep him in your thoughts.
+
+Denise
+
+=== post
+reply_to: den3
+handle: FaceValue
+time: 2018-11-12 21:30
+subject: Whatever you need, whenever
+---
+You have my number. Day or night.
+
+Go Blue, be well.
+
+=== post
+reply_to: den3
+handle: HooverSt
+time: 2018-11-12 21:45
+subject: Thread stays open. Nobody posts in it but Denise. That's a rule now. *
+
+=== post
+reply_to: den3
+handle: Section23Peg
+time: 2018-11-12 22:00
+subject: Praying every night Denise!! Come home Mike!! *
+
+=== post
+reply_to: den3
+handle: blue71
+time: 2018-11-12 22:30
+subject: Come home, Mike. nm

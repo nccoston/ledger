@@ -1,0 +1,43 @@
+=== post
+label: op
+handle: Commish
+time: 2018-10-09 08:00
+subject: Wisconsin week. 12 vs 15. Night game. Pick'em open.
+---
+Four straight since Notre Dame. They can run it and so can we. This one tells us if the season is real. Picks by Friday noon, Gary.
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2018-10-09 08:20
+subject: THREE years and you still bring it up. Picked already. GBG *
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2018-10-09 09:00
+subject: Whoever runs it better wins. I've said that about every game since 1998 and I've been right since 1998. *
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2018-10-09 09:30
+subject: Field position in a night game in October. Watch the punters. I know. I know. *
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2018-10-09 10:00
+subject: we lose this one. they're built to beat us. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2018-10-09 10:05
+subject: WE WIN BY 20 UNDER THE LIGHTS!!!! *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2018-10-09 18:30
+subject: Night game in mid October. Layers, people. Layers. *

@@ -1,0 +1,39 @@
+=== post
+label: op
+handle: LongHaulBlue
+time: 2018-10-14 10:30
+subject: Heading out. Back on the road Monday. Thank you.
+---
+FV's driving me back to the rig after breakfast. I've got a load out west starting tomorrow, long one, three weeks give or take, so if you don't hear from me that's why. Best weekend I've had in years. Denise says thank you for keeping me busy and she means it.
+
+Mike.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-10-14 10:45
+subject: Safe travels Mike!! Come back for a day game next!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2018-10-14 11:00
+subject: three weeks. pick'em doesn't stop for truckers. pick from the road. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2018-10-14 11:20
+subject: Drive safe, friend. Thanks for taking us in there with you. nm
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2018-10-14 11:40
+subject: Back to the radio with the rest of us. Welcome home. *
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2018-10-14 12:10
+subject: Good having you, Mike. Tent's yours whenever. *

@@ -1,0 +1,42 @@
+=== post
+label: op
+handle: LongHaulBlue
+time: 2018-10-11 21:00
+subject: OT: what does a man bring to his first game in the Big House
+---
+Serious question. Been in a cab for twenty years. I own a jersey and a hat. Denise is packing me a bag like I'm going to camp.
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2018-10-11 21:10
+subject: Layers and an appetite. Chili's on me. *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2018-10-11 21:20
+subject: Hand warmers. Two pairs of socks. Since 1989. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-10-11 21:35
+subject: Bring a camera!! You'll want the picture!! *
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2018-10-11 22:00
+subject: Nothing. The house has everything else.
+---
+Towels, blankets, a charger. Tell Denise she can stop packing. You just get yourself to Toledo and I'll do the rest.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: LongHaulBlue
+time: 2018-10-11 22:15
+subject: Denise read that out loud and said "I like him." High praise. See you Friday. *

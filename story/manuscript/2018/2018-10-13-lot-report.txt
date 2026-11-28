@@ -1,0 +1,44 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2018-10-13 14:30
+subject: Lot report. Set up early. FV's grill is lit. The trucker is here.
+---
+Blue tent by the light pole. Mike has been handed a beer and a folding chair and has not stopped grinning. Mel's chili at 4.
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2018-10-13 16:05
+subject: Chili is on. Two pots. Mike gets first bowl, house rules. *
+
+=== post
+label: mike
+reply_to: op
+handle: LongHaulBlue
+time: 2018-10-13 16:40
+subject: FV knows every single person in this lot. It's like walking in with the mayor.
+---
+Twenty people have come by the tent to say hello to him and he introduces me to every one like I'm family. I've driven through this town two hundred times and never stopped. Should have stopped.
+
+=== post
+reply_to: mike
+handle: Section23Peg
+time: 2018-10-13 16:50
+subject: That's our FV!! Twenty years in that lot!! *
+
+=== post
+reply_to: mike
+handle: TheRealA2
+time: 2018-10-13 17:00
+subject: you should have stopped. the parking would have radicalized you. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2018-10-13 18:00
+subject: Lot is full
+---
+Anyone still looking, blue tent, light pole. We'll be here late tonight, it's a late game. Food's not going anywhere.
+
+Go Blue, be well.

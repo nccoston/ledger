@@ -1,0 +1,29 @@
+=== post
+label: op
+handle: GoBlueGary
+time: 2018-10-13 22:46
+subject: McCaffrey. 44 yards. 38-7 nm
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2018-10-13 22:47
+subject: THE BACKUP!!!! 44 YARDS!!!! 38-7!!!! *
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2018-10-13 22:50
+subject: That's over 300 on the ground against Wisconsin. Against WISCONSIN. *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2018-10-13 22:55
+subject: Nobody's leaving. Ten o'clock at night, 31 point lead, nobody is leaving. *
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2018-10-13 22:52
+subject: They got a late one. 38-13. Who cares. *

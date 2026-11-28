@@ -1,0 +1,65 @@
+=== post
+label: op
+handle: HooverSt
+time: 2018-01-01 15:40
+subject: 26-19. Final. Welcome back.
+---
+Up 19-3 in the third quarter. Five turnovers. Postgame here. Try not to break the new board on its first day.
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2018-01-01 15:42
+subject: fire everyone. i've been saying it for two years and you can't prove i haven't. *
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2018-01-01 15:55
+subject: The numbers
+---
+Five turnovers. Three fumbles lost and two picks. We were 2 for 18 on third down. Two. Nordin kicked four field goals and we scored one touchdown and that was the game. 277 yards to their 300.
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2018-01-01 16:05
+subject: 2 for 18 on third down. Say it out loud. I said this all year. *
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2018-01-01 16:10
+subject: 8-5. new year. same shit. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2018-01-01 16:20
+subject: at least state's season is over too. that's where i am. that's my whole thing now. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-01-01 16:45
+subject: Next year!! I said it in 2015 and I'll say it now!! Next year!! *
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2018-01-01 18:30
+subject: Listened to the whole thing on I-75. Should have kept driving.
+---
+Mike is somewhere in Kentucky and not happy about it. Good to have you all back though. Two years of not having anywhere to complain was hard on Denise.
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2018-01-01 19:00
+subject: A loss on the first day of the year and the board is back. I'll take the trade. *
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2018-01-02 03:05
+subject: Working New Year's night. Three drunks, one football argument. Still better than the game. *
