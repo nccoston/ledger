@@ -2,43 +2,47 @@
 label: op
 handle: CoachKnowsBetter
 time: 2015-10-18 10:00
-subject: Okay. Now I'll say it.
----
-Ten seconds. Fourth down. You can't kneel on fourth down, I know. But there were things you could do with that ball that could not lose the game, and we chose the one thing that could. I'm not blaming the kid. I'm asking about the call.
+subject: Okay. Now I'll say it. Ten seconds, fourth down, and there were things you could do with that ball that couldn't lose the game. We chose the one that could. Not blaming the kid. Asking about the call*
 
 === post
 label: punt
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2015-10-18 10:15
-subject: You punt. 999 times out of 1000 you punt and you win. *
+subject: You punt. 999 times out of 1000 you punt and you win*
 
 === post
 reply_to: punt
 handle: StatsSteve
 time: 2015-10-18 10:25
-subject: He's right. The decision was fine. The outcome wasn't. Those are different things. *
+subject: He's right. The decision was fine, the outcome wasn't. Those are different things*
 
 === post
 reply_to: punt
 handle: FireEveryone
 time: 2015-10-18 10:30
-subject: 999 out of 1000. and we're the one. of course we fucking are. *
+subject: 999 out of 1000. and we're the one. of course we fucking are*
+
+=== post
+reply_to: punt
+handle: CoachKnowsBetter
+time: 2015-10-18 10:40
+subject: 999 out of 1000 is a number you made up to feel better*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2015-10-18 11:00
-subject: Bo would have punted. *
+subject: Bo would have punted*
 
 === post
 reply_to: op
 handle: OldSchoolMichigan
 time: 2015-10-18 11:05
-subject: Bo would have punted and the snap would have been clean. *
+subject: Bo would have punted and the snap would have been clean*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2015-10-18 11:40
-subject: Everybody would have punted. Thread stays open because it's about the call and not the kid. Keep it that way. *
+subject: Everybody would have punted. Thread stays open because it's about the call and not the kid. Keep it that way*

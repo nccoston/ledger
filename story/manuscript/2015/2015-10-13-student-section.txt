@@ -2,25 +2,23 @@
 label: op
 handle: fortwhispers
 time: 2015-10-13 15:30
-subject: Hearing the student section fills an hour early
----
-My guy who works the gates says they're planning for the earliest fill of the year. Get there early if you want your seat and not somebody's lap.
+subject: Hearing the students fill an hour early Saturday. My guy at the gates says earliest of the year. Get there or sit on somebody's lap*
 
 === post
 label: a2
 reply_to: op
 handle: TheRealA2
 time: 2015-10-13 15:45
-subject: your guy who works the gates is every usher in the building *
+subject: your guy at the gates is every usher in the building*
 
 === post
 reply_to: a2
 handle: fortwhispers
 time: 2015-10-13 15:50
-subject: and yet *
+subject: and yet*
 
 === post
 reply_to: op
 handle: FreshmanDad
 time: 2015-10-13 19:20
-subject: Kid says they're going at 11. For a 3:30. I don't understand college anymore. *
+subject: Kid says they're going at 11 for a 3:30. I don't understand college anymore*

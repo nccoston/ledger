@@ -2,22 +2,22 @@
 label: op
 handle: HarbaughHeir
 time: 2015-10-17 15:33
-subject: HERE WE GO!!!! *
+subject: here we go. i'm not ready. nobody's ready*
 
 === post
 reply_to: op
 handle: WestCoastWolverine
 time: 2015-10-17 15:35
-subject: 12:30 here. Beer open. *
+subject: 12:30 here. Beer open*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-17 15:36
-subject: made it. section 40. surrounded by green. pray. *
+subject: made it. section 40. surrounded by green. pray*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2015-10-17 15:38
-subject: Made it to the couch in GR. GBG nm
+subject: Made it to the couch in GR. GBG*

@@ -2,36 +2,34 @@
 label: op
 handle: LongHaulBlue
 time: 2015-10-17 17:50
-subject: Houma again. 17-7
----
-Listening on the radio outside Toledo. Had to pull over for that one.
+subject: Houma again. 17-7. Had to pull over outside Toledo for that one*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2015-10-17 17:51
-subject: 17-7!!!! TEN POINT LEAD!!!! *
+subject: ten point lead on the 7th ranked team. i'm not going to say it. i'm saying it*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-17 17:52
-subject: GO BLUE!! GO BLUE!! GO BLUE!! *
+subject: Go Blue. That's all I can type, my hands don't work*
 
 === post
 reply_to: op
 handle: southquad04
 time: 2015-10-17 17:54
-subject: 17-7. i have no voice left. worth it *
+subject: 17-7. i have no voice left. worth it*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2015-10-17 17:55
-subject: 17-7 nm
+subject: 17-7. GBG*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-17 17:58
-subject: section 40 has gone very quiet and i love it *
+subject: section 40 has gone very quiet and the toothless guy sat down*

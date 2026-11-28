@@ -2,24 +2,22 @@
 label: op
 handle: HooverSt
 time: 2015-10-20 09:00
-subject: Bye week. Thank God.
----
-No game Saturday. Use the time. Minnesota on Halloween, 7 o'clock, ESPN. Pick'em opens Sunday.
+subject: Bye week, thank God. Minnesota on Halloween, 7 o'clock, ESPN. Pick'em opens Sunday*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2015-10-20 09:30
-subject: Halloween night in Minneapolis. Costume party nobody asked for. *
+subject: Halloween night in Minneapolis. A costume party nobody asked for*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2015-10-20 10:00
-subject: 7pm on ESPN means I can actually see one for once *
+subject: 7pm on ESPN means I can actually see one for once*
 
 === post
 reply_to: op
 handle: Commish
 time: 2015-10-20 10:45
-subject: nobody picks the gophers. i'm watching you fire. *
+subject: nobody picks the gophers. i'm watching you fire*

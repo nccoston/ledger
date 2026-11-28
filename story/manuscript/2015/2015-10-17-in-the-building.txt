@@ -2,13 +2,13 @@
 label: op
 handle: southquad04
 time: 2015-10-17 15:02
-subject: in the building. section 12 *
+subject: in the building. section 12*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-17 15:05
-subject: Welcome back to Ann Arbor! nm
+subject: Welcome back to Ann Arbor (nm)
 
 === post
 reply_to: op
@@ -24,4 +24,4 @@ Go Blue, be well.
 reply_to: op
 handle: blue71
 time: 2015-10-17 15:25
-subject: ESPN is on in Arizona. Here we go. nm
+subject: ESPN is on in Arizona. Here we go*

@@ -2,16 +2,16 @@
 label: op
 handle: TicketStubTim
 time: 2015-10-20 20:00
-subject: Put the State stub in the binder. Face down. *
+subject: Put the State stub in the binder. Face down*
 
 === post
 reply_to: op
 handle: BigHouseBill
 time: 2015-10-20 20:20
-subject: Mine's in the drawer with the ones I don't look at. It's a big drawer. *
+subject: Mine's in the drawer with the ones I don't look at. It's a big drawer*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-20 20:45
-subject: I keep every one. Even that one. Especially that one. *
+subject: I keep every one. Even that one. Especially that one*

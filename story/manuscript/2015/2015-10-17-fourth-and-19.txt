@@ -2,41 +2,41 @@
 label: op
 handle: Section23Peg
 time: 2015-10-17 19:01
-subject: 4th and 19 and they got NOTHING!! *
+subject: 4th and 19 and they got nothing. NOTHING*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2015-10-17 19:02
-subject: BALL GAME!!!! BALL GAME!!!! *
+subject: ball game. three kneels. go home*
 
 === post
 reply_to: op
 handle: Commish
 time: 2015-10-17 19:02
-subject: run the clock. three plays. punt. go home. *
+subject: run the clock. three plays. punt. go home*
 
 === post
 label: sq
 reply_to: op
 handle: southquad04
 time: 2015-10-17 19:03
-subject: we did it. we fucking did it. section 12 is shaking *
+subject: we did it. we fucking did it. section 12 is shaking*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-17 19:04
-subject: the guy next to me sat down. HE SAT DOWN. *
+subject: the toothless guy sat down. he SAT DOWN*
 
 === post
 reply_to: op
 handle: WestCoastWolverine
 time: 2015-10-17 19:05
-subject: Beat State. Beat State. Beat State. *
+subject: Beat State. I'm saying it early and I don't care*
 
 === post
 reply_to: op
 handle: Commish
 time: 2015-10-17 19:06
-subject: 10 seconds. punt it and go home nm
+subject: 10 seconds. punt it and go home*

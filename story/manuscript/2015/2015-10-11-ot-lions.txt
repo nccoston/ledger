@@ -2,24 +2,22 @@
 label: op
 handle: DetroitDavey
 time: 2015-10-11 16:40
-subject: OT: Lions. That's the whole post.
----
-I don't want to talk about it. I'm going to talk about it. Why do I do this to myself every Sunday. Yesterday was the best football day I've had in years and they took it from me in about three hours.
+subject: OT: Lions. That's the whole post. Best football day I've had in years yesterday and they took it back in three hours*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2015-10-11 16:48
-subject: same *
+subject: same*
 
 === post
 reply_to: op
 handle: BlueInTexas
 time: 2015-10-11 17:20
-subject: At least you have a team. The Cowboys are a reality show. *
+subject: At least you have a team. The Cowboys are a reality show*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2015-10-12 02:50
-subject: Davey, drink some water and go to bed. Nurse's orders. *
+subject: Davey, drink some water and go to bed. Nurse's orders*

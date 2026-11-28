@@ -11,7 +11,7 @@ I am going to take a break from the board. Work has gotten busy and I need to fo
 reply_to: op
 handle: Section23Peg
 time: 2015-10-21 09:40
-subject: We'll miss you. Come back for The Game! nm
+subject: We'll miss you. Come back for The Game*
 
 === post
 reply_to: op
@@ -27,34 +27,34 @@ Go Blue, be well.
 reply_to: op
 handle: Commish
 time: 2015-10-21 10:30
-subject: wtf man. you were just here. ok. come back for osu. *
+subject: wtf man. you were just here. ok. come back for osu*
 
 === post
 reply_to: op
 handle: blue71
 time: 2015-10-21 11:15
-subject: Take care of yourself, friend. The board will be here. nm
+subject: Take care of yourself, friend. The board will be here*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2015-10-21 12:00
-subject: Door's open whenever you're ready. Account stays. *
+subject: Door's open whenever you're ready. Account stays*
 
 === post
 reply_to: op
 handle: maizeandblue_mel
 time: 2015-10-21 12:30
-subject: Two bowls waiting whenever you want them. *
+subject: Two bowls waiting whenever you want them*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2015-10-21 14:10
-subject: See you in November, I hope. *
+subject: See you in November, I hope*
 
 === post
 reply_to: op
 handle: nightshift_nurse
 time: 2015-10-22 03:10
-subject: Take care of you. Nurse's orders. *
+subject: Take care of you. Nurse's orders*

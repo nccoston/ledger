@@ -2,21 +2,19 @@
 label: op
 handle: southquad04
 time: 2015-10-15 21:15
-subject: packing. what did i forget
----
-jersey, hat, gloves, charger, the flask. what else.
+subject: packing. jersey, hat, gloves, charger, the flask. what did i forget*
 
 === post
 reply_to: op
 handle: maizeandblue_mel
 time: 2015-10-15 21:25
-subject: Layers. And a bowl for the chili, I'm not providing dishes. *
+subject: Layers. And a bowl, I'm not providing dishes*
 
 === post
 reply_to: op
 handle: BigHouseBill
 time: 2015-10-15 21:40
-subject: Hand warmers. Two pairs of socks. Doing this since 1989. *
+subject: Hand warmers. Two pairs of socks. Since 1989*
 
 === post
 label: fv
@@ -33,4 +31,4 @@ Go Blue, be well.
 reply_to: fv
 handle: southquad04
 time: 2015-10-15 22:10
-subject: fv you're too good to me. see you tomorrow night *
+subject: fv you're too good to me. see you tomorrow night*

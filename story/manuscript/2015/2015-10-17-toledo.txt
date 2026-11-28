@@ -2,18 +2,16 @@
 label: op
 handle: LongHaulBlue
 time: 2015-10-17 13:00
-subject: Toledo. Parked. Radio's on.
----
-Two and a half hours of pregame, God help me. Mike's got a thermos and a bag of jerky and nowhere to be until Monday. Somebody text me the score if the signal goes.
+subject: Toledo. Parked. Radio's on. Two and a half hours of pregame, a thermos and a bag of jerky. Somebody text me the score if the signal goes*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2015-10-17 13:15
-subject: Radio brothers. Reception is clean up here for once. *
+subject: Radio brothers. Reception's clean up here for once*
 
 === post
 reply_to: op
 handle: blue71
 time: 2015-10-17 13:40
-subject: You'll have it from me if it goes, Mike. nm
+subject: You'll have it from me if it goes, Mike*

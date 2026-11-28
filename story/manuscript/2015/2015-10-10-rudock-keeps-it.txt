@@ -2,23 +2,23 @@
 label: op
 handle: GoBlueGary
 time: 2015-10-10 16:11
-subject: Rudock keeps it. 21-0 nm
+subject: Rudock keeps it from the 2. 21-0 and they're ranked 13th. GBG*
 
 === post
 label: fire
 reply_to: op
 handle: FireEveryone
 time: 2015-10-10 16:13
-subject: they're ranked 13th and we're up 21 in the first quarter. the polls are a fucking joke *
+subject: up 21 on the 13th ranked team in the first quarter. either we're good or the polls are a joke and i know which one i'm betting on*
 
 === post
 reply_to: fire
 handle: Sparty_Hater
 time: 2015-10-10 16:14
-subject: complaining while up 21. never change *
+subject: complaining while up 21. never change*
 
 === post
 reply_to: fire
 handle: TampaWolverine
 time: 2015-10-10 16:18
-subject: Or we're good. Consider it. *
+subject: Or we're good. Consider it for one Saturday*

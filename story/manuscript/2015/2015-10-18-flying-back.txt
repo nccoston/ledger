@@ -2,7 +2,7 @@
 label: op
 handle: southquad04
 time: 2015-10-18 15:20
-subject: flying back tomorrow. hell of a weekend despite everything
+subject: flying back tomorrow. hell of a weekend despite everything (m)
 ---
 fv drove me past the stadium this morning. it was quiet. kinda needed that. thanks to everyone who came by last night. this board is the only reason i still watch, honestly.
 
@@ -10,7 +10,7 @@ fv drove me past the stadium this morning. it was quiet. kinda needed that. than
 reply_to: op
 handle: Section23Peg
 time: 2015-10-18 15:35
-subject: Come back for Ohio State!! Peg insists!! *
+subject: Come back for Ohio State. I insist*
 
 === post
 label: fv
@@ -27,16 +27,16 @@ Go Blue, be well.
 reply_to: op
 handle: Commish
 time: 2015-10-18 16:20
-subject: next time bring a win with you *
+subject: next time bring a win with you*
 
 === post
 reply_to: op
 handle: blue71
 time: 2015-10-18 17:05
-subject: Glad you had people around you. That's what this place is for. nm
+subject: Glad you had people around you. That's what this place is for*
 
 === post
 reply_to: fv
 handle: southquad04
 time: 2015-10-18 19:00
-subject: might take you up on that sooner than you think lol *
+subject: might take you up on that sooner than you think lol*

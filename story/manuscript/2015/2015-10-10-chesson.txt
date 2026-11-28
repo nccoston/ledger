@@ -2,37 +2,37 @@
 label: op
 handle: HarbaughHeir
 time: 2015-10-10 15:34
-subject: CHESSON!!!! 96 YARDS!!!! 14 SECONDS IN!!!! *
+subject: chesson 96 yards on the opening kick. 14 seconds. game over, i'm calling it*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2015-10-10 15:35
-subject: 7-0 nm
+subject: 7-0 before I sat down. GBG*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2015-10-10 15:36
-subject: holy shit *
+subject: holy shit*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-10 15:38
-subject: The whole section is still on its feet!! *
+subject: Bill is standing on his seat and he's 60. Nobody has sat down yet*
 
 === post
 label: dan
 reply_to: op
 handle: DieHardDan68
 time: 2015-10-10 15:49
-subject: That is how you start a football game
+subject: The kickoff return is the most exciting play in football and nobody has ever talked me out of it
 ---
-In my day the kickoff return was the most exciting play in the sport and nobody has ever convinced me otherwise. Ninety-six yards and the other team hasn't touched the ball. Bo would have smiled, and then he would have yelled at somebody for celebrating.
+Ninety-six yards and the other team hasn't touched the ball. Bo would have smiled, and then yelled at somebody for celebrating. That is the correct order.
 
 === post
 reply_to: dan
 handle: Commish
 time: 2015-10-10 15:51
-subject: dan it has been 15 minutes let the man breathe *
+subject: dan it's been 15 minutes, let the man breathe*

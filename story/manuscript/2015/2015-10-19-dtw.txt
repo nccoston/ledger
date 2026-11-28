@@ -12,17 +12,17 @@ Go Blue, be well.
 reply_to: op
 handle: Section23Peg
 time: 2015-10-19 09:30
-subject: You're a good egg FV!! *
+subject: Good egg*
 
 === post
 label: tom
 reply_to: op
 handle: TailgateTom
 time: 2015-10-19 09:50
-subject: Did you make him eggs again *
+subject: Did you make him eggs again*
 
 === post
 reply_to: tom
 handle: Commish
 time: 2015-10-19 10:00
-subject: EGGS *
+subject: eggs*

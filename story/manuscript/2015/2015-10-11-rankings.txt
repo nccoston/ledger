@@ -2,32 +2,32 @@
 label: op
 handle: GoBlueGary
 time: 2015-10-11 13:05
-subject: AP has us 12th. nm
+subject: AP has us 12th. GBG*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2015-10-11 13:09
-subject: TOP 12 BABY!!!! FROM UNRANKED IN AUGUST!!!! *
+subject: unranked in august. 12th in october. same roster. explain that, voters*
 
 === post
 label: fire
 reply_to: op
 handle: FireEveryone
 time: 2015-10-11 13:15
-subject: three shutouts and 12th. fuck the voters *
+subject: three shutouts and we're 12th. the voters watch highlights and nothing else*
 
 === post
 reply_to: fire
 handle: Sparty_Hater
 time: 2015-10-11 13:22
-subject: State is 7th. Beat them and the voters can't ignore it. *
+subject: State's 7th. Beat them and the voters can't look away*
 
 === post
 reply_to: op
 handle: OldSchoolMichigan
 time: 2015-10-11 14:01
-subject: Rankings in October mean nothing. Any of us who sat through the bad years knows that. *
+subject: Rankings in October. Any of us who sat through the bad years knows what those are worth*
 
 === post
 reply_to: op
@@ -40,4 +40,4 @@ sloppy: true
 reply_to: op
 handle: blue71
 time: 2015-10-11 16:45
-subject: 12th feels about right. Let's earn the rest. nm
+subject: 12th feels about right. Earn the rest*

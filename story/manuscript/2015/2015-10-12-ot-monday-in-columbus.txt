@@ -2,26 +2,22 @@
 label: op
 handle: WolverineInOhio
 time: 2015-10-12 07:50
-subject: OT: wore the hat to work. Monday in Columbus.
----
-Guy in the elevator said "nice game" and I think he actually meant it. This town doesn't know what to do with us this year. I'm enjoying it while it lasts, which is probably until Saturday.
+subject: OT: wore the hat to work. Guy in the elevator said nice game and I think he meant it. Columbus doesn't know what to do with us this year*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-12 08:20
-subject: Try Lansing. They're talking about Saturday like they already won it. *
+subject: Try Lansing. They're talking about Saturday like they already won it*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2015-10-12 12:02
-subject: wore mine to the plant. nobody said shit. flint is blue. *
+subject: wore mine to the plant. nobody said shit. flint is blue*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2015-10-12 14:30
-subject: We wore them to work back then too
----
-One November a long time ago I wore my hat to the office every day until Christmas and nobody could say a word to me. I am telling you young men that the feeling does not get old. Not in forty-six years.
+subject: One November a long time ago I wore my hat to the office every day until Christmas and nobody could say a word. The feeling does not get old. Forty-six years*

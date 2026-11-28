@@ -2,18 +2,16 @@
 label: op
 handle: fortwhispers
 time: 2015-10-15 17:00
-subject: Hearing it's going to be loud Saturday
----
-My guy says the band has something planned for pregame. That's all I've got. Take it or leave it.
+subject: Hearing the band has something planned for pregame. That's all I've got. Take it or leave it*
 
 === post
 reply_to: op
 handle: TheRealA2
 time: 2015-10-15 17:10
-subject: the band always has something planned *
+subject: the band always has something planned*
 
 === post
 reply_to: op
 handle: FireEveryone
 time: 2015-10-15 17:25
-subject: your guy is you *
+subject: your guy is you*

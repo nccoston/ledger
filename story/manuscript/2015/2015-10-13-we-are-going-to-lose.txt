@@ -2,45 +2,43 @@
 label: op
 handle: FireEveryone
 time: 2015-10-13 21:00
-subject: we are going to lose saturday and nobody wants to say it
+subject: we are going to lose saturday and nobody in here wants to say it (m)
 ---
-state is 7th for a reason. we've played nobody. utah beat us. i've watched this program for 30 years and i know what a trap looks like. 38-0 was the trap. everybody in here is drunk on shutouts.
+state is 7th for a reason. we've played nobody. utah beat us. 30 years of watching this program and i know a trap when i see one. 38-0 was the trap. everybody in here is drunk on shutouts.
 
 === post
 reply_to: op
 handle: Commish
 time: 2015-10-13 21:05
-subject: fire everyone before the game even happens. new record. *
+subject: fire everyone before the game even happens. a new record*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2015-10-13 21:10
-subject: SHUT UP WE'RE GOING TO WIN BY 20!!!! *
+subject: we win by 20 and you post this again next week about minnesota*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2015-10-13 21:30
-subject: Utah is a decent team and we lost by 7 on the road in week one
----
-That's the whole counterargument to "we've played nobody." Northwestern was 13th. Saturday we find out, same as every week. The trap talk is just a way to feel smart if we lose.
+subject: Utah's a decent team and we lost by 7 on the road in week one. That's the whole counterargument. Trap talk is a way to feel smart after a loss*
 
 === post
 label: hoov
 reply_to: op
 handle: HooverSt
 time: 2015-10-13 22:15
-subject: Fire, you've predicted a loss every week since January. You'll be right eventually. Doesn't make you smart. *
+subject: You've predicted a loss every week since January. You'll be right eventually. Doesn't make you smart*
 
 === post
 reply_to: hoov
 handle: FireEveryone
 time: 2015-10-13 22:20
-subject: being right is being right *
+subject: being right is being right*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-13 22:40
-subject: if we lose i have to live here for another year. so no. *
+subject: if we lose i have to live here another year. so no*

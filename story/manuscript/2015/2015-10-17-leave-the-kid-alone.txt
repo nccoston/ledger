@@ -2,43 +2,41 @@
 label: op
 handle: BlueCollarBlue
 time: 2015-10-17 19:50
-subject: leave the kid alone
----
-whoever he is he's 20 years old and he's going to see that play for the rest of his life. leave him the fuck alone. i mean it.
+subject: leave the kid alone. he's 20 and he's going to see that play for the rest of his life. leave him the fuck alone. i mean it*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-17 19:53
-subject: Amen!! He's somebody's son!! *
+subject: He's somebody's son*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2015-10-17 19:58
-subject: Agreed, and well said. *
+subject: Agreed, and well said*
 
 === post
 label: fire
 reply_to: op
 handle: FireEveryone
 time: 2015-10-17 20:02
-subject: nobody's blaming the kid. i'm blaming the fact that we were punting at all. *
+subject: nobody's blaming the kid. i'm blaming the fact that we were punting at all*
 
 === post
 reply_to: fire
 handle: CoachKnowsBetter
 time: 2015-10-17 20:04
-subject: THANK you. *
+subject: THANK you*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2015-10-17 20:10
-subject: First person who posts his name or his twitter gets a week off. *
+subject: First person who posts his name or his twitter gets a week off*
 
 === post
 reply_to: op
 handle: TicketStubTim
 time: 2015-10-17 20:20
-subject: Keeping this stub. Not sure I want to look at it. *
+subject: Keeping this stub. Not sure I want to look at it*

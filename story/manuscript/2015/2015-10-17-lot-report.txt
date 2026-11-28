@@ -2,40 +2,38 @@
 label: op
 handle: TailgateTom
 time: 2015-10-17 10:40
-subject: Lot report. Set up. FV's grill is lit. Coffee's good.
----
-Blue tent by the light pole, same as always. Two propane tanks, as promised. Mel's not here yet so no chili yet so don't ask.
+subject: Lot report. Set up. FV's grill is lit, two tanks like he said. Coffee's good. Mel's not here yet so no chili yet so don't ask*
 
 === post
 reply_to: op
 handle: maizeandblue_mel
 time: 2015-10-17 11:30
-subject: Chili is on. Section 44 gang, come find us. Two pots. *
+subject: Chili is on. Section 44 gang, come find us. Two pots*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-17 11:50
-subject: Parked!! Walking over!! Save Peg a chair!! *
+subject: Parked. Walking over. Save me a chair*
 
 === post
 label: sq
 reply_to: op
 handle: southquad04
 time: 2015-10-17 13:30
-subject: at the lot. mel's chili is unreal. fv knows everyone here. everyone. *
+subject: at the lot. mel's chili is unreal. fv knows everyone here. everyone*
 
 === post
 reply_to: sq
 handle: TailgateTom
 time: 2015-10-17 13:38
-subject: He really does. Twenty years in that lot. *
+subject: He really does. Twenty years in that lot*
 
 === post
 reply_to: sq
 handle: Section23Peg
 time: 2015-10-17 13:40
-subject: That's our FV!! *
+subject: That's FV*
 
 === post
 reply_to: op
@@ -43,6 +41,6 @@ handle: FaceValue
 time: 2015-10-17 14:00
 subject: Lot is full
 ---
-Anyone still looking for us, row by the light pole, blue tent. We'll be here after too, win or lose. Food's not going anywhere.
+Anyone still looking for us, row by the light pole, blue tent. We'll be here after too, win or lose.
 
 Go Blue, be well.

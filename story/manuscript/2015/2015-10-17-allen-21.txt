@@ -2,22 +2,22 @@
 label: op
 handle: Commish
 time: 2015-10-17 18:20
-subject: Allen, 21 yards. 20-14 *
+subject: Allen, 21 yards. 20-14. Would have liked seven there*
 
 === post
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2015-10-17 18:22
-subject: Field goals are points. *
+subject: Field goals are points*
 
 === post
 reply_to: op
 handle: CoachKnowsBetter
 time: 2015-10-17 18:24
-subject: Field goals from the 21 are how you lose to good teams. Seven there and it's over. *
+subject: Field goals from the 21 are how you lose to good teams. Seven there and it's over*
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2015-10-17 18:25
-subject: 20-14 SIX POINTS WHO CARES HOW!!!! *
+subject: 20-14 and you're both complaining. six points. who cares how*

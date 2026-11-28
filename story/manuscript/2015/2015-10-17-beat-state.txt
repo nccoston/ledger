@@ -2,70 +2,68 @@
 label: op
 handle: Commish
 time: 2015-10-17 08:00
-subject: GAME DAY. BEAT STATE. that's the thread.
+subject: Beat State. 7 vs 12, our house, three straight shutouts and the whole country finally watching. I've hated that school since I was six (m)
 ---
-7 versus 12. Our house. Three straight shutouts and the whole country finally watching. I have hated that school since I was six years old and today we get to do something about it. BEAT. STATE.
+Today we get to do something about it.
 
 === post
 reply_to: op
 handle: HarbaughHeir
 time: 2015-10-17 08:05
-subject: BEAT STATE!!!! BEAT STATE!!!! BEAT STATE!!!! *
+subject: beat state. that's all i've got. beat state*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-17 08:12
-subject: Driving in from Lansing in full gear. If I don't post by 2 call someone. *
+subject: Driving in from Lansing in full gear. If I don't post by 2 call someone*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2015-10-17 08:20
-subject: fuck state *
+subject: fuck state*
 
 === post
 reply_to: op
 handle: blue71
 time: 2015-10-17 08:35
-subject: Up early in Arizona. Jersey on. Coffee on. Beat State. nm
+subject: Up early in Arizona. Jersey on, coffee on. Beat State*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2015-10-17 08:50
-subject: Columbus is quiet this morning. They don't know who to root for. *
+subject: Columbus is quiet this morning. They don't know who to root for*
 
 === post
 reply_to: op
 handle: BlueInTexas
 time: 2015-10-17 09:10
-subject: 90 degrees here and I'm wearing the hoodie anyway. Beat State. *
+subject: 90 degrees here and I'm wearing the hoodie anyway*
 
 === post
 label: dan
 reply_to: op
 handle: DieHardDan68
 time: 2015-10-17 09:30
-subject: On this game
----
-I have been going to this game since before most of you were born and I will tell you that the ones that matter feel different in the morning. You wake up and the house is quiet and you know. Today feels like one of those. Whatever happens this afternoon, remember that you were here for it.
+subject: The ones that matter feel different in the morning. You wake up and the house is quiet and you know. Today feels like one of those*
 
 === post
 reply_to: dan
 handle: OldSchoolMichigan
 time: 2015-10-17 09:45
-subject: For once I agree with every word *
+subject: For once I agree with every word*
 
 === post
 label: fire
 reply_to: op
 handle: FireEveryone
 time: 2015-10-17 10:00
-subject: we're going to lose. i said it all week. enjoy your eggs. *
+subject: we're going to lose. i said it all week. enjoy your eggs*
 
 === post
 reply_to: fire
 handle: Commish
 time: 2015-10-17 10:03
-subject: get out of my thread *
+subject: get out of my thread*

@@ -2,42 +2,40 @@
 label: op
 handle: HooverSt
 time: 2015-10-18 08:30
-subject: Morning. Still 27-23.
----
-Checked. It happened. Bye week, then Minnesota on Halloween. Keep it civil in here this week, I'm tired.
+subject: Morning. Still 27-23, I checked. Bye week, then Minnesota on Halloween. Keep it civil this week, I'm tired*
 
 === post
 reply_to: op
 handle: Commish
 time: 2015-10-18 08:40
-subject: didn't sleep *
+subject: didn't sleep*
 
 === post
 reply_to: op
 handle: blue71
 time: 2015-10-18 08:55
-subject: Woke up at 4 hoping I dreamed it. nm
+subject: Woke up at 4 hoping I dreamed it*
 
 === post
 reply_to: op
 handle: BlueCollarBlue
 time: 2015-10-18 09:10
-subject: hungover and angry *
+subject: hungover and angry*
 
 === post
 reply_to: op
 handle: Sparty_Hater
 time: 2015-10-18 09:25
-subject: they're honking in lansing. at 8am. honking. *
+subject: they're honking in lansing. at 8am. honking*
 
 === post
 reply_to: op
 handle: GoBlueGary
 time: 2015-10-18 10:00
-subject: Long drive back to GR last night. Quiet car. GBG nm
+subject: Long drive back to GR last night. Quiet car. GBG*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2015-10-18 10:30
-subject: Neighbor left a note on my car. "Tough one." Columbus, everyone. *
+subject: Neighbor left a note on my car. "Tough one." Columbus, everyone*

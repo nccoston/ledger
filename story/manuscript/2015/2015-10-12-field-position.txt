@@ -2,31 +2,35 @@
 label: op
 handle: ThirdAndLongBlue
 time: 2015-10-12 20:00
-subject: Three shutouts and nobody is talking about the punting
----
-Field position has been the whole story of this run. Every time the offense stalls the other guys start with a long field. Nobody notices the kicking game until it goes wrong, and it hasn't gone wrong once.
+subject: Three shutouts and nobody's talking about the punting. Field position is the whole story and nobody notices the kicking game until it goes wrong*
 
 === post
 reply_to: op
 handle: StatsSteve
 time: 2015-10-12 20:20
-subject: Northwestern's average start was ugly. I'll pull the exact number tomorrow. *
+subject: Northwestern's average start was ugly. I'll pull the number tomorrow*
 
 === post
 label: coach
 reply_to: op
 handle: CoachKnowsBetter
 time: 2015-10-12 20:35
-subject: Punting is what you do when the offense fails. State will score. *
+subject: Punting is what you do when the offense fails. State will score*
 
 === post
 reply_to: coach
 handle: ThirdAndLongBlue
 time: 2015-10-12 20:41
-subject: Everybody scores eventually. The question is from where. *
+subject: Everybody scores eventually. The question is from where*
+
+=== post
+reply_to: coach
+handle: BlueCollarBlue
+time: 2015-10-12 20:50
+subject: you'd complain about a shutout. you are complaining about a shutout*
 
 === post
 reply_to: op
 handle: HooverSt
 time: 2015-10-12 21:10
-subject: Good thread. More of this, less of the other thing. nm
+subject: Good thread. More of this, less of the other thing*

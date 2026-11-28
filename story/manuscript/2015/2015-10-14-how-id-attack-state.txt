@@ -2,39 +2,35 @@
 label: op
 handle: CoachKnowsBetter
 time: 2015-10-14 12:30
-subject: How I'd attack State
----
-Run it. Run it again. Then run it. Their front is good, I don't care. If we throw it 35 times we lose, and I will be in here Saturday night saying I said so.
+subject: How I'd attack State: run it, run it again, then run it. Their front is good, I don't care. Throw it 35 times and we lose and I'll be in here Saturday night*
 
 === post
 reply_to: op
 handle: ThirdAndLongBlue
 time: 2015-10-14 12:50
-subject: And when it's 3rd and 8, punt. Field position. *
+subject: And on 3rd and 8, punt. Field position*
 
 === post
 reply_to: op
 handle: OldSchoolMichigan
 time: 2015-10-14 13:15
-subject: Three yards and a cloud of dust. Finally somebody in here gets it. *
+subject: Three yards and a cloud of dust. Finally somebody in here gets it*
 
 === post
 label: comm
 reply_to: op
 handle: Commish
 time: 2015-10-14 13:40
-subject: coach you said run it 40 times against utah too *
+subject: coach you said run it 40 times against utah too*
 
 === post
 reply_to: comm
 handle: CoachKnowsBetter
 time: 2015-10-14 13:45
-subject: and if we had *
+subject: and if we had*
 
 === post
 reply_to: op
 handle: DieHardDan68
 time: 2015-10-14 16:00
-subject: You are describing football as it was meant to be played
----
-I have said for years that the forward pass is a fine thing in moderation. The teams I loved most ran the ball until the other side quit. I don't expect anyone under fifty to agree with me and I don't need them to.
+subject: The forward pass is a fine thing in moderation. The teams I loved ran it until the other side quit. I don't expect anyone under fifty to agree*

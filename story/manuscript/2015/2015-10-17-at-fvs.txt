@@ -2,25 +2,25 @@
 label: op
 handle: southquad04
 time: 2015-10-17 21:30
-subject: at fv's. nine people here and nobody's talking. mel brought the leftover chili *
+subject: at fv's. nine people here and nobody's talking. mel brought the leftover chili*
 
 === post
 reply_to: op
 handle: TailgateTom
 time: 2015-10-17 21:38
-subject: I'm one of the nine. Pass the chili. *
+subject: I'm one of the nine. Pass the chili*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-17 21:45
-subject: Give them all a hug from Peg!! I'm home with the heating pad. *
+subject: Hug them all for me. I'm home with the heating pad*
 
 === post
 reply_to: op
 handle: Commish
 time: 2015-10-17 21:50
-subject: drink *
+subject: drink*
 
 === post
 reply_to: op
@@ -28,6 +28,6 @@ handle: FaceValue
 time: 2015-10-17 23:40
 subject: House is quiet now
 ---
-Everybody got home all right. Good people, hard night. Thank you to everyone who came by. The door's open next time too.
+Everybody got home all right. Good people, hard night. The door's open next time too.
 
 Go Blue, be well.

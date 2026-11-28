@@ -2,25 +2,23 @@
 label: op
 handle: RecruitingRandy
 time: 2015-10-12 11:00
-subject: Big visit weekend coming up for State
----
-Hearing a lot of names are coming in Saturday. I'm not posting them, you all know the rules about kids. But a win in that building against them does more than any pitch a coach can make.
+subject: Big visit weekend for State. Not posting names, you know the rule about kids. A win in that building does more than any pitch*
 
 === post
 label: old
 reply_to: op
 handle: OldSchoolMichigan
 time: 2015-10-12 11:30
-subject: Recruits used to watch Bo win without any of this nonsense *
+subject: Recruits used to watch Bo win without any of this*
 
 === post
 reply_to: old
 handle: RecruitingRandy
 time: 2015-10-12 11:35
-subject: Bo also recruited, old man. He just didn't have a message board about it. *
+subject: Bo also recruited, old man. He just didn't have a message board about it*
 
 === post
 reply_to: op
 handle: FreshmanDad
 time: 2015-10-12 20:15
-subject: The kid says the campus tours have doubled this fall. Take that for what it's worth. *
+subject: Kid says campus tours have doubled this fall. Take it for what it's worth*

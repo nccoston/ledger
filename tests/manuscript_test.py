@@ -41,7 +41,7 @@ if times != sorted(times):
     fails.append("ids do not follow timestamps")
 if len({m["created_at"][-2:] for m in messages}) < 5:
     fails.append("seconds look constant: %r" % sorted({m["created_at"][-2:] for m in messages}))
-no = [m for m in messages if m["subject"] == "no *"
+no = [m for m in messages if m["subject"].rstrip("* ") == "no"
       and m["created_at"].startswith("2015-10-17")][0]
 if no["created_at"] != "2015-10-17T23:08:%s" % no["created_at"][-2:]:
     fails.append("2015-10-17 19:08 Detroit should store as 23:08 UTC, got %s" % no["created_at"])
@@ -186,7 +186,7 @@ def esc(t):   # what the templates do to a subject
 if esc(newest["subject"]) not in home:
     fails.append("the front page does not show the newest seeded thread")
 msu_page = c.get("/message/%d" % no["id"]).get_data(as_text=True)
-if "27-23 nm" not in msu_page or "[removed by moderator]" not in msu_page:
+if "27-23" not in msu_page or "[removed by moderator]" not in msu_page:
     fails.append("the ending thread does not show its posts and its removed post")
 if "(removed)" in msu_page:
     fails.append("the removed post's subject leaked")

@@ -2,13 +2,13 @@
 label: op
 handle: Commish
 time: 2015-10-20 12:40
-subject: sq. where's my chicago weather report. you alive *
+subject: sq. where's my chicago weather report. you alive*
 
 === post
 reply_to: op
 handle: Section23Peg
 time: 2015-10-20 13:00
-subject: He's probably still recovering!! *
+subject: He's probably still recovering*
 
 === post
 label: fv
@@ -25,4 +25,4 @@ Go Blue, be well.
 reply_to: fv
 handle: Commish
 time: 2015-10-20 14:30
-subject: fine *
+subject: fine*

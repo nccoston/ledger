@@ -2,34 +2,34 @@
 label: op
 handle: Commish
 time: 2015-10-10 16:56
-subject: LEWIS. PICK SIX. 28-0. GOOD FUCKING NIGHT *
+subject: lewis takes it back 37 yards. 28-0. goodnight northwestern*
 
 === post
 reply_to: op
 handle: southquad04
 time: 2015-10-10 16:57
-subject: lmao they're done. whole bar just lost its mind *
+subject: lmao they're done. the whole bar just stood up at once*
 
 === post
 reply_to: op
 handle: blue71
 time: 2015-10-10 16:59
-subject: Watching from Arizona. This defense is something special. nm
+subject: This defense is something. Three shutouts going and they're halfway to a fourth*
 
 === post
 reply_to: op
 handle: TampaWolverine
 time: 2015-10-10 17:02
-subject: 28-0 on a top 15 team. somebody pinch me *
+subject: 28-0 on a top 15 team. I keep waiting for the catch*
 
 === post
 reply_to: op
 handle: WolverineInOhio
 time: 2015-10-10 17:10
-subject: my neighbor just closed his garage door *
+subject: my neighbor just closed his garage door*
 
 === post
 reply_to: op
 handle: UpNorthBlue
 time: 2015-10-10 17:15
-subject: Radio cut out right as he caught it. Had to hear it from the truck next to me. *
+subject: Radio cut out as he caught it. Heard the rest from the truck next to me*
