@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: FaceValue
+time: 2019-03-16 14:17
+subject: Cleaned out the spare room. Found a glove under the bed
+---
+Left hand, black, Bears logo on the cuff. Nobody who's stayed is a Bears fan that I know of. It's in the lost and found box in the garage with everybody else's.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2019-03-16 14:30
+subject: A Bears glove in Washtenaw County. Burn it. Then burn the box*
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2019-03-16 14:50
+subject: The lost and found box is bigger than my tackle box now. Four years of hats*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2019-03-16 15:20
+subject: Keep it, FV. Somebody always comes back for a glove eventually*

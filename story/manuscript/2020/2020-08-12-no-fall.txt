@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: Commish
+time: 2020-08-12 19:40
+subject: so that's it. no fall football. pick'em's off for the first time since the board started. i don't know what to do with a saturday*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2020-08-12 19:55
+subject: Six years of sheets and now a blank one. I'll keep the blank one too*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2020-08-12 20:10
+subject: 31 straight years of home games, done by a thing I can't see. I'm sitting in the garage with the stub box*
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2020-08-12 20:30
+subject: no state game. a year without hating them in person. i'll have to do it on the phone like an animal*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2020-08-12 21:17
+subject: Tent stays in the garage then
+---
+Grill's clean. Tanks are full. It'll keep.
+
+Go Blue, be well.

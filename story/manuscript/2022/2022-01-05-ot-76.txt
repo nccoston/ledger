@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: blue71
+time: 2022-01-05 19:20
+subject: OT: 76 today. Phone rang once. It was the pharmacy. So I'm telling you people*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2022-01-05 19:35
+subject: Happy birthday from Dexter, blue. Come to the tent this year. I've said it seven years running and I'll keep saying it*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2022-01-05 19:47
+subject: Happy birthday, blue
+---
+Standing offer. Room, ticket, ride from the airport. Any game you want.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2022-01-05 20:10
+subject: Happy birthday from Grand Rapids. 76 is the new 75. GBG*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2022-01-05 21:00
+subject: Maybe this year. I say that every year too*

@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: Commish
+time: 2021-05-11 21:00
+subject: OT: new job. denver. moving in june. the pick'em runs from altitude and nothing changes. fv, the november ticket is still mine, i'm asking early so you can't say no*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2021-05-11 21:17
+subject: Held since January, Commish. Face, as always
+---
+The room too. Nobody's used it since 2019 and it's made up anyway.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2021-05-11 21:30
+subject: Denver. Who's going to lose to Ohio State in person from the lot now*
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2021-05-11 21:45
+subject: Who's going to ask FV for eggs every morning. The man's going to have nobody to say no to*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2021-05-11 22:30
+subject: Denver's closer to Arizona than Michigan is. That's not an invitation, I don't have a spare room*

@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: Section23Peg
+time: 2019-05-14 19:10
+subject: OT: 72 today. Nephew took me to lunch in Dexter. That's the post*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2019-05-14 19:25
+subject: Happy birthday, Peg. 73 in Arizona and jealous of the lunch*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-05-14 19:40
+subject: Happy birthday, Peg
+---
+Cake's at the house whenever you want it. Say the word and I'll drive it out.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2019-05-14 20:05
+subject: happy birthday peg. you're the only one in here i'd say that to and you know it*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2019-05-14 20:30
+subject: 72 and still louder than section 24 put together. Happy birthday, two rows up*

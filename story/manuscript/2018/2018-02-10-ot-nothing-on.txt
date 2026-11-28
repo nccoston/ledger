@@ -1,0 +1,30 @@
+=== post
+label: op
+handle: GoBlueGary
+time: 2018-02-10 10:40
+subject: OT: Saturday, no football, no snow to shovel for once. I don't know what to do with my hands. GBG*
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2018-02-10 10:55
+subject: Even the Lions have the day off. Nobody's safe*
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2018-02-10 11:30
+subject: Sleep. That's what Saturdays are for when you work nights. Sleep and this board*
+
+=== post
+reply_to: op
+handle: ProfEmeritus
+time: 2018-02-10 12:15
+subject: Read a book; the season will find you soon enough.
+sloppy: true
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2018-02-10 14:00
+subject: overtime. that's what i do with my hands*

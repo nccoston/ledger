@@ -1,0 +1,34 @@
+=== post
+label: op
+handle: Section23Peg
+time: 2018-12-15 10:20
+subject: Christmas cards. Does anybody have Denise's address? I'd like to send one. I don't know what to write in it but I'd like to send one*
+
+=== post
+label: fv
+reply_to: op
+handle: FaceValue
+time: 2018-12-15 10:45
+subject: I have it, from the envelope the pictures came in
+---
+Send yours to me and I'll make sure it gets to her with mine. Anybody else who wants to, same.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: Section23Peg
+time: 2018-12-15 11:00
+subject: Thank you, FV. Of course you have it*
+
+=== post
+reply_to: fv
+handle: TailgateTom
+time: 2018-12-15 11:30
+subject: Mine's coming to your mailbox then. Don't read it*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2018-12-15 12:40
+subject: Arizona's sending one. Through FV. Thank you*

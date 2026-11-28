@@ -1,0 +1,27 @@
+# DieHardDan68's first post. Peg answers it; she says so at his eulogy for her in 2023.
+
+=== post
+label: op
+handle: DieHardDan68
+time: 2015-01-13 20:10
+subject: An introduction, since the rules say to say who sent you
+---
+Section23Peg sent me, or rather she mentioned this place to me after a game in November and I wrote the name down. I am class of 1968. I sat in the student section in the sixties and I have had the same two seats in the end zone since 1979, and I have opinions about all of it that nobody under sixty wants to hear. I was on the old board under another name for a year and found it loud. I am told this one is smaller. I will try to earn my keep.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-01-13 20:25
+subject: Welcome, Dan. I did send him, Hoov, and I'd do it again. The end zone seats are the good ones for watching the band*
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2015-01-13 20:40
+subject: You're in. Long posts are fine, that's what the (m) is for*
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-01-13 21:00
+subject: 1968. you're going to hate the pick'em and i'm going to enjoy it*

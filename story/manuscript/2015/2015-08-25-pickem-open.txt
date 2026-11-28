@@ -1,0 +1,23 @@
+=== post
+label: op
+handle: Commish
+time: 2015-08-25 19:30
+subject: pick'em sheet is open. 28 so far. in by kickoff of the utah game or don't come crying to me in october*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2015-08-25 19:45
+subject: In. I have a system this year. It will not work*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-08-25 20:00
+subject: In. I pick Michigan every week and I'll beat the system*
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2015-08-25 22:10
+subject: In from a rest area in Indiana. If I miss a week it's because I'm in Wyoming, not because I forgot*

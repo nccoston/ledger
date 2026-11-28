@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: FaceValue
+time: 2022-04-12 08:17
+subject: Heard from Commish
+---
+Texted this morning, first time since the bowl. New job's eating him alive, says hi to everybody, says Steve can keep the sheet this year. He'll be back for November.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2022-04-12 08:30
+subject: Keeping the sheet. The formatting will be worse and he'll live*
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2022-04-12 08:45
+subject: Good. Was starting to wonder. Tell him the chair's still there. GBG*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2022-04-12 09:10
+subject: Four months without a word from the loudest man I know. Denver must be something. Tell him Peg says post*

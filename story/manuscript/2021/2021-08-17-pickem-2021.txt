@@ -1,0 +1,34 @@
+=== post
+label: op
+handle: Commish
+time: 2021-08-17 20:30
+subject: pick'em 2021 from denver. sheet's open, 21 so far. tampa's name is still on it from 2019 and i can't make myself delete the row*
+
+=== post
+label: peg
+reply_to: op
+handle: Section23Peg
+time: 2021-08-17 20:45
+subject: Leave it*
+
+=== post
+reply_to: peg
+handle: FaceValue
+time: 2021-08-17 21:17
+subject: Leave it. I'll pick for him
+---
+He took Michigan every week for five years. I'll keep doing it for him, if that's all right with the commissioner.
+
+Go Blue, be well.
+
+=== post
+reply_to: peg
+handle: Commish
+time: 2021-08-17 21:30
+subject: fine. tampa picks michigan. he's going to finish ahead of me*
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2021-08-17 21:50
+subject: In. 31, 24, 26, 19, 21. I'm not going to say anything about the trend*

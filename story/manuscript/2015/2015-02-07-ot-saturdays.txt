@@ -1,0 +1,29 @@
+=== post
+label: op
+handle: GoBlueGary
+time: 2015-02-07 10:15
+subject: OT: a Saturday in February with nothing on. What do you people do until September? GBG*
+
+=== post
+reply_to: op
+handle: TicketStubTim
+time: 2015-02-07 10:30
+subject: Reorganize the binder. By season, then by opponent. Then by season again when I change my mind*
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2015-02-07 10:45
+subject: Clean the grill. In February. In FV's garage, because that's where it lives. He made coffee*
+
+=== post
+reply_to: op
+handle: UpNorthBlue
+time: 2015-02-07 11:20
+subject: Shovel. Then shovel again. Then listen to the radio talk about basketball like it matters*
+
+=== post
+reply_to: op
+handle: DetroitDavey
+time: 2015-02-07 12:05
+subject: Think about the Lions. Then feel bad. Then think about September*

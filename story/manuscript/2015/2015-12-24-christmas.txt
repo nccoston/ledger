@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: blue71
+time: 2015-12-24 20:30
+subject: Merry Christmas from Arizona. Good first year for this place, even with how October went. Thank you all for the company*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-12-24 20:45
+subject: Merry Christmas, blue. Come to the tent next year. I mean it*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2015-12-24 21:17
+subject: Merry Christmas, everybody
+---
+Quiet house tonight. Lights are up, tent's in the garage, the room's made up for whoever needs it next year.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2015-12-24 22:00
+subject: Merry Christmas. Board stays up over the holiday. Behave*

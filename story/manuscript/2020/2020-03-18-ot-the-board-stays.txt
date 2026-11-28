@@ -1,0 +1,45 @@
+=== post
+label: op
+handle: HooverSt
+time: 2020-03-18 09:00
+subject: OT: the board's not going anywhere. Post what you need to post, football or not. Rule 3 still stands and I will enforce it harder than ever, so help me*
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2020-03-18 09:20
+subject: Working doubles for the foreseeable. I'll read when I can. Be careful, all of you. I mean it this time*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2020-03-18 09:45
+subject: Anybody local who needs a grocery run or a prescription picked up, say so
+---
+I have the time and the truck. Here or by email, either one. Leave the list on the porch and I'll leave the bags.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2020-03-18 10:30
+subject: I am 74 and my daughter has taken my car keys, which I resent and understand. I will be here. Where else would I be*
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2020-03-18 11:15
+subject: plant's still running. figure that one out*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2020-03-18 12:00
+subject: FV, I'll take you up on it. Thank you. Nephew's an hour away and he worries*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2020-03-18 14:30
+subject: Nothing changes in Arizona. I was already home. Stay well, everybody*

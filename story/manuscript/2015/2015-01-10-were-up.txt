@@ -1,0 +1,47 @@
+# Founding day. Only the ten who left the bigger board together have accounts yet.
+
+=== post
+label: op
+handle: HooverSt
+time: 2015-01-10 11:20
+subject: We're up. Forty of you asked for accounts and ten of you have them so far, I'm doing them by hand. Rules are in the header. Read them once*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-01-10 11:35
+subject: First. At 67 that's the last time I'll ever be first at anything*
+
+=== post
+reply_to: op
+handle: Commish
+time: 2015-01-10 11:50
+subject: pick'em moves here. same sheet, same rules, same commissioner. new coach, so maybe some of you will pick michigan this year*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2015-01-10 12:30
+subject: Thanks for doing this, Hoov
+---
+Tent, grill and chairs are in my garage, same as last year. New board, same lot. Anybody coming in from out of town for a game, I'm twenty minutes from the stadium and the spare room's made up.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2015-01-10 13:05
+subject: new board. same team. i'll believe the new coach when he beats somebody*
+
+=== post
+reply_to: op
+handle: southquad04
+time: 2015-01-10 14:40
+subject: in from chicago. first post on the new place. feels like moving apartments*
+
+=== post
+reply_to: op
+handle: blue71
+time: 2015-01-10 16:15
+subject: Arizona checking in. Same chair, new address. Thank you, Hoov*

@@ -1,0 +1,15 @@
+=== post
+label: op
+handle: FaceValue
+time: 2023-07-18 18:17
+subject: Painted the spare room. Same blue. Made up for November if anyone's flying in
+---
+Nobody's booked. It's ready anyway. Tent and grill are next.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2023-07-18 18:40
+subject: Nobody's flown in since Commish. You know that. Paint it anyway*

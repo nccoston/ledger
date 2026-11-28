@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: FaceValue
+time: 2015-11-25 17:40
+subject: Thanksgiving at the house. Two chairs open for anybody local without a table
+---
+One o'clock Thursday. Turkey's already thawing. Nobody should eat alone two days before The Game.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2015-11-25 18:20
+subject: Working a double. Save me a plate and I'll pick it up Friday*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2015-11-25 18:45
+subject: Of course he does. My nephew's cooking or I'd be there*
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2015-11-25 19:30
+subject: a townie with an open table on thanksgiving. rare animal*

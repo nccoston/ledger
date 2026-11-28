@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: Commish
+time: 2019-08-20 20:30
+subject: pick'em 2019. sheet's open. 26 so far. fire, you're in, i don't care what you said in march, pick*
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2019-08-20 20:45
+subject: i'll pick. i'll be wrong on purpose and still beat half of you*
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2019-08-20 21:00
+subject: In from Tampa. Fifth year on the sheet, fifth trip up in November already booked. FV, you know the question*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-08-20 21:17
+subject: Held since July, Tampa. Face, as always
+---
+In. Twenty-six is twenty-six more than nothing.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2019-08-20 21:30
+subject: In. Fifth year of the system. The system is picking Michigan and hoping*

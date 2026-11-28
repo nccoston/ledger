@@ -1,0 +1,11 @@
+=== post
+label: op
+handle: blue71
+time: 2023-04-11 20:10
+subject: OT: bought a pair of gloves today. Arizona. April. Don't ask*
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2023-04-11 20:25
+subject: I know. Two rows down, I know*

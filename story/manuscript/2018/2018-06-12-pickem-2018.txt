@@ -1,0 +1,33 @@
+=== post
+label: op
+handle: Commish
+time: 2018-06-12 20:00
+subject: pick'em 2018. sheet's open. 24 signed up and we were 31 the first year. the two lost years don't count, i have those on paper. where'd you people go*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2018-06-12 20:15
+subject: Life gets in the way. In. Michigan every week, same as always*
+
+=== post
+reply_to: op
+handle: LongHaulBlue
+time: 2018-06-12 21:40
+subject: In from a truck stop outside Toledo. Three years picking from the road and I'm not stopping now. Denise says hi*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2018-06-12 22:17
+subject: In
+---
+Twenty-four is plenty. The ones who matter are still here.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: FireEveryone
+time: 2018-06-12 22:30
+subject: in. i'll pick against us every week and finish top five. watch*

@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: Section23Peg
+time: 2021-01-19 10:30
+subject: Mod life. Two registration emails this week. One said FV sent him, so he's in. The other didn't say who sent him, so he isn't. Hoov's rule, Hoov's board*
+
+=== post
+reply_to: op
+handle: Commish
+time: 2021-01-19 10:50
+subject: i approved nobody. i don't know where the button is. you're doing great peg*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2021-01-19 11:17
+subject: That's a coworker's brother-in-law, he'll mostly read
+---
+Good guy. Been meaning to send him here for a while.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2021-01-19 12:00
+subject: Still my rule. Glad somebody's keeping it*

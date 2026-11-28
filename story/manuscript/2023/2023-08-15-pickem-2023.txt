@@ -1,0 +1,34 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2023-08-15 19:30
+subject: Pick'em 2023. 14. We had 31 the first year. I have every sheet, Commish's handwriting on the first seven. Sign up or don't, I'm posting the standings either way*
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2023-08-15 19:45
+subject: 14. In. GBG*
+
+=== post
+label: bcb
+reply_to: op
+handle: BlueCollarBlue
+time: 2023-08-15 20:00
+subject: pick for the ones on the banner. they'd all take michigan*
+
+=== post
+reply_to: bcb
+handle: FaceValue
+time: 2023-08-15 20:17
+subject: Already do
+---
+Every year since 2021. They take Michigan. Peg's row this year too.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2023-08-15 20:40
+subject: in. 14 people and two of them are dead and one is me. great board*

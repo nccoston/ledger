@@ -1,0 +1,27 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2022-08-16 19:30
+subject: Pick'em 2022. I'm running it until Commish takes it back. 17 so far. Peg, I entered you, you don't have to do anything*
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2022-08-16 19:45
+subject: I pick Michigan. Every week. Mark it down and don't ask me again, Steve*
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2022-08-16 20:17
+subject: In. And the usual rows, if you kept them
+---
+Tampa, and Commish's until he's back. They take Michigan.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2022-08-16 20:30
+subject: 17. in. somebody's gotta lose to peg*
