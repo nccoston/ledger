@@ -1,0 +1,65 @@
+=== post
+label: op
+handle: Commish
+time: 2019-11-25 08:00
+subject: Ohio State week. 13 vs 1. Our house. Pick'em open.
+---
+Seven straight losses to them. Number one in the country coming in. I've hated that school since I was six and I'm 41 now. Picks by Friday noon. No exceptions. Gary.
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2019-11-25 08:10
+subject: Picked. It's been five years, Commish. GBG *
+
+=== post
+label: tw
+reply_to: op
+handle: TampaWolverine
+time: 2019-11-25 09:00
+subject: Flying in Friday. Same hotel downtown as every year since 2015. FV, is the extra still mine?
+---
+Fifth straight Ohio State trip. My sister thinks I'm insane. She's right.
+
+=== post
+label: fv
+reply_to: tw
+handle: FaceValue
+time: 2019-11-25 09:20
+subject: Held it since August. Face, as always.
+---
+Section 12, next to mine. Dinner at the house after like every year, win or lose. Safe flight.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: TicketStubTim
+time: 2019-11-25 09:40
+subject: Ohio State tickets are a mortgage payment this year. Face. You're a saint, FV. *
+
+=== post
+reply_to: fv
+handle: Section23Peg
+time: 2019-11-25 10:00
+subject: Five years of Tampa at the tent!! Best week of the year!! *
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2019-11-25 10:30
+subject: Columbus is unbearable this week. They've already won in their heads. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2019-11-25 11:00
+subject: THIS IS THE YEAR!!!! I SAY IT EVERY YEAR AND THIS IS THE YEAR!!!! *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2019-11-25 14:00
+subject: On seven in a row
+---
+I have seen longer streaks in this rivalry go both ways and I have seen them end on days nobody expected. I don't expect it Saturday. I didn't expect it the years it happened either.

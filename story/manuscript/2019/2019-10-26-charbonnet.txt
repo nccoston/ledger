@@ -1,0 +1,48 @@
+=== post
+label: op
+handle: Commish
+time: 2019-10-26 20:22
+subject: CHARBONNET. 10-0 *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2019-10-26 20:23
+subject: TOUCHDOWN MICHIGAN!!!! 10-0!!!! *
+
+=== post
+label: again
+reply_to: op
+handle: Commish
+time: 2019-10-26 20:38
+subject: CHARBONNET AGAIN. 17-0 *
+
+=== post
+reply_to: again
+handle: GoBlueGary
+time: 2019-10-26 20:39
+subject: 17-0 nm
+
+=== post
+reply_to: again
+handle: StatsSteve
+time: 2019-10-26 20:42
+subject: Two touchdowns on the ground in five minutes against that front. We are running it. *
+
+=== post
+reply_to: again
+handle: CoachKnowsBetter
+time: 2019-10-26 20:44
+subject: Fine. FINE. We're running it. I'm allowed to be happy. *
+
+=== post
+reply_to: again
+handle: TailgateTom
+time: 2019-10-26 20:46
+subject: The dentist is standing on his seat. We have converted the dentist. *
+
+=== post
+reply_to: again
+handle: blue71
+time: 2019-10-26 20:50
+subject: 17-0 at home under the lights against Notre Dame. I may cry in Arizona. nm

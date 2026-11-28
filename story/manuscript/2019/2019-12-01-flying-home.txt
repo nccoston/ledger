@@ -1,0 +1,41 @@
+=== post
+label: op
+handle: TampaWolverine
+time: 2019-12-01 09:40
+subject: Flying home. Eight in a row. Back next year, same as always.
+---
+FV's driving me to the airport in an hour. Thanks for the ticket, the dinner, the chair. Five years of this trip and it's the best week of my year, even the years like this one. See you all from Tampa. Go Blue.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2019-12-01 09:55
+subject: Safe flight Tampa!! Six years next year!! *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2019-12-01 10:10
+subject: fifth in the pick'em from tampa. not bad for a man who only sees one game a year. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2019-12-01 10:30
+subject: Safe travels, friend. From one out-of-stater to another. nm
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2019-12-01 11:00
+subject: Chair's yours till next November. Nobody sits in it. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-12-01 13:30
+subject: Dropped him at DTW
+---
+Flight on time. He was in good spirits, said this was the best one yet, which he says every year. Safe travels, Tampa.
+
+Go Blue, be well.

@@ -1,0 +1,83 @@
+=== post
+label: op
+handle: HooverSt
+time: 2019-11-30 16:08
+subject: 56-27. Final. Eight.
+---
+Postgame here. Number one did what number one does. I pulled one post. Be decent.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2019-11-30 16:20
+subject: The numbers
+---
+577 yards for them, 264 on the ground. We had 396 and 2 for 13 on third down. Two turnovers for us, one for them. It was 14-13 and then it was never close. Eight in a row to them. I don't have a stat for eight.
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2019-11-30 16:25
+subject: 2 for 13 on third down. Say it out loud. I'll be saying it next year. *
+
+=== post
+reply_to: op
+handle: ThirdAndLongBlue
+time: 2019-11-30 16:30
+subject: Missed PAT in the first quarter. It didn't matter. It never matters until it does. *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2019-11-30 16:40
+subject: 41 years old. eight straight. i'll be here next year. i hate that i'll be here next year. *
+
+=== post
+reply_to: op
+handle: Sparty_Hater
+time: 2019-11-30 16:50
+subject: i have to go to work monday. in lansing. they will have opinions. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2019-11-30 17:30
+subject: On eight
+---
+I have outlived two streaks longer than this one and I intend to outlive this one. That is the only prediction I'll make today.
+
+=== post
+reply_to: op
+handle: WolverineInOhio
+time: 2019-11-30 18:00
+subject: Neighbor knocked. Brought a beer. Didn't say anything. Columbus, everyone. *
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2019-11-30 20:30
+subject: At FV's. Same as every year. 56 points and good food.
+---
+Eight in a row and I'm sitting at the same table I sit at every November with people I'd never have met without this board. Tom's here, Peg's here, Mel brought the chili. I'll be back next year. See you all from Tampa.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2019-11-30 20:45
+subject: Tampa's at the table!! Best part of a bad day!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-11-30 23:50
+subject: House is quiet now
+---
+Good people, hard day, five years running. Tampa flies out tomorrow. Thank you for coming, everybody.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2019-12-01 00:10
+subject: Eight. I'll be here next year too. Night, everybody. nm

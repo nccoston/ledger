@@ -1,0 +1,41 @@
+=== post
+label: op
+handle: HooverSt
+time: 2019-10-23 07:40
+subject: Housekeeping, and a thing I don't usually say
+---
+Ban stands. Don't email me about it, three of you already have. I have run this board since January 2015 by hand, every registration, every pulled post, every argument, and most weeks I like it. Some weeks I wonder. This is one of those weeks. Notre Dame Saturday. Let's have a good one.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2019-10-23 08:00
+subject: We'd be lost without you Hoov!! Take a day off!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-10-23 08:20
+subject: Anything you need
+---
+If it's ever too much, say so. The tent, the board, whatever. You've carried this for five years and nobody should carry it alone.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: Commish
+time: 2019-10-23 08:45
+subject: i'll take the pick'em complaints off your plate. that's all i'm good for. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2019-10-23 09:30
+subject: You've done a hard thing well for a long time. That is the whole of it. *
+
+=== post
+reply_to: op
+handle: BlueCollarBlue
+time: 2019-10-23 12:00
+subject: you're good hoov. go to the game. *

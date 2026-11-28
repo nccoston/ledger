@@ -1,0 +1,31 @@
+=== post
+label: op
+handle: StatsSteve
+time: 2019-11-30 14:05
+subject: Half. 28-16. Two Dobbins scores and it got away.
+---
+13-14 with the ball in the second quarter and we're down 12 at the break. They scored twice on the ground. Nordin from 23 at the gun. We have the ball to start the half. That's the hope.
+
+=== post
+reply_to: op
+handle: Commish
+time: 2019-11-30 14:08
+subject: 12 points. we get the ball. one score and it's a game. please. *
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2019-11-30 14:12
+subject: Cold in the seats. FV went for coffee. 12 points. It's not over. *
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2019-11-30 14:15
+subject: It's NOT over!! Three pairs of gloves!! *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2019-11-30 14:20
+subject: Twelve points to number one at the half is a football game. Watch it like one. *

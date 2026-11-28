@@ -1,0 +1,35 @@
+=== post
+label: op
+handle: TailgateTom
+time: 2019-11-30 09:15
+subject: Lot report. Tent's up. Tampa's in his chair. Grill's lit.
+---
+Noon kick so the chili's early. Mel's on it. The cousin sent a video message from Omaha. He's wearing the hat to Thanksgiving leftovers.
+
+=== post
+reply_to: op
+handle: maizeandblue_mel
+time: 2019-11-30 10:00
+subject: Chili at 10:30. Two pots. Tampa gets the first bowl, five year rule. *
+
+=== post
+reply_to: op
+handle: TampaWolverine
+time: 2019-11-30 10:45
+subject: First bowl. Five years. FV just handed me the ticket and said "same as always." It is. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-11-30 11:10
+subject: Lot is full. Heading in.
+---
+Blue tent, light pole, back here after. Win or lose there's food and a fire.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: HooverSt
+time: 2019-11-30 11:20
+subject: Kickoff in 40. The Game. A few threads. I'll pull what I have to. *

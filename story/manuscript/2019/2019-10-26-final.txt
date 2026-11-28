@@ -1,0 +1,57 @@
+=== post
+label: op
+handle: HooverSt
+time: 2019-10-26 23:12
+subject: 45-14. Final. Night game.
+---
+Postgame here. 19 beats 8 by 31 in our building. Thank you for the cake, Peg. Drive safe, it's late.
+
+=== post
+reply_to: op
+handle: StatsSteve
+time: 2019-10-26 23:25
+subject: The numbers
+---
+437 total, 303 on the ground. They had 180 yards all night and 47 of them rushing. Two fumbles lost, zero for us. 3 for 15 on third down. I've said it before about box scores like this. I'll say it again.
+
+=== post
+reply_to: op
+handle: CoachKnowsBetter
+time: 2019-10-26 23:30
+subject: We ran it. Thirty-one points. I have been saying this since 1998 and tonight FV said it too. Witnesses. *
+
+=== post
+reply_to: op
+handle: DieHardDan68
+time: 2019-10-26 23:50
+subject: On Notre Dame at night
+---
+The old rivalry still has something in it. A full house in the cold and a team that ran the ball until the other side gave up. I don't know how many more of these I'll see and I'm grateful for every one.
+
+=== post
+reply_to: op
+handle: TailgateTom
+time: 2019-10-27 00:10
+subject: The dentist says this is the best night of his life. He has a wife and two kids. I'm not telling them. *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-10-27 00:40
+subject: Tent was packed after
+---
+Good crowd, good night, lots of new faces. Tom's cousin has promised to come back. Everybody got out of the lot all right.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: blue71
+time: 2019-10-27 00:50
+subject: Best night of the year from Arizona. Thanks for the posts, everybody. nm
+
+=== post
+reply_to: op
+handle: nightshift_nurse
+time: 2019-10-27 03:10
+subject: Two Irish fans in the ER. Both fine. Both quiet. *

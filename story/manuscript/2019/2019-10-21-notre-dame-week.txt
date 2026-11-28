@@ -1,0 +1,61 @@
+=== post
+label: op
+handle: Commish
+time: 2019-10-21 08:00
+subject: Notre Dame week. Night game. 19 vs 8. Pick'em open.
+---
+Last time they came here was before the server ate everything. Prices are insane. Picks by Friday noon. Gary, you know.
+
+=== post
+reply_to: op
+handle: GoBlueGary
+time: 2019-10-21 08:15
+subject: FOUR years. Picked. GBG *
+
+=== post
+reply_to: op
+handle: TicketStubTim
+time: 2019-10-21 08:40
+subject: Highest prices I have seen for a game here in a decade. If you have one, you're rich. *
+
+=== post
+label: fire
+reply_to: op
+handle: FireEveryone
+time: 2019-10-21 09:10
+subject: FV. the extra. i've asked every year for five years. i'm asking now. face. *
+
+=== post
+label: fv
+reply_to: fire
+handle: FaceValue
+time: 2019-10-21 09:40
+subject: Sorry Fire, it's spoken for this year
+---
+Tom's cousin is coming up from out of state and asked back in August. Next time, I promise, if you ask early.
+
+Go Blue, be well.
+
+=== post
+reply_to: fv
+handle: FireEveryone
+time: 2019-10-21 09:50
+subject: spoken for. every year it's spoken for. *
+
+=== post
+reply_to: fv
+handle: TailgateTom
+time: 2019-10-21 10:00
+subject: My cousin asked in August, Fire. He's a dentist from Omaha. He'll sit quietly. *
+
+=== post
+reply_to: op
+handle: HarbaughHeir
+time: 2019-10-21 10:30
+subject: BOUNCE BACK UNDER THE LIGHTS!!!! BEAT THE IRISH!!!! *
+
+=== post
+reply_to: op
+handle: BigHouseBill
+time: 2019-10-21 18:00
+subject: Night game in late October. Layers. You know the drill by now. *

@@ -1,0 +1,54 @@
+=== post
+label: op
+handle: TampaWolverine
+time: 2019-11-29 16:30
+subject: Landed. Hotel. Walked Main Street. Cold. I love this town.
+---
+Fifth year in a row doing exactly this. Same room, same window, same bar for dinner. Tomorrow I'll walk to the stadium like I'm twenty-two. Then dinner at FV's like I'm forty-two. I'm sixty-one.
+
+=== post
+reply_to: op
+handle: Section23Peg
+time: 2019-11-29 16:45
+subject: Welcome home Tampa!! See you at the tent!! *
+
+=== post
+reply_to: op
+handle: FaceValue
+time: 2019-11-29 17:00
+subject: Dinner's on. Tent by 9, kick's at noon.
+---
+Ticket's in my pocket. Same as always.
+
+Go Blue, be well.
+
+=== post
+reply_to: op
+handle: TheRealA2
+time: 2019-11-29 17:20
+subject: the bar you like closed. for real this time. *
+
+=== post
+label: no
+reply_to: op
+handle: TampaWolverine
+time: 2019-11-29 17:25
+subject: no *
+
+=== post
+reply_to: no
+handle: TheRealA2
+time: 2019-11-29 17:26
+subject: yes *
+
+=== post
+reply_to: op
+handle: Commish
+time: 2019-11-29 18:00
+subject: five years. still hasn't stayed at the house. the only one with sense. *
+
+=== post
+reply_to: op
+handle: blue71
+time: 2019-11-29 19:00
+subject: Walk it for me tomorrow, Tampa. Arizona can't. nm
